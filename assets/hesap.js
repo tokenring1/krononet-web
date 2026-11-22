@@ -168,7 +168,132 @@
     });
   }
 
+  // Sık yazım hatası: "gmial.com" → "gmail.com". Listedeki gerçek alan adlarına öneri çıkmaz.
+  var EPOSTA_ALANLARI = ['gmail.com', 'hotmail.com', 'outlook.com', 'icloud.com', 'yahoo.com'];
+  var GECERLI_ALANLAR = EPOSTA_ALANLARI.concat(['ymail.com', 'mail.com', 'email.com', 'live.com', 'msn.com', 'me.com', 'aol.com', 'gmx.com', 'yandex.com', 'proton.me', 'protonmail.com', 'mynet.com']);
+  function harfFarki(a, b) {
+    var onceki = [], i, j;
+    for (j = 0; j <= b.length; j++) onceki[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      var satir = [i];
+      for (j = 1; j <= b.length; j++) {
+        satir[j] = Math.min(onceki[j] + 1, satir[j - 1] + 1, onceki[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      }
+      onceki = satir;
+    }
+    return onceki[b.length];
+  }
+  function epostaOnerisi(eposta) {
+    var at = eposta.lastIndexOf('@');
+    if (at < 1) return '';
+    var alan = eposta.slice(at + 1).toLowerCase();
+    if (!alan || GECERLI_ALANLAR.indexOf(alan) !== -1) return '';
+    for (var i = 0; i < EPOSTA_ALANLARI.length; i++) {
+      if (harfFarki(alan, EPOSTA_ALANLARI[i]) <= 2) return eposta.slice(0, at + 1) + EPOSTA_ALANLARI[i];
+    }
+    return '';
+  }
+
+  function iletisimKur(form) {
+    var not = form.querySelector('.iletisim-not');
+    var buton = form.querySelector('button[type="submit"]');
+    var adres = form.getAttribute('data-iletisim');
+    var anahtar = form.getAttribute('data-anahtar');
+    var oneriButon = form.querySelector('.eposta-oneri');
+    var epostaAlan = form.elements.eposta;
+    var oneri = '', gorulenOneri = '', son = null;
+    var oneriGoster = function () {
+      oneri = epostaOnerisi(epostaAlan.value.trim());
+      oneriButon.textContent = oneri ? oneri + ' mu demek istedin?' : '';
+      oneriButon.hidden = !oneri;
+      return oneri;
+    };
+    epostaAlan.addEventListener('blur', oneriGoster);
+    epostaAlan.addEventListener('input', function () { oneri = ''; oneriButon.hidden = true; });
+    oneriButon.addEventListener('click', function () {
+      epostaAlan.value = oneri;
+      oneri = '';
+      oneriButon.hidden = true;
+    });
+    var geriGetir = function () {
+      if (son) ['ad', 'eposta', 'kurum', 'konu', 'mesaj'].forEach(function (k) { form.elements[k].value = son[k]; });
+      not.hidden = true;
+      gorulenOneri = '';
+      epostaAlan.focus();
+      epostaAlan.select();
+    };
+    // Kullanıcı metni yalnız metin düğümü olarak eklenir
+    var yaz = function (metin, hata, adres) {
+      not.textContent = metin;
+      if (adres) {
+        var kalin = document.createElement('b');
+        kalin.textContent = adres;
+        var duzelt = document.createElement('button');
+        duzelt.type = 'button';
+        duzelt.className = 'iletisim-duzelt';
+        duzelt.textContent = 'Adres yanlışsa düzelt';
+        duzelt.addEventListener('click', geriGetir);
+        not.appendChild(kalin);
+        not.appendChild(document.createTextNode(' adresine yazacağız. '));
+        not.appendChild(duzelt);
+      }
+      not.hidden = false;
+      not.classList.toggle('hata', !!hata);
+    };
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      if (buton.disabled) return;
+      var v = function (ad) { return form.elements[ad].value.trim(); };
+      if (!v('ad')) { form.elements.ad.focus(); return; }
+      if (!v('eposta')) { form.elements.eposta.focus(); return; }
+      if (!v('mesaj')) { form.elements.mesaj.focus(); return; }
+      // Öneri bir kez gösterilir; kişi adresinde ısrar ederse ikinci basışta gider
+      if (oneriGoster() && gorulenOneri !== v('eposta')) {
+        gorulenOneri = v('eposta');
+        oneriButon.focus();
+        return;
+      }
+      // Gizli kutu yalnız botlarca işaretlenir: gönderme, başarılı gibi görün
+      if (form.elements.botcheck.checked) { yaz('Mesajın geldi, teşekkürler! 🥔'); form.reset(); return; }
+      var konu = 'Krononet ' + v('konu') + ' - ' + (v('kurum') || v('ad'));
+      if (!anahtar) {
+        var govde = v('mesaj') + '\n\n---\nAd: ' + v('ad') + '\nE-posta: ' + v('eposta') + (v('kurum') ? '\nKurum / kanal: ' + v('kurum') : '') + '\nKonu: ' + v('konu');
+        window.location.href = 'mailto:' + adres + '?subject=' + encodeURIComponent(konu) + '&body=' + encodeURIComponent(govde);
+        yaz('E-posta uygulaman açıldı, göndermeyi unutma.');
+        return;
+      }
+      var gonderilen = { ad: v('ad'), eposta: v('eposta'), kurum: v('kurum'), konu: v('konu'), mesaj: v('mesaj') };
+      buton.disabled = true;
+      buton.textContent = 'Gönderiliyor…';
+      not.hidden = true;
+      // JSON yerine FormData: tarayıcı ön kontrol (CORS preflight) isteği yapmaz
+      var veri = new FormData();
+      [['access_key', anahtar], ['subject', konu], ['from_name', 'Krononet Form'], ['name', v('ad')], ['email', v('eposta')],
+        ['kurum', v('kurum') || '-'], ['konu', v('konu')], ['message', v('mesaj')]].forEach(function (a) { veri.append(a[0], a[1]); });
+      fetch('https://api.web3forms.com/submit', {
+        method: 'POST',
+        headers: { Accept: 'application/json' },
+        body: veri
+      }).then(function (r) {
+        return r.json().catch(function () { return {}; }).then(function (j) {
+          if (!r.ok || !j.success) throw new Error('gonderilemedi');
+        });
+      }).then(function () {
+        son = gonderilen;
+        form.reset();
+        oneriButon.hidden = true;
+        yaz('Mesajın geldi! Cevabı ', false, gonderilen.eposta);
+      }).catch(function () {
+        yaz('Gönderilemedi 🙈 Tekrar dene ya da ' + adres + ' adresine yaz.', true);
+      }).then(function () {
+        buton.disabled = false;
+        buton.textContent = 'Gönder';
+      });
+    });
+  }
+
   document.querySelectorAll('[data-sinavlar]').forEach(kur);
   document.querySelectorAll('[data-sayac]').forEach(sayacKur);
+  document.querySelectorAll('[data-iletisim]').forEach(iletisimKur);
   takvimKur();
 })();

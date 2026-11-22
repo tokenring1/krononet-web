@@ -255,3 +255,22 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 .yasal th{background:var(--bg2);font-size:13px;color:var(--dim)}
 .yasal .box{background:var(--bg2);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:16px 0}
 @media (max-width:600px){.yasal h1{font-size:27px}.yasal table{display:block;overflow-x:auto}}
+
+/* Reklam ve iş birliği formu */
+.iletisim{display:grid;gap:16px;padding:22px}
+.iletisim label{display:grid;gap:6px;font-weight:700;font-size:14px}
+.iletisim label small{display:inline;font-weight:400;color:var(--dim2)}
+.iletisim input,.iletisim select,.iletisim textarea{width:100%;font:inherit;font-size:16px;font-weight:400;color:var(--text);background:var(--bg2);border:1px solid var(--line2);border-radius:10px;padding:12px}
+.iletisim textarea{resize:vertical}
+.iletisim input:focus,.iletisim select:focus,.iletisim textarea:focus{outline:none;border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(124,58,237,.15)}
+.iletisim button{justify-content:center;width:100%;border:0;cursor:pointer}
+.iletisim-not{margin:0;color:var(--ok);font-size:14px;font-weight:600}
+.iletisim-adres{text-align:center;color:var(--dim);margin:18px 0 40px}
+.iletisim-adres a{color:var(--accent)}
+.iletisim-not.hata{color:var(--bad)}
+.iletisim button:disabled{opacity:.65;cursor:default}
+.iletisim-kvkk{margin:0;color:var(--dim2);font-size:12px;text-align:center}
+.iletisim-kvkk a{color:inherit;text-decoration:underline}
+.eposta-alan{display:grid;gap:6px}
+.iletisim .eposta-oneri,.iletisim .iletisim-duzelt{display:inline;width:auto;padding:0;background:none;box-shadow:none;color:var(--accent);font:inherit;font-size:14px;font-weight:700;text-align:left;text-decoration:underline}
+.iletisim .eposta-oneri[hidden]{display:none}

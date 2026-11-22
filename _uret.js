@@ -6,6 +6,9 @@ const path = require('path');
 
 const SITE = 'https://krononet.com';
 const PLAY = 'https://play.google.com/store/apps/details?id=com.krononet.app';
+const ISBIRLIGI_EPOSTA = 'destek@krononet.com';
+// Web3Forms erişim anahtarı (herkese açık olması sorun değil). Boşsa form e-posta uygulamasını açar.
+const WEB3FORMS_ANAHTAR = '98a3ace3-5357-4361-bdc7-15ab1bafefc6';
 const bugun = new Date().toISOString().slice(0, 10);
 const play = (k) => `${PLAY}&referrer=${encodeURIComponent(`utm_source=krononet.com&utm_medium=web&utm_campaign=${k}`)}`;
 const kacis = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
@@ -145,9 +148,9 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>
     <div><h4>Araçlar</h4>${ARACLAR.map(([h, ad]) => `<a href="${h}">${ad}</a>`).join('')}</div>
     <div><h4>Programlar</h4><a href="/sinav-takvimi-2027/">2027 Sınav Takvimi</a>${PROGRAMLAR.map((p) => `<a href="/calisma-programi/${p.slug}/">${p.kisa} Çalışma Programı</a>`).join('')}</div>
-    <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="mailto:destek.krononet@gmail.com">İletişim</a></div>
+    <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a></div>
   </div>
-  <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek.krononet@gmail.com</span></div>
+  <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
 </div></footer>
 <script src="/assets/hesap.js?v=${bugun}" defer></script>
 </body>
@@ -391,9 +394,35 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     aciklama: 'Deneme saatini kur, alarm çalsın, netini gir. YKS, LGS, KPSS ve TUS için deneme programı, net takibi, sınav takvimi ve hazır çalışma programları. Öğrencilere ücretsiz.',
     ld: [
       { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Krononet', operatingSystem: 'Android', applicationCategory: 'EducationalApplication', inLanguage: 'tr', url: SITE + '/', downloadUrl: PLAY, image: SITE + '/img/ikon.png', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
-      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Krononet', url: SITE + '/', logo: SITE + '/img/ikon.png', email: 'destek.krononet@gmail.com' },
+      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Krononet', url: SITE + '/', logo: SITE + '/img/ikon.png', email: 'destek@krononet.com' },
       { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Krononet', url: SITE + '/', inLanguage: 'tr' },
       sssLd(sss)] });
+}
+
+// ───────────── İletişim (öneri, sorun, reklam, iş birliği) ─────────────
+// Form Web3Forms ile doğrudan gönderilir; anahtar yoksa e-posta uygulamasını dolu açar.
+{
+  const yol = '/iletisim/';
+  const y = yolHaritasi([[null, 'İletişim']]);
+  const konular = ['Öneri', 'Sorun / şikayet', 'Reklam ve iş birliği', 'Diğer'];
+  SAYFALAR.push({ yol, kampanya: 'iletisim',
+    baslik: 'İletişim – Öneri, Destek, Reklam ve İş Birliği | Krononet',
+    aciklama: 'Krononet ekibine yazın: öneri, sorun ve şikayetler, reklam ve iş birliği için iletişim formu.',
+    ld: [y.ld],
+    govde: `${y.html}${baslikBlok('Bize Yaz', 'Öneri, sorun, reklam ya da iş birliği. Krono okuyor 🥔', 'normal')}
+<div class="dar"><form class="kart iletisim" data-iletisim="${ISBIRLIGI_EPOSTA}" data-anahtar="${WEB3FORMS_ANAHTAR}">
+  <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
+  <label>Adın<input name="ad" required maxlength="80" autocomplete="name"></label>
+  <div class="eposta-alan"><label>E-postan<input name="eposta" type="email" required maxlength="120" autocomplete="email"></label>
+  <button class="eposta-oneri" type="button" hidden></button></div>
+  <label><span>Kurum / kanal <small>(isteğe bağlı)</small></span><input name="kurum" maxlength="100" autocomplete="organization"></label>
+  <label>Konu<select name="konu">${konular.map((k) => `<option>${k}</option>`).join('')}</select></label>
+  <label>Mesajın<textarea name="mesaj" required rows="6" maxlength="2000"></textarea></label>
+  <button class="btn buyuk" type="submit">Gönder</button>
+  <p class="iletisim-not" role="status" hidden></p>
+  <p class="iletisim-kvkk">Bilgilerini yalnız sana dönmek için kullanırız. <a href="/privacy.html">Gizlilik</a></p>
+</form>
+<p class="iletisim-adres">Doğrudan yaz: <a href="mailto:${ISBIRLIGI_EPOSTA}?subject=Krononet"><b>${ISBIRLIGI_EPOSTA}</b></a></p></div>` });
 }
 
 // ───────────── Yasal sayfalar (metin _yasal/ içinde, aynen kullanılır) ─────────────
