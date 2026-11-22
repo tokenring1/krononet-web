@@ -420,7 +420,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
   <label>Mesajın<textarea name="mesaj" required rows="6" maxlength="2000"></textarea></label>
   <button class="btn buyuk" type="submit">Gönder</button>
   <p class="iletisim-not" role="status" hidden></p>
-  <p class="iletisim-kvkk">Bilgilerini yalnız sana dönmek için kullanırız. <a href="/privacy.html">Gizlilik</a></p>
+  <p class="iletisim-kvkk">Bilgilerin, sana dönebilmemiz için form hizmet sağlayıcımız üzerinden bize iletilir.</p>
 </form>
 <p class="iletisim-adres">Doğrudan yaz: <a href="mailto:${ISBIRLIGI_EPOSTA}?subject=Krononet"><b>${ISBIRLIGI_EPOSTA}</b></a></p></div>` });
 }
