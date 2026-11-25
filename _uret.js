@@ -153,6 +153,7 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
   <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
 </div></footer>
 <script src="/assets/hesap.js?v=${bugun}" defer></script>
+<script src="/assets/sayac.js?v=${bugun}" defer></script>
 </body>
 </html>
 `;
