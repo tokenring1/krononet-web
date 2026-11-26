@@ -148,7 +148,7 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>
     <div><h4>Araçlar</h4>${ARACLAR.map(([h, ad]) => `<a href="${h}">${ad}</a>`).join('')}</div>
     <div><h4>Programlar</h4><a href="/sinav-takvimi-2027/">2027 Sınav Takvimi</a>${PROGRAMLAR.map((p) => `<a href="/calisma-programi/${p.slug}/">${p.kisa} Çalışma Programı</a>`).join('')}</div>
-    <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a></div>
+    <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/krono-cikartma/">Krono Çıkartmaları</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a></div>
   </div>
   <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
 </div></footer>
@@ -424,6 +424,24 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
   <p class="iletisim-kvkk">Bilgilerin, sana dönebilmemiz için form hizmet sağlayıcımız üzerinden bize iletilir.</p>
 </form>
 <p class="iletisim-adres">Doğrudan yaz: <a href="mailto:${ISBIRLIGI_EPOSTA}?subject=Krononet"><b>${ISBIRLIGI_EPOSTA}</b></a></p></div>` });
+}
+
+// ───────────── Krono çıkartmaları (WhatsApp, Sticker.ly paketi) ─────────────
+// Görseller: Krononet/pazarlama/cikartma (python uret.py) → img/cikartma/. Linke basış sayaçta 'cikartma'.
+const STICKERLY = 'https://sticker.ly/s/7ZT5LL';
+{
+  const yol = '/krono-cikartma/';
+  const y = yolHaritasi([[null, 'Krono Çıkartmaları']]);
+  const dosyalar = fs.readdirSync(path.join(__dirname, 'img', 'cikartma')).filter((f) => f.endsWith('.webp')).sort();
+  const buton = `<a class="btn buyuk" href="${STICKERLY}" data-sayac="cikartma" rel="noopener">WhatsApp'a ekle 🥔</a>`;
+  SAYFALAR.push({ yol, kampanya: 'cikartma',
+    baslik: 'Krono WhatsApp Çıkartmaları – Ücretsiz Sticker Paketi | Krononet',
+    aciklama: 'Krononet\'in patates maskotu Krono\'nun 21 WhatsApp çıkartması: Aferin, Yandım, Bittim, Uykum var, Bol şans! Ücretsiz, tek dokunuşla ekle.',
+    ld: [y.ld],
+    govde: `${y.html}${baslikBlok('Krono Çıkartmaları', '21 çıkartma · ücretsiz · WhatsApp', 'normal')}
+<div class="dar"><div class="kart cikartma-ekle">${buton}<small>Telefonda aç → Sticker.ly → WhatsApp'a ekle</small></div>
+<div class="cikartmalar">${dosyalar.map((f) => `<img src="/img/cikartma/${f}" alt="" width="512" height="512" loading="lazy">`).join('')}</div>
+${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe filizlenir, ara verirsen seni özler.')}</div>` });
 }
 
 // ───────────── Yasal sayfalar (metin _yasal/ içinde, aynen kullanılır) ─────────────

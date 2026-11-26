@@ -274,3 +274,10 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 .eposta-alan{display:grid;gap:6px}
 .iletisim .eposta-oneri,.iletisim .iletisim-duzelt{display:inline;width:auto;padding:0;background:none;box-shadow:none;color:var(--accent);font:inherit;font-size:14px;font-weight:700;text-align:left;text-decoration:underline}
 .iletisim .eposta-oneri[hidden]{display:none}
+/* Krono çıkartmaları */
+.cikartma-ekle{display:flex;flex-direction:column;align-items:center;gap:10px;text-align:center}
+.cikartma-ekle .btn{background:#25d366;box-shadow:0 14px 28px -14px rgba(37,211,102,.7)}
+.cikartma-ekle small{color:var(--dim2);font-size:13px}
+.cikartmalar{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:10px;margin-top:22px}
+.cikartmalar img{width:100%;height:auto;aspect-ratio:1;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px}
+@media (max-width:600px){.cikartmalar{grid-template-columns:repeat(3,1fr);gap:8px}}
