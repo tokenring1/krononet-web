@@ -98,6 +98,7 @@ const MENU = [
   ['/calisma-programi/', 'Çalışma Programları'],
   ['/yks-kac-gun-kaldi/', 'Geri Sayım'],
   ['/#kimler', 'Veli & Koç'],
+  ['/krono-cikartma/', 'Çıkartmalar'],
 ];
 const ARACLAR = [
   ['/yks-net-hesaplama/', 'YKS Net Hesaplama', 'TYT · AYT · YDT', '🧮'],
@@ -385,6 +386,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     <div class="kutu krono"><img src="/img/kizarmis.webp" alt="Krono kızardı" width="100" height="100" loading="lazy"><b>Kızardı</b><span>Bugün çok çalıştın</span></div>
     <div class="kutu krono"><img src="/img/ozlemis.webp" alt="Krono özledi" width="100" height="100" loading="lazy"><b>Özledi</b><span>Birkaç gündür yoksun</span></div>
   </div>
+  <div class="ortala" style="margin-top:24px"><a class="btn buyuk" href="/krono-cikartma/" style="background:#25d366;box-shadow:0 14px 28px -14px rgba(37,211,102,.7)">Krono çıkartmalarını WhatsApp'a ekle 🥔</a></div>
 </div></section>
 
 <section class="blok renkli"><div class="wrap">${sssBlok(sss)}</div></section>
