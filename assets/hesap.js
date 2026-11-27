@@ -24,6 +24,10 @@
     kpss: { ad: 'KPSS', carpan: 0.25, gruplar: [
       { ad: 'Genel Yetenek', dersler: [['Türkçe', 30], ['Matematik', 30]] },
       { ad: 'Genel Kültür', dersler: [['Tarih', 27], ['Coğrafya', 18], ['Vatandaşlık', 9], ['Güncel Bilgiler', 6]] }
+    ] },
+    // ÖSYM 2026-TUS kılavuzu md. 1.3: iki test, 100'er soru, 135'er dakika; yanlışın dörtte biri düşülür.
+    tus: { ad: 'TUS', carpan: 0.25, gruplar: [
+      { ad: 'TUS', dersler: [['Temel Tıp Bilimleri', 100], ['Klinik Tıp Bilimleri', 100]] }
     ] }
   };
 

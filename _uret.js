@@ -32,7 +32,7 @@ const aralik = (a, b) => {
 const TAKVIM = [
   ['YÖKDİL/1', 'dil', 'ÖSYM', '2027-02-28', null, '2027-01-12', '2027-01-20', '2027-03-26'],
   ['MSÜ', 'lise', 'ÖSYM', '2027-03-20', null, '2027-01-13', '2027-02-10', '2027-04-15', 'Millî Savunma Üniversitesi'],
-  ['TUS 1. Dönem', 'tip', 'ÖSYM', '2027-03-27', null, '2027-02-02', '2027-02-10', '2027-04-22'],
+  ['TUS 1. Dönem', 'tip', 'ÖSYM', '2027-03-27', null, '2027-02-02', '2027-02-10', '2027-04-22', null, '/tus-kac-gun-kaldi/'],
   ['YDS/1', 'dil', 'ÖSYM', '2027-03-28', null, '2027-02-03', '2027-02-11', '2027-04-21'],
   ['ALES/1', 'dil', 'ÖSYM', '2027-04-18', null, '2027-02-24', '2027-03-04', '2027-05-07'],
   ['YDUS', 'tip', 'ÖSYM', '2027-05-02', null, null, null, '2027-06-04'],
@@ -107,6 +107,8 @@ const ARACLAR = [
   ['/yks-kac-gun-kaldi/', 'YKS\'ye Kaç Gün Kaldı?', '19 Haziran 2027', '⏳'],
   ['/lgs-kac-gun-kaldi/', 'LGS\'ye Kaç Gün Kaldı?', '13 Haziran 2027', '⏳'],
   ['/kpss-kac-gun-kaldi/', 'KPSS\'ye Kaç Gün Kaldı?', '12 Eylül 2027', '⏳'],
+  ['/tus-net-hesaplama/', 'TUS Net Hesaplama', 'Temel · Klinik Tıp Bilimleri', '🧮'],
+  ['/tus-kac-gun-kaldi/', 'TUS\'a Kaç Gün Kaldı?', '27 Mart 2027', '⏳'],
 ];
 
 function sablon({ yol, baslik, aciklama, govde, ld = [], kampanya = 'site', tamGenislik = false }) {
@@ -244,6 +246,26 @@ aracSayfasi({ yol: '/kpss-kac-gun-kaldi/', h1: 'KPSS\'ye kaç gün kaldı?', kro
     ['2027 KPSS ne zaman?', 'ÖSYM\'nin 2027 takvimine göre KPSS Lisans Genel Yetenek–Genel Kültür 12 Eylül 2027 Pazar, Alan Bilgisi 18–19 Eylül 2027. Başvurular 8–19 Temmuz 2027.'],
     ['KPSS\'ye nasıl çalışmalıyım?', 'Hafta içi akşam kısa soru bankası testleri, hafta sonu tam deneme iyi bir düzendir. <a href="/calisma-programi/kpss/">KPSS haftalık çalışma programına</a> bak.']] });
 
+// TUS: ÖSYM 2026-TUS 1. Dönem kılavuzu md. 1.3 (TTBT 10.15, KTBT 14.45; 100'er soru, 135'er dk; yanlışın 1/4'ü düşülür).
+aracSayfasi({ yol: '/tus-net-hesaplama/', h1: 'TUS Net Hesaplama', krono: 'odakli', kampanya: 'tus-net',
+  baslik: 'TUS Net Hesaplama 2027 – Temel ve Klinik Tıp Bilimleri | Krononet',
+  aciklama: 'TUS netini hesapla: Temel Tıp Bilimleri ve Klinik Tıp Bilimleri testleri, 100\'er soru. 4 yanlış 1 doğruyu götürür.',
+  alt: 'Temel + Klinik Tıp Bilimleri · 4 yanlış 1 doğru', arac: '<div data-sinavlar="tus"></div>',
+  sss: [
+    ['TUS net nasıl hesaplanır?', 'Net = Doğru − (Yanlış ÷ 4). Örneğin Temel Tıp\'ta 70 doğru 20 yanlış yaptıysan netin 70 − 5 = 65 olur. Boş bıraktığın sorular netini etkilemez.'],
+    ['TUS kaç soru, kaç dakika?', 'İki test var: Temel Tıp Bilimleri Testi (sabah) ve Klinik Tıp Bilimleri Testi (öğleden sonra). Her biri 100 soru ve 135 dakika.'],
+    ['Bu araç TUS puanımı hesaplıyor mu?', 'Hayır. TUS puanı, her testin ham puanı standart puana çevrilip ağırlıklandırılarak ÖSYM tarafından hesaplanır. Bu araç yalnızca neti hesaplar.'],
+    ['Girdiğim netler kaydediliyor mu?', 'Yalnızca kendi tarayıcında durur, hiçbir yere gönderilmez.']] });
+
+aracSayfasi({ yol: '/tus-kac-gun-kaldi/', h1: 'TUS\'a kaç gün kaldı?', krono: 'odakli', kampanya: 'tus-sayac',
+  baslik: 'TUS\'a Kaç Gün Kaldı? 2027 TUS Geri Sayım | Krononet',
+  aciklama: '2027 TUS 1. dönemine kaç gün kaldı? ÖSYM takvimine göre 27 Mart 2027 Cumartesi; 2. dönem 22 Ağustos 2027 Pazar.',
+  alt: '1. Dönem · 27 Mart 2027 Cumartesi', arac: sayacHtml('2027-03-27T10:15:00+03:00', 'TUS 1. Dönem · 27 Mart 2027 Cumartesi · 2. Dönem 22 Ağustos 2027 Pazar'),
+  sss: [
+    ['2027 TUS ne zaman?', 'ÖSYM\'nin 2027 takvimine göre 1. dönem 27 Mart 2027 Cumartesi (başvuru 2–10 Şubat, sonuç 22 Nisan), 2. dönem 22 Ağustos 2027 Pazar (başvuru 5–13 Temmuz, sonuç 16 Eylül).'],
+    ['TUS kaç soru, kaç dakika?', 'Temel Tıp Bilimleri ve Klinik Tıp Bilimleri olmak üzere iki test; her biri 100 soru, 135 dakika. Netini <a href="/tus-net-hesaplama/">TUS net hesaplama</a> ile bul.'],
+    ['Tarihler kesin mi?', 'Tarihler ÖSYM\'nin 28 Ekim 2026\'da yayımladığı 2027 takvimine dayanır. Başvuru öncesi <a href="https://www.osym.gov.tr" rel="nofollow">osym.gov.tr</a> duyurularını kontrol et. Tüm sınavlar için <a href="/sinav-takvimi-2027/">2027 sınav takvimine</a> bak.']] });
+
 // ───────────── Sınav takvimi ─────────────
 {
   const yol = '/sinav-takvimi-2027/';
@@ -364,6 +386,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     <div class="kutu rol"><img src="/img/veli.webp" alt="" width="120" height="120" loading="lazy"><h3>Veli</h3><span class="etiket">Ücretsiz</span><ul><li>Çocuğunun ilerlemesini gör</li><li>Net bildirimleri</li><li>6 haneli kodla bağlan</li><li>3 öğrenciye kadar</li></ul></div>
     <div class="kutu rol"><img src="/img/koc.webp" alt="" width="120" height="120" loading="lazy"><h3>Eğitim Koçu</h3><span class="etiket mor">Ücretsiz başla · Premium</span><ul><li>Grup kur, kodla öğrenci ekle</li><li>Program şablonu gönder</li><li>Hazır paketler (TYT, AYT, LGS, KPSS)</li><li>Öğrenci ilerleme paneli</li></ul></div>
   </div>
+  <div class="ortala" style="margin-top:24px;display:flex;gap:10px;flex-wrap:wrap;justify-content:center"><a class="btn cizgi" href="/ornek/krononet-ornek-ogrenci-raporu.pdf" target="_blank" rel="noopener">📄 Örnek öğrenci raporu</a><a class="btn cizgi" href="/ornek/krononet-ornek-koc-raporu.pdf" target="_blank" rel="noopener">📄 Örnek koç raporu</a></div>
 </div></section>
 
 <section class="blok renkli"><div class="wrap">
@@ -374,7 +397,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     <div class="kutu"><div class="ikon">📊</div><b>Net analizi</b><span>Ders bazında net yüzdesi; sınavlar arası karşılaştırılabilir.</span></div>
     <div class="kutu"><div class="ikon">📚</div><b>Hazır programlar</b><span>Sınavına göre haftalık paket, tek dokunuşla kurulur.</span></div>
     <div class="kutu"><div class="ikon">🏷️</div><b>180+ yayınevi</b><span>Kitabını listeden seç, dersine ve test sayısına göre programın kurulsun.</span></div>
-    <div class="kutu"><div class="ikon">📄</div><b>PDF rapor</b><span>Gelişimini rapor olarak velinle ya da koçunla paylaş.</span></div>
+    <div class="kutu"><div class="ikon">📄</div><b>PDF rapor</b><span>Gelişimini rapor olarak velinle ya da koçunla paylaş. <a href="/ornek/krononet-ornek-ogrenci-raporu.pdf" target="_blank" rel="noopener">Örneğe bak</a></span></div>
   </div>
 </div></section>
 
