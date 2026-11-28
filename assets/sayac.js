@@ -9,7 +9,7 @@
 
   var sayfa = location.pathname.toLowerCase().replace(/index\.html$/, '').slice(0, 80) || '/';
 
-  function say(olay) {
+  function say(olay, ozelSayfa) {
     try {
       fetch(URL, {
         method: 'POST',
@@ -19,19 +19,27 @@
           'Content-Profile': 'krononet',
           apikey: KEY
         },
-        body: JSON.stringify({ p_sayfa: sayfa, p_olay: olay })
+        body: JSON.stringify({ p_sayfa: ozelSayfa || sayfa, p_olay: olay })
       }).catch(function () {});
     } catch (e) {}
   }
 
   say('goruntu');
 
-  // Play linki (sol/orta tık) ve çıkartma linkleri (data-sayac="cikartma")
+  // Play linki (sol/orta tık), çıkartma linkleri (data-sayac="cikartma"),
+  // Krono Seçkisi: "YouTube'da izle" (data-sayac="youtube") ve "eskimiş mi?" (data-sayac="eski").
+  // data-sayac-yer verilirse sayfa yolunun sonuna eklenir → hoca başına sayım
+  // (ör. /hoca-rehberi/lgs-matematik/<kanal kimliği>). SQL: scripts/site_sayac_hoca_rehberi.sql
+  var OLAYLAR = { cikartma: 1, youtube: 1, eski: 1 };
   function tik(e) {
-    var a = e.target && e.target.closest ? e.target.closest('a') : null;
-    if (!a) return;
-    if (a.getAttribute('data-sayac') === 'cikartma') return say('cikartma');
-    if (/play\.google\.com/.test(a.href)) say('play');
+    var el = e.target && e.target.closest ? e.target.closest('[data-sayac], a') : null;
+    if (!el) return;
+    var olay = el.getAttribute('data-sayac');
+    if (olay && OLAYLAR[olay]) {
+      var yer = (el.getAttribute('data-sayac-yer') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '');
+      return say(olay, yer ? sayfa.replace(/\/$/, '') + '/' + yer : null);
+    }
+    if (el.href && /play\.google\.com/.test(el.href)) say('play');
   }
   document.addEventListener('click', tik, true);
   document.addEventListener('auxclick', tik, true);

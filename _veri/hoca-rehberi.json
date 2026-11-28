@@ -1,0 +1,605 @@
+{
+  "uretim": "2026-11-28T14:35:11.684Z",
+  "donem": {
+    "sezon": "2026–27",
+    "no": 1,
+    "kod": "2026-27-1",
+    "ad": "1. Dönem",
+    "aralik": "Eylül–Ocak"
+  },
+  "sinavlar": [
+    {
+      "kod": "tyt",
+      "ad": "TYT",
+      "dersler": [
+        {
+          "kod": "turkce",
+          "ad": "Türkçe",
+          "slug": "tyt-turkce",
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Deniz Hoca",
+              "kanalId": "UC_ke4VQZo9TewOf-p-LSx_Q",
+              "listeId": "PL8_9wYRykg9IQkyAROgN_DjNUs2IQRe0K",
+              "liste": "Short TYT Türkçe",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 395,
+              "konu": null,
+              "sonVideo": "2026-11-19T14:48:28Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuları baştan anlatan bir seri: 395 video, kısa ve öz tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Türkçenin Matematiği",
+              "kanalId": "UCCAmWzulVvB1DjnR5IQCTUQ",
+              "listeId": "PLkS4qTSqMqqgBhzLqKM5gTIrikU_tnYgn",
+              "liste": "2027 TYT Türkçe Soru Bankası Kampı / 21 günde TYT Türkçe",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 21,
+              "konu": null,
+              "sonVideo": "2026-11-25T15:30:09Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 21 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Benim Hocam",
+              "kanalId": "UCjLv1XVYi5K4Pq33lY0K22w",
+              "listeId": "PLIjW80kTq3VU",
+              "liste": "2027 / TYT Türkçe Video Ders Notları - Konu Anlatım Videoları - Kadir GÜMÜŞ",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 40,
+              "konu": null,
+              "sonVideo": "2026-08-28T14:00:20Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 40 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
+        },
+        {
+          "kod": "matematik",
+          "ad": "Matematik",
+          "slug": "tyt-matematik",
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Mert Hoca",
+              "kanalId": "UCzMVi_CPx_XB9uhMl4uWR9g",
+              "listeId": "PLYh67QmhXVyA",
+              "liste": "TYT Matematik Konu Anlatımı - 2027",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 175,
+              "konu": null,
+              "sonVideo": "2026-07-17T10:00:32Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 175 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Çılgın Profesör",
+              "kanalId": "UCYRVqnPosTp1HdyE1ePcE9w",
+              "listeId": "PL2yyBHe8fLzVzjak6a60auqBLT8sbFS-F",
+              "liste": "YKS Matematik Çıkmış Soru Çözümleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 27,
+              "konu": null,
+              "sonVideo": "2026-06-24T06:30:05Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 27 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Bıyıklı Matematik",
+              "kanalId": "UCxHSLxJcuZ8SpF5zgJeQ8Cg",
+              "listeId": "PL2wqvRc1FjTlt-yzGniaw8APzbPI4fTxm",
+              "liste": "55 Günde TYT Matematik Kampı Bıyıklı Matematik 2027",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 118,
+              "konu": null,
+              "sonVideo": "2026-07-27T09:30:26Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 118 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
+        },
+        {
+          "kod": "geometri",
+          "ad": "Geometri",
+          "slug": "tyt-geometri",
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Kenan Kara ile Geometri",
+              "kanalId": "UC1X0FciySnrdUZld0O_tDXw",
+              "listeId": "PLHOH0vOSZTZPP_GPOcAPdjSL0Z4PoRstw",
+              "liste": "GEOMETRİ KONU ANLATIMI | TYT-AYT | 2026 Tayfa",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 110,
+              "konu": null,
+              "sonVideo": "2025-11-21T14:00:17Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 110 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Eyüp B. Matematik Geometri",
+              "kanalId": "UCbv-0vMCnLqwlZXUWoI4a5w",
+              "listeId": "PLto0Y-Oz3y1r6p8MM-oa8gzAVk4xvIj5V",
+              "liste": "1SoruYorum TYT",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 46,
+              "konu": null,
+              "sonVideo": "2026-11-23T15:06:33Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 46 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Sıfırdan Sonsuza Matematik",
+              "kanalId": "UCUjQPFdtqTdWmpRteR9q9Tw",
+              "listeId": "PLKnwXmWGonPkIQZJI8NvSUAyTGWq1yW2m",
+              "liste": "14 Günde Geometri TYT/AYT",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 15,
+              "konu": null,
+              "sonVideo": "2026-05-31T15:00:27Z",
+              "tempo": "Derinlemesine",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 15 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
+        },
+        {
+          "kod": "fizik",
+          "ad": "Fizik",
+          "slug": "tyt-fizik",
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Özcan Aykın FİZİK",
+              "kanalId": "UC_IRxSYYyDa4Li9lxAM4xbQ",
+              "listeId": "PLhhV4F6NB0-uEPdZncMf_qb0tSKyBM-Lf",
+              "liste": "2027 - 55 Günde TYT Fizik Kampı",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 119,
+              "konu": null,
+              "sonVideo": "2026-07-01T14:28:12Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 119 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Fizik.Net.Tr-Ahmet Yılmaz",
+              "kanalId": "UCJuVuV2acrUKy6IWE5gGN4Q",
+              "listeId": "PL-Lp5P_OETvLeeR1-FPPRyjLtp8t04CUV",
+              "liste": "Hız Yayınları TYT Fizik Soru Bankası",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 142,
+              "konu": null,
+              "sonVideo": "2026-09-11T22:17:17Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 142 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "VIP FİZİK",
+              "kanalId": "UCQx5edSyK65ZO28gRZ60xUA",
+              "listeId": "PL9mxuVBieFNG23pUXRbY1MdCu70McJRy8",
+              "liste": "TYT Check Up Fizik 2026",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 16,
+              "konu": null,
+              "sonVideo": "2026-02-23T16:30:00Z",
+              "tempo": "Derinlemesine",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 16 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
+        },
+        {
+          "kod": "kimya",
+          "ad": "Kimya",
+          "slug": "tyt-kimya",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "biyoloji",
+          "ad": "Biyoloji",
+          "slug": "tyt-biyoloji",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "tarih",
+          "ad": "Tarih",
+          "slug": "tyt-tarih",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "cografya",
+          "ad": "Coğrafya",
+          "slug": "tyt-cografya",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "felsefe",
+          "ad": "Felsefe",
+          "slug": "tyt-felsefe",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "din",
+          "ad": "Din Kültürü",
+          "slug": "tyt-din",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        }
+      ]
+    },
+    {
+      "kod": "ayt",
+      "ad": "AYT",
+      "dersler": [
+        {
+          "kod": "matematik",
+          "ad": "Matematik",
+          "slug": "ayt-matematik",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "geometri",
+          "ad": "Geometri",
+          "slug": "ayt-geometri",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "fizik",
+          "ad": "Fizik",
+          "slug": "ayt-fizik",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "kimya",
+          "ad": "Kimya",
+          "slug": "ayt-kimya",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "biyoloji",
+          "ad": "Biyoloji",
+          "slug": "ayt-biyoloji",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "edebiyat",
+          "ad": "Türk Edebiyatı",
+          "slug": "ayt-edebiyat",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "tarih",
+          "ad": "Tarih",
+          "slug": "ayt-tarih",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "cografya",
+          "ad": "Coğrafya",
+          "slug": "ayt-cografya",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "felsefe",
+          "ad": "Felsefe Grubu",
+          "slug": "ayt-felsefe",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "din",
+          "ad": "Din Kültürü",
+          "slug": "ayt-din",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "ydt",
+          "ad": "Yabancı Dil (YDT)",
+          "slug": "ayt-ydt",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        }
+      ]
+    },
+    {
+      "kod": "lgs",
+      "ad": "LGS",
+      "dersler": [
+        {
+          "kod": "turkce",
+          "ad": "Türkçe",
+          "slug": "lgs-turkce",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "matematik",
+          "ad": "Matematik",
+          "slug": "lgs-matematik",
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Partikül Matematik",
+              "kanalId": "UCRnT96PJOr4KeMEjhizEMfg",
+              "listeId": "PLoxGVWRHfg5jTrFWCEq8WA2YMey_3quzB",
+              "liste": "LGS 2026 Kampı",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 51,
+              "konu": "12/12",
+              "sonVideo": "2026-05-13T14:00:35Z",
+              "tempo": "Dengeli",
+              "not": "12 ünitenin hepsi tek kampta; baştan başlayıp sınava kadar götüren uzun soluklu bir seri.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "tonguç 8. Sınıf",
+              "kanalId": "UCPdN4Vx2DogwmjDJCkyVcXQ",
+              "listeId": "PLH202Am-t4LIKK0OO16NQ-KDezOsVBxSM",
+              "liste": "LGS Matematik | tonguçCUP #LGS2025",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 30,
+              "konu": "12/12",
+              "sonVideo": "2025-04-28T16:01:21Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 12 ünitenin hepsinde soru çözümü var.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Çopur Hoca",
+              "kanalId": "UChEl9rRzsv6ytZiDytGABdA",
+              "listeId": "PLXxILn-tVjICi2yktMIg5xxWtkPOl6Yt-",
+              "liste": "LGS 2025 | 8. Sınıf Matematik",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 44,
+              "konu": "12/12",
+              "sonVideo": "2025-04-15T16:01:22Z",
+              "tempo": "Dengeli",
+              "not": "Bütün üniteleri baştan sona toparlıyor; sınav öncesi tekrar turu için.",
+              "donemSayisi": 1
+            }
+          ]
+        },
+        {
+          "kod": "fen",
+          "ad": "Fen Bilimleri",
+          "slug": "lgs-fen",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "ingilizce",
+          "ad": "İngilizce",
+          "slug": "lgs-ingilizce",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "inkilap",
+          "ad": "İnkılap Tarihi",
+          "slug": "lgs-inkilap",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "din",
+          "ad": "Din Kültürü",
+          "slug": "lgs-din",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        }
+      ]
+    },
+    {
+      "kod": "kpss",
+      "ad": "KPSS",
+      "dersler": [
+        {
+          "kod": "turkce",
+          "ad": "Türkçe",
+          "slug": "kpss-turkce",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "matematik",
+          "ad": "Matematik",
+          "slug": "kpss-matematik",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "tarih",
+          "ad": "Tarih",
+          "slug": "kpss-tarih",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "cografya",
+          "ad": "Coğrafya",
+          "slug": "kpss-cografya",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "vatandaslik",
+          "ad": "Vatandaşlık",
+          "slug": "kpss-vatandaslik",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "guncel",
+          "ad": "Güncel Bilgiler",
+          "slug": "kpss-guncel",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        }
+      ]
+    },
+    {
+      "kod": "tus",
+      "ad": "TUS",
+      "dersler": [
+        {
+          "kod": "anatomi",
+          "ad": "Anatomi",
+          "slug": "tus-anatomi",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "fizyoloji",
+          "ad": "Fizyoloji",
+          "slug": "tus-fizyoloji",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "biyokimya",
+          "ad": "Biyokimya",
+          "slug": "tus-biyokimya",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "mikrobiyoloji",
+          "ad": "Mikrobiyoloji",
+          "slug": "tus-mikrobiyoloji",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "patoloji",
+          "ad": "Patoloji",
+          "slug": "tus-patoloji",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "farmakoloji",
+          "ad": "Farmakoloji",
+          "slug": "tus-farmakoloji",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "dahiliye",
+          "ad": "Dahiliye",
+          "slug": "tus-dahiliye",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "pediatri",
+          "ad": "Pediatri",
+          "slug": "tus-pediatri",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "cerrahi",
+          "ad": "Genel Cerrahi",
+          "slug": "tus-cerrahi",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        },
+        {
+          "kod": "kadin_dogum",
+          "ad": "Kadın Doğum",
+          "slug": "tus-kadin-dogum",
+          "hazir": false,
+          "tarih": null,
+          "hocalar": []
+        }
+      ]
+    }
+  ],
+  "muhur": {
+    "buyuk": "<svg class=\"muhur\" viewBox=\"0 0 166 160\" role=\"img\" aria-label=\"Krono Seçkisi 2026–27 · 1. DÖNEM\"><defs>\n    <radialGradient id=\"kmag\" cx=\"38%\" cy=\"32%\"><stop offset=\"0\" stop-color=\"#f8e7a1\"/><stop offset=\".55\" stop-color=\"#d6aa35\"/><stop offset=\"1\" stop-color=\"#a77b14\"/></radialGradient><path id=\"kmu\" d=\"M21,60 A39,39 0 0,1 99,60\"/><path id=\"kma\" d=\"M20.40,70.61 A41,41 0 0,0 80.50,95.51\"/></defs>\n  <path d=\"M60.00,1.00 L65.93,7.33 L73.13,2.48 L77.50,9.97 L85.60,6.84 L88.20,15.12 L96.79,13.87 L97.48,22.52 L106.13,23.21 L104.88,31.80 L113.16,34.40 L110.03,42.50 L117.52,46.87 L112.67,54.07 L119.00,60.00 L112.67,65.93 L117.52,73.13 L110.03,77.50 L113.16,85.60 L104.88,88.20 L106.13,96.79 L97.48,97.48 L96.79,106.13 L88.20,104.88 L85.60,113.16 L77.50,110.03 L73.13,117.52 L65.93,112.67 L60.00,119.00 L54.07,112.67 L46.87,117.52 L42.50,110.03 L34.40,113.16 L31.80,104.88 L23.21,106.13 L22.52,97.48 L13.87,96.79 L15.12,88.20 L6.84,85.60 L9.97,77.50 L2.48,73.13 L7.33,65.93 L1.00,60.00 L7.33,54.07 L2.48,46.87 L9.97,42.50 L6.84,34.40 L15.12,31.80 L13.87,23.21 L22.52,22.52 L23.21,13.87 L31.80,15.12 L34.40,6.84 L42.50,9.97 L46.87,2.48 L54.07,7.33 Z\" fill=\"url(#kmag)\"/>\n  <circle cx=\"60\" cy=\"60\" r=\"50\" fill=\"#3b0f5c\"/>\n  <circle cx=\"60\" cy=\"60\" r=\"47\" fill=\"none\" stroke=\"#f0abfc\" stroke-width=\".8\"/>\n  <circle cx=\"60\" cy=\"60\" r=\"29\" fill=\"none\" stroke=\"#f0abfc\" stroke-width=\".6\" opacity=\".6\"/>\n  <g transform=\"translate(60 61) scale(0.6) translate(-60 -60)\"><path d=\"M49 37 L49.6 83\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M51 61 L70 39 M51 61 L71 84\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linecap=\"round\" fill=\"none\"/></g><path d=\"M66.5 45 q3.4 -5.4 8 -4 q-1.4 5.4 -8 4z\" fill=\"#4ade80\"/>\n  <text font-family=\"Inter,sans-serif\" font-size=\"8\" font-weight=\"800\" fill=\"#f8e7a1\" letter-spacing=\"1.9\"><textPath href=\"#kmu\" startOffset=\"50%\" text-anchor=\"middle\">KRONO SEÇKİSİ</textPath></text>\n  <text font-family=\"Inter,sans-serif\" font-size=\"6\" font-weight=\"700\" fill=\"#f8e7a1\" letter-spacing=\".45\"><textPath href=\"#kma\" startOffset=\"50%\" text-anchor=\"middle\" dominant-baseline=\"hanging\">2026–27 · 1. DÖNEM</textPath></text>\n  <image href=\"https://krononet.com/img/filiz.webp\" x=\"80\" y=\"70\" width=\"88\" height=\"88\"/>\n</svg>",
+    "kucuk": "<svg class=\"muhur-kucuk\" viewBox=\"0 0 120 120\" role=\"img\" aria-label=\"Krono Seçkisi\"><defs><radialGradient id=\"kkag\" cx=\"38%\" cy=\"32%\"><stop offset=\"0\" stop-color=\"#f8e7a1\"/><stop offset=\".55\" stop-color=\"#d6aa35\"/><stop offset=\"1\" stop-color=\"#a77b14\"/></radialGradient></defs>\n  <path d=\"M60.00,1.00 L68.13,8.64 L78.23,3.89 L83.61,13.67 L94.68,12.27 L96.77,23.23 L107.73,25.32 L106.33,36.39 L116.11,41.77 L111.36,51.87 L119.00,60.00 L111.36,68.13 L116.11,78.23 L106.33,83.61 L107.73,94.68 L96.77,96.77 L94.68,107.73 L83.61,106.33 L78.23,116.11 L68.13,111.36 L60.00,119.00 L51.87,111.36 L41.77,116.11 L36.39,106.33 L25.32,107.73 L23.23,96.77 L12.27,94.68 L13.67,83.61 L3.89,78.23 L8.64,68.13 L1.00,60.00 L8.64,51.87 L3.89,41.77 L13.67,36.39 L12.27,25.32 L23.23,23.23 L25.32,12.27 L36.39,13.67 L41.77,3.89 L51.87,8.64 Z\" fill=\"url(#kkag)\"/><circle cx=\"60\" cy=\"60\" r=\"49\" fill=\"#3b0f5c\"/><g transform=\"translate(60 61) scale(0.95) translate(-60 -60)\"><path d=\"M49 37 L49.6 83\" stroke=\"#ffffff\" stroke-width=\"9\" stroke-linecap=\"round\" fill=\"none\"/><path d=\"M51 61 L70 39 M51 61 L71 84\" stroke=\"#ffffff\" stroke-width=\"4.2\" stroke-linecap=\"round\" fill=\"none\"/></g></svg>"
+  }
+}
