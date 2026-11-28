@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-28T14:35:11.684Z",
+  "uretim": "2026-11-28T15:27:07.432Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -48,17 +48,17 @@
               "donemSayisi": 1
             },
             {
-              "ad": "Benim Hocam",
-              "kanalId": "UCjLv1XVYi5K4Pq33lY0K22w",
-              "listeId": "PLIjW80kTq3VU",
-              "liste": "2027 / TYT Türkçe Video Ders Notları - Konu Anlatım Videoları - Kadir GÜMÜŞ",
+              "ad": "Rüştü Hoca ile Türkçe",
+              "kanalId": "UCyohoF5P2JFvc3KLLZRwDug",
+              "listeId": "PLJMIDa91CHjc",
+              "liste": "2027 YKS | Dil Bilgisinin Ritmi | Yeni Kamp | Sil Baştan",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 40,
+              "video": 17,
               "konu": null,
-              "sonVideo": "2026-08-28T14:00:20Z",
-              "tempo": "Derinlemesine",
-              "not": "Konuları baştan anlatan bir seri: 40 video, derinlemesine tempoda.",
+              "sonVideo": "2026-08-25T08:00:21Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 17 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -220,49 +220,279 @@
           "kod": "kimya",
           "ad": "Kimya",
           "slug": "tyt-kimya",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Meschemy Kimya",
+              "kanalId": "UCpwzd_LivzU7guJ33tgkCQA",
+              "listeId": "PLBals97P4r_aoqiY8GPHE3M3eJb4qhE80",
+              "liste": "12 GÜNDE TYT KRİTİK KONULAR KAMPI - KİMYA",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 18,
+              "konu": null,
+              "sonVideo": "2026-07-01T07:00:18Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 18 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Karınca Kimya",
+              "kanalId": "UCM5K0mdIK-6xxqHxzRezX9Q",
+              "listeId": "PLoJtNX7OJ3FCMHje1C3oDxqRtP_DymfyB",
+              "liste": "Bilgi Sarmal Yayınları 2026 TYT Kimya Soru Bankası",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 140,
+              "konu": null,
+              "sonVideo": "2025-10-15T17:09:36Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 140 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Ferrum",
+              "kanalId": "UC0yco2kB3xW3WI__8E8HaKw",
+              "listeId": "PLIXMHYf_cq-4",
+              "liste": "7 Günde TYT Kimya | Kasım Ara Tatil Kampı | 2027 Tayfa",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 21,
+              "konu": null,
+              "sonVideo": "2026-11-13T10:51:58Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 21 video, dengeli tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "biyoloji",
           "ad": "Biyoloji",
           "slug": "tyt-biyoloji",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Dr. Biyoloji",
+              "kanalId": "UCY7Nh-CV3qqaWTxldlG4RCA",
+              "listeId": "PL87vBAl7Szvwq_wAtJgLdw7sVMFo9KIca",
+              "liste": "YKS 2027 AYT Konu Anlatım Kampı | Dr. Biyoloji",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 101,
+              "konu": null,
+              "sonVideo": "2026-07-07T14:24:39Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 101 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Biosem Biyoloji",
+              "kanalId": "UCsuxWHwp0tNqPBCl_bLhanA",
+              "listeId": "PLqLwBmByktJUWt7gO0ZtV9oghOUv18IKm",
+              "liste": "Zeduva TYT Biyoloji Soru Bankası Çözümleri | Biosem Biyoloji",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 27,
+              "konu": null,
+              "sonVideo": "2026-05-11T15:42:44Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 27 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "BETÜL BİYOLOJİ",
+              "kanalId": "UCqvkFrFWtKe9hgGA6HwfZvg",
+              "listeId": "PLAdrMA6Aq8IlJ3B8IdNjmS-Y5A6ccZHv4",
+              "liste": "AYT Biyoloji FULL TEKRAR KAMPI | 14 Videoda 14 Ünite | YKS 2027",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 15,
+              "konu": null,
+              "sonVideo": "2026-05-26T11:03:16Z",
+              "tempo": "Derinlemesine",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 15 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "tarih",
           "ad": "Tarih",
           "slug": "tyt-tarih",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Ardıç Tarih",
+              "kanalId": "UCBXnC2Nn5wcRsbSdotDfNGQ",
+              "listeId": "PLRbyTgiOSh9nqSw97n5L-ywijENKVkvgs",
+              "liste": "39 GÜNDE TYT TARİH KAMPI | 2026-2027",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 77,
+              "konu": null,
+              "sonVideo": "2026-07-01T14:17:22Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 77 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Sedat Tekin Tarih",
+              "kanalId": "UCb1gk-xGWLjz11oRpwLG5pA",
+              "listeId": "PLxeEW14Mtl2BHYOKHE0wWGeBAzReuLVJZ",
+              "liste": "24 SAATTE TYT TARİH | VİDEO ÇÖZÜMLÜ SORU BANKASI | PARAF AKADEMİ | SEDAT TEKİN",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 76,
+              "konu": null,
+              "sonVideo": "2026-06-14T09:45:06Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 76 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Ali Hoca Tarih",
+              "kanalId": "UCfcnopQUWt9agHXouXigv5g",
+              "listeId": "PLkETdzI-uwsSJGpQv8Ry_SbBmnpHR849u",
+              "liste": "TYT DENEMELER 2026",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 15,
+              "konu": null,
+              "sonVideo": "2026-06-19T19:00:24Z",
+              "tempo": "Kısa ve öz",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 15 video, kısa ve öz tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "cografya",
           "ad": "Coğrafya",
           "slug": "tyt-cografya",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Coğrafyanın Kodları",
+              "kanalId": "UCIvX31CHx2RsFQM46qbjuJA",
+              "listeId": "PLnBnugScc-7J3C3CJCelCOWIwUezzxBZI",
+              "liste": "39 GÜNDE TYT COĞRAFYA AYRINTILI KAMPI | 2027",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 60,
+              "konu": null,
+              "sonVideo": "2026-07-02T14:39:00Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 60 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Engin ERAYDIN",
+              "kanalId": "UCwKF9ThydrwUP4alYHCUbng",
+              "listeId": "PLgW2uP-bSUO04sFZpBvpsxWiSnqymtA88",
+              "liste": "PARAF AKADEMİ TYT COĞRAFYA KONU ÖZETLİ GARANTİ KONULAR SORU BANKASI - ENGİN ERAYDIN",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 20,
+              "konu": null,
+              "sonVideo": "2026-03-04T18:27:00Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuyu bitirdin mi, buraya gel: 20 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "YAVUZ TUNA COĞRAFYA",
+              "kanalId": "UCai5DYClxEjy-VH-eqz4MIA",
+              "listeId": "PLbDXUcDSLzj_rZrWf5Z-Cdrj2ZwlY5h2D",
+              "liste": "TYT 2026 COĞRAFYA DERSLERİ #tyt #tytcoğrafya #tyt2026 #yks #yks2026 #coğrafya",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 51,
+              "konu": null,
+              "sonVideo": "2026-04-05T05:30:06Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 51 video, dengeli tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "felsefe",
           "ad": "Felsefe",
           "slug": "tyt-felsefe",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Felsefe Atölyesi",
+              "kanalId": "UChQjl4MIa-9c62kzWJt7zyA",
+              "listeId": "PL4P7Q5QUoe-j3MGYx2G1J__fshuF-OMoT",
+              "liste": "TYT BRANŞ 15'Lİ BRANŞ DENEMESİ",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 16,
+              "konu": null,
+              "sonVideo": "2026-04-28T14:01:23Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuları baştan anlatan bir seri: 16 video, kısa ve öz tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "FELSEFEHANEM",
+              "kanalId": "UCP3ilIQxEC-RZaw_6WqZDUQ",
+              "listeId": "PLaxoLZNZ5QSu1GXqTLrdnud724-cGk_lD",
+              "liste": "TYT-AYT-MSÜ Felsefe | Sıfırdan Konu Anlatımı ve Soru Çözümü",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 17,
+              "konu": null,
+              "sonVideo": "2026-08-18T11:15:29Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 17 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Dersplatosu",
+              "kanalId": "UCmswYH-bfC8yX3ubW1TPxGg",
+              "listeId": "PLWLFFDtBKzDM",
+              "liste": "Sıfırmatik Kampı | 30 Günde TYT Felsefe | Felsefast",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 34,
+              "konu": null,
+              "sonVideo": "2026-07-31T16:56:20Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 34 video, dengeli tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "din",
           "ad": "Din Kültürü",
           "slug": "tyt-din",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Cumali Öğretmen",
+              "kanalId": "UCiKvneNqxDBs715TCHXTnhw",
+              "listeId": "PLtNj46g9OKQPX-pVvTvLdHCrABPaltME6",
+              "liste": "Tyt Din Kültürü Soru Çözüm Kanalı",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 37,
+              "konu": null,
+              "sonVideo": "2026-05-19T13:06:29Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 37 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            }
+          ]
         }
       ]
     },
@@ -274,17 +504,103 @@
           "kod": "matematik",
           "ad": "Matematik",
           "slug": "ayt-matematik",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Eyüp B. Matematik Geometri",
+              "kanalId": "UCbv-0vMCnLqwlZXUWoI4a5w",
+              "listeId": "PLto0Y-Oz3y1puuzR2VxJf6-s4qWixg3nK",
+              "liste": "2025  3D AYT VDD (KONU ANLATIM)",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 280,
+              "konu": null,
+              "sonVideo": "2025-01-20T15:50:48Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 280 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Tunç Kurt Matematik",
+              "kanalId": "UCS8-IknQd5RBtkxAenq4S-g",
+              "listeId": "PLqleg5Gi54f5mk1oZ9B8QQ_iJFAhpOHAt",
+              "liste": "AYT MATEMATİK -Tunç Kurt",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 260,
+              "konu": null,
+              "sonVideo": "2026-11-24T16:45:29Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 260 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Sıfırdan Sonsuza Matematik",
+              "kanalId": "UCUjQPFdtqTdWmpRteR9q9Tw",
+              "listeId": "PLKnwXmWGonPk-EogodCSuvZdWCO9ho6hD",
+              "liste": "14 Günde AYT Matematik",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 16,
+              "konu": null,
+              "sonVideo": "2025-06-04T15:00:06Z",
+              "tempo": "Derinlemesine",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 16 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "geometri",
           "ad": "Geometri",
           "slug": "ayt-geometri",
-          "hazir": false,
-          "tarih": null,
-          "hocalar": []
+          "hazir": true,
+          "tarih": "2026-11-28",
+          "hocalar": [
+            {
+              "ad": "Eyüp B. Matematik Geometri",
+              "kanalId": "UCbv-0vMCnLqwlZXUWoI4a5w",
+              "listeId": "PLXH23KK5BEgk",
+              "liste": "2027 YKS REHBERLİK",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 18,
+              "konu": null,
+              "sonVideo": "2026-11-21T11:00:30Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 18 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Matematik Feneri",
+              "kanalId": "UCaI-_lW8HQFJIyvrZz1DOQQ",
+              "listeId": "PLPw5a43uNVAi6iXDfpz0qb2-E8IUkW05v",
+              "liste": "Acil Yayınları Geometrinin İlacı TYT-AYT Geometri Soru Bankası 2026",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 142,
+              "konu": null,
+              "sonVideo": "2026-05-03T11:06:40Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 142 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Sıfırdan Sonsuza Matematik",
+              "kanalId": "UCUjQPFdtqTdWmpRteR9q9Tw",
+              "listeId": "PLKnwXmWGonPkIQZJI8NvSUAyTGWq1yW2m",
+              "liste": "14 Günde Geometri TYT/AYT",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 15,
+              "konu": null,
+              "sonVideo": "2026-05-31T15:00:27Z",
+              "tempo": "Derinlemesine",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 15 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "fizik",
@@ -394,17 +710,17 @@
               "donemSayisi": 1
             },
             {
-              "ad": "tonguç 8. Sınıf",
-              "kanalId": "UCPdN4Vx2DogwmjDJCkyVcXQ",
-              "listeId": "PLH202Am-t4LIKK0OO16NQ-KDezOsVBxSM",
-              "liste": "LGS Matematik | tonguçCUP #LGS2025",
+              "ad": "Ortaokul Matematik-İMT Hoca",
+              "kanalId": "UCRp5YEJBtCEaiOJbwRNsTaA",
+              "listeId": "PLaGCfQWLxOaC_k-K6jp1X8fvItuJHY55i",
+              "liste": "HIZ 8.SINIF LGS MATEMATİK HAFTALIK DENEME ÇÖZÜMLERİ",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 30,
+              "video": 46,
               "konu": "12/12",
-              "sonVideo": "2025-04-28T16:01:21Z",
+              "sonVideo": "2024-12-28T10:31:36Z",
               "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 12 ünitenin hepsinde soru çözümü var.",
+              "not": "Konuyu bitirdin mi, buraya gel: 12 ünitenin 12'i boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
