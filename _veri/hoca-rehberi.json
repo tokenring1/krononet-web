@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-29T13:17:36.015Z",
+  "uretim": "2026-11-29T13:25:59.112Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -275,45 +275,31 @@
           "tarih": "2026-11-28",
           "hocalar": [
             {
-              "ad": "Dr. Biyoloji",
-              "kanalId": "UCY7Nh-CV3qqaWTxldlG4RCA",
-              "listeId": "PL87vBAl7Szvwq_wAtJgLdw7sVMFo9KIca",
-              "liste": "YKS 2027 AYT Konu Anlatım Kampı | Dr. Biyoloji",
-              "tarz": "konu",
-              "tarzAd": "Konu anlatımı",
-              "video": 101,
-              "konu": null,
-              "sonVideo": "2026-07-07T14:24:39Z",
-              "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 101 video, dengeli tempoda.",
-              "donemSayisi": 1
-            },
-            {
               "ad": "Biosem Biyoloji",
               "kanalId": "UCsuxWHwp0tNqPBCl_bLhanA",
-              "listeId": "PLqLwBmByktJUWt7gO0ZtV9oghOUv18IKm",
-              "liste": "Zeduva TYT Biyoloji Soru Bankası Çözümleri | Biosem Biyoloji",
-              "tarz": "soru",
-              "tarzAd": "Soru çözümü",
-              "video": 27,
+              "listeId": "PLqLwBmByktJWbDXnjbl5CMRrm5nEwMFOg",
+              "liste": "39 GÜNDE TYT BİYOLOJİYİ BİTİR! YKS 2027 TYT",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 81,
               "konu": null,
-              "sonVideo": "2026-05-11T15:42:44Z",
+              "sonVideo": "2026-06-30T17:26:05Z",
               "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 27 video boyunca soru çözümü.",
+              "not": "Konuları baştan anlatan bir seri: 81 video, dengeli tempoda.",
               "donemSayisi": 1
             },
             {
               "ad": "BETÜL BİYOLOJİ",
               "kanalId": "UCqvkFrFWtKe9hgGA6HwfZvg",
-              "listeId": "PLAdrMA6Aq8IlJ3B8IdNjmS-Y5A6ccZHv4",
-              "liste": "AYT Biyoloji FULL TEKRAR KAMPI | 14 Videoda 14 Ünite | YKS 2027",
-              "tarz": "ozet",
-              "tarzAd": "Son tekrar",
-              "video": 15,
+              "listeId": "PLfEqAmKijw1I",
+              "liste": "2027 TYT BİYOLOJİ KAMPI | Günde 2 Video, 2 Haftada Bitir",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 28,
               "konu": null,
-              "sonVideo": "2026-05-26T11:03:16Z",
+              "sonVideo": "2026-09-17T12:55:49Z",
               "tempo": "Derinlemesine",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 15 video, derinlemesine tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 28 video, derinlemesine tempoda.",
               "donemSayisi": 1
             }
           ]
