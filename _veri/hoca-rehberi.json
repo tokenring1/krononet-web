@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-29T10:46:21.222Z",
+  "uretim": "2026-11-29T13:17:36.015Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -456,17 +456,17 @@
               "donemSayisi": 1
             },
             {
-              "ad": "Dersplatosu",
-              "kanalId": "UCmswYH-bfC8yX3ubW1TPxGg",
-              "listeId": "PLWLFFDtBKzDM",
-              "liste": "Sıfırmatik Kampı | 30 Günde TYT Felsefe | Felsefast",
+              "ad": "Emre Yürük",
+              "kanalId": "UCskfxF_rqcdABfdgXTosZ8Q",
+              "listeId": "PLBbyBioVuslnh3gf5prF6QvLqYYvOFFRG",
+              "liste": "2025 YKS FELSEFE KONU ANLATIMI",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 34,
+              "video": 15,
               "konu": null,
-              "sonVideo": "2026-07-31T16:56:20Z",
+              "sonVideo": "2026-05-30T16:00:06Z",
               "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 34 video, dengeli tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 15 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -1077,17 +1077,17 @@
           "tarih": "2026-11-29",
           "hocalar": [
             {
-              "ad": "Hocam Anlatır LGS Hazırlık",
-              "kanalId": "UCZBE9_eM4Q8twHP1S6EbUCg",
-              "listeId": "PLen72dEaRZbCytb1RfPYwQ23WxZcqlz5s",
-              "liste": "8. Sınıf Fen Bilimleri Konu Anlatım Dersleri - 2026",
+              "ad": "mervehocaile",
+              "kanalId": "UCeDRzSyEVC5AtTpWgyB8BWA",
+              "listeId": "PLIS3YRnBiTwCTfbIUrOQpc9BZ01Ofwbwn",
+              "liste": "8. SINIF LGS 2027 FEN BİLİMLERİ",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 37,
+              "video": 31,
               "konu": null,
-              "sonVideo": "2026-06-14T00:45:24Z",
+              "sonVideo": "2025-05-13T22:45:26Z",
               "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 37 video, dengeli tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 31 video, dengeli tempoda.",
               "donemSayisi": 1
             },
             {
@@ -1105,17 +1105,17 @@
               "donemSayisi": 1
             },
             {
-              "ad": "Derslike",
-              "kanalId": "UCK3fOBBPldX7dIBlqJy9rcA",
-              "listeId": "PLrQm7mt99FRXcBnorCttd31HJEvg0En26",
-              "liste": "LGS 2026 | Fen bilimleri",
+              "ad": "tonguç 8. Sınıf",
+              "kanalId": "UCPdN4Vx2DogwmjDJCkyVcXQ",
+              "listeId": "PLH202Am-t4LJGshiZ1rOJfs1gd-0S9s4q",
+              "liste": "8.Sınıf FEN #LGS2026",
               "tarz": "ozet",
               "tarzAd": "Son tekrar",
-              "video": 23,
+              "video": 35,
               "konu": null,
-              "sonVideo": "2026-06-06T09:00:24Z",
+              "sonVideo": "2026-05-02T14:00:06Z",
               "tempo": "Dengeli",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 23 video, dengeli tempoda.",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 35 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -1193,31 +1193,31 @@
               "donemSayisi": 1
             },
             {
-              "ad": "Hiper Zeka",
-              "kanalId": "UCWUsYTLFwiFhismtM1jAMUA",
-              "listeId": "PLyQT1VFAC5Nyb4pTvPlyYwM3v4T5kjuoa",
-              "liste": "8.SINIF HEP HAFTALIK DENEME İNKILAP TARİHİ SORU ÇÖZÜMLERİ",
+              "ad": "Recep Uğur",
+              "kanalId": "UCAdp6JDLldjB_7EeG0wiNOg",
+              "listeId": "PLNDIJzgqVKx9c2EBux1N9gOk0I5ewBCxe",
+              "liste": "7’den 8’e LGS Yaz Kampı | T.C. İnkılap Tarihi Konu Anlatımı ve Soru Çözümü",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 40,
+              "video": 22,
               "konu": null,
-              "sonVideo": "2025-02-23T14:00:55Z",
+              "sonVideo": "2026-07-14T11:59:07Z",
               "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 40 video boyunca soru çözümü.",
+              "not": "Konuyu bitirdin mi, buraya gel: 22 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
-              "ad": "KANTİN AKADEMİ",
-              "kanalId": "UC3cNzw9QkBiSCUtc3MbxFxQ",
-              "listeId": "PLBrwp_rNshXXvhgRKEw6E8DIoYMnt-pYm",
-              "liste": "8.SINIF T.C. iNKILAP TARİHİ VE ATATÜRKÇÜLÜK LGS 2026",
-              "tarz": "ozet",
-              "tarzAd": "Son tekrar",
-              "video": 33,
+              "ad": "Özkan Başak",
+              "kanalId": "UClnbUfm7rMTtEPwp_vfNZsQ",
+              "listeId": "PLIuRZy9zLfa4",
+              "liste": "2027 LGS İNKILAP KAMPI",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 27,
               "konu": null,
-              "sonVideo": "2026-06-13T11:32:11Z",
+              "sonVideo": "2026-11-22T16:08:53Z",
               "tempo": "Dengeli",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 33 video, dengeli tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 27 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -1227,7 +1227,7 @@
           "ad": "Din Kültürü",
           "slug": "lgs-din",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         }
       ]
@@ -1241,7 +1241,7 @@
           "ad": "Türkçe",
           "slug": "kpss-turkce",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1249,7 +1249,7 @@
           "ad": "Matematik",
           "slug": "kpss-matematik",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1257,7 +1257,7 @@
           "ad": "Tarih",
           "slug": "kpss-tarih",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1265,7 +1265,7 @@
           "ad": "Coğrafya",
           "slug": "kpss-cografya",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1273,7 +1273,7 @@
           "ad": "Vatandaşlık",
           "slug": "kpss-vatandaslik",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1281,7 +1281,7 @@
           "ad": "Güncel Bilgiler",
           "slug": "kpss-guncel",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         }
       ]
@@ -1295,7 +1295,7 @@
           "ad": "Anatomi",
           "slug": "tus-anatomi",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1303,7 +1303,7 @@
           "ad": "Fizyoloji",
           "slug": "tus-fizyoloji",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
