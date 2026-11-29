@@ -517,8 +517,10 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-ac{display:inline-block;background:#1f1633;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px}
 .hr-ac:hover{background:#7c3aed}
 .hr-ikincil{color:#7c3aed;font-weight:700;font-size:14px;text-decoration:none}
-.hr-eski{display:block;margin-top:12px;background:none;border:0;padding:0;color:#6b6478;font-size:12.5px;cursor:pointer;font-family:inherit}
-.hr-eski:hover{color:#1f1633;text-decoration:underline}
+.hr-kalp{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #f9a8d4;color:#be185d;border-radius:999px;padding:8px 14px;font:700 14px Inter,sans-serif;cursor:pointer}
+.hr-kalp:hover{background:#fdf2f8}
+.hr-kalp .k{font-size:16px;line-height:1}
+.hr-kalp.verildi{background:#fdf2f8;border-color:#ec4899;cursor:default}
 @media(max-width:640px){.hr-no{display:none}.hr h3{font-size:24px}}
 .hr-tarama{font-size:13px;color:#6b6478;padding:14px 0 0}
 .hr-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:14px}
@@ -529,7 +531,11 @@ a.hr-ders:hover{border-color:#7c3aed}
 .hr-dipnot{font-size:13px;color:#6b6478;padding:18px 0 30px;border-top:1px solid #e7dfd2;margin-top:26px}
 .hr-dipnot a{color:#6b6478}
 </style>`;
-  const eskiJs = `<script>document.querySelectorAll('.hr-eski').forEach(function(b){b.addEventListener('click',function(){b.textContent='Teşekkürler, Krono not aldı 🥔📝';b.disabled=true;});});</script>`;
+  const kalpJs = `<script>(function(){var s=location.pathname.toLowerCase().replace(/index\.html$/,'').slice(0,80)||'/';
+function dolu(b){b.classList.add('verildi');b.querySelector('.k').textContent='💜';b.querySelector('.y').textContent='Krono not aldı';}
+document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
+try{if(localStorage.getItem(a))dolu(b);}catch(e){}
+b.addEventListener('click',function(){setTimeout(function(){dolu(b);},0);});});})();</script>`;
   const dipnot = `<div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div>`;
@@ -542,6 +548,15 @@ a.hr-ders:hover{border-color:#7c3aed}
     ['Videolar ücretli mi?', 'Hayır. Seçkideki bütün listeler YouTube\'da ücretsizdir; bağlantı doğrudan hocanın oynatma listesine gider.'],
   ];
   const hazirDersler = HR.sinavlar.flatMap((s) => s.dersler.filter((d) => d.hazir).map((d) => ({ ...d, sinav: s })));
+  // Panel (scripts/admin/dashboard.html) sayaçtaki küçük harf kanal kimliğini hoca adına çevirmek için okur.
+  // Yalnız sayfalarda zaten görünen bilgi: hoca adı + ders.
+  const hocaHaritasi = {};
+  for (const d of hazirDersler) for (const h of d.hocalar) {
+    const k = `/hoca-rehberi/${d.slug}/${h.kanalId.toLowerCase()}`;
+    hocaHaritasi[k] = { ad: h.ad, ders: `${d.sinav.ad} ${d.ad}`, liste: `https://www.youtube.com/playlist?list=${h.listeId}` };
+  }
+  fs.mkdirSync(path.join(__dirname, 'hoca-rehberi'), { recursive: true });
+  fs.writeFileSync(path.join(__dirname, 'hoca-rehberi', 'hocalar.json'), JSON.stringify(hocaHaritasi));
 
   // Giriş sayfası
   const girisGovde = `${stil}<div class="hr">${kapak('Krono Seçkisi', 'Çok gezme. Seçkideki hocaya git.').replace('__SEKMELER__', '')}
@@ -569,14 +584,14 @@ ${dipnot}</div></div>`;
   <p class="hr-not">“${kacis(h.not)}”</p>
   <ul class="hr-bilgi"><li><b>${h.video}</b> video</li>${h.konu ? `<li><b>${h.konu}</b> ünite</li>` : ''}<li>Güncel: <b>${ayYil(h.sonVideo)}</b></li>${h.tempo ? `<li>⏱ <b>${h.tempo}</b></li>` : ''}</ul>
   <div class="hr-dugmeler"><a class="hr-ac" data-sayac="youtube" data-sayac-yer="${h.kanalId.toLowerCase()}" href="https://www.youtube.com/playlist?list=${h.listeId}" target="_blank" rel="noopener">YouTube'da izle ↗</a>
+  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="${h.kanalId.toLowerCase()}" aria-label="Bu hocaya kalp bırak"><span class="k">🤍</span><span class="y">Kalp bırak</span></button>
   <a class="hr-ikincil" href="${play('hoca-rehberi')}">Krononet'te programını kur →</a></div>
-  <button class="hr-eski" data-sayac="eski" data-sayac-yer="${h.kanalId.toLowerCase()}" type="button">📅 Bu liste eskimiş mi? Haber ver</button>
 </div></article>`).join('');
     const govde = `${stil}<div class="hr">${kapak(`${s.ad} ${d.ad} Hocaları`, `Krono Seçkisi · ${d.hocalar.length} hoca, çok gezme.`).replace('__SEKMELER__', sekmeler)}
 <div class="hr-wrap"><section class="hr-bolum"><div class="hr-bolum-bas"><h2>${s.ad} ${d.ad}</h2><span>${d.hocalar.length} hoca seçkide</span></div>${kartlar}
 <p class="hr-tarama">${D.ad} Baskısı (${D.aralik}) · Bağlantılar her ay kontrol edilir · Son kontrol: ${gunAyYil(d.tarih)}</p></section>
 ${cta('hoca-rehberi', 'Hocanı seçtin, şimdi denemeni kur 🥔', 'Deneme saatini kur, alarm gelsin, netini gir. Krononet gelişimini takip etsin.')}
-${sssBlok(SSS)}${dipnot}</div></div>${eskiJs}`;
+${sssBlok(SSS)}${dipnot}</div></div>${kalpJs}`;
     SAYFALAR.push({ yol: `/hoca-rehberi/${d.slug}/`, baslik: `${s.ad} ${d.ad} Hangi Hoca? YouTube Hocaları | Krono Seçkisi ${D.sezon}`,
       aciklama: `${s.ad} ${d.ad} için Krono Seçkisi: güncel ve eksiksiz ${d.hocalar.length} YouTube hocası (${d.hocalar.map((h) => h.ad).join(', ')}). Doğrudan oynatma listesine git.`,
       kampanya: 'hoca-rehberi', tamGenislik: true, govde, ld: [sssLd(SSS)] });

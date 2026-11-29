@@ -30,13 +30,18 @@
   // Krono Seçkisi: "YouTube'da izle" (data-sayac="youtube") ve "eskimiş mi?" (data-sayac="eski").
   // data-sayac-yer verilirse sayfa yolunun sonuna eklenir → hoca başına sayım
   // (ör. /hoca-rehberi/lgs-matematik/<kanal kimliği>). SQL: scripts/site_sayac_hoca_rehberi.sql
-  var OLAYLAR = { cikartma: 1, youtube: 1, eski: 1 };
+  // kalp: aynı tarayıcıdan bir hocaya bir kez sayılır (localStorage işareti; kişi bilgisi yok).
+  var OLAYLAR = { cikartma: 1, youtube: 1, eski: 1, kalp: 1 };
   function tik(e) {
     var el = e.target && e.target.closest ? e.target.closest('[data-sayac], a') : null;
     if (!el) return;
     var olay = el.getAttribute('data-sayac');
     if (olay && OLAYLAR[olay]) {
       var yer = (el.getAttribute('data-sayac-yer') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '');
+      if (olay === 'kalp') {
+        var anahtar = 'krono_kalp:' + sayfa + yer;
+        try { if (localStorage.getItem(anahtar)) return; localStorage.setItem(anahtar, '1'); } catch (x) {}
+      }
       return say(olay, yer ? sayfa.replace(/\/$/, '') + '/' + yer : null);
     }
     if (el.href && /play\.google\.com/.test(el.href)) say('play');
