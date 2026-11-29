@@ -485,7 +485,7 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
   const gunAyYil = (t) => { const d = new Date(t); return `${d.getDate()} ${AYLAR[d.getMonth()]} ${d.getFullYear()}`; };
   const D = HR.donem;
   const baski = `KRONO SEÇKİSİ · ${D.sezon} · ${D.ad.toLocaleUpperCase('tr')}`;
-  const birikim = (n) => (n <= 1 ? 'İlk kez bu baskıda' : `${'◆'.repeat(n)} ${n} dönemdir seçkide`);
+  const birikim = (n) => (n <= 1 ? 'İlk kez bu dönem' : `${'◆'.repeat(n)} ${n} dönemdir seçkide`);
   const stil = `<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
 <style>
 .hr{background:#fbf7f0;color:#1f1633}
@@ -616,7 +616,7 @@ ${dipnot}</div></div><script>(function(){function ac(){var e=document.getElement
 </div></article>`).join('');
     const govde = `${stil}<div class="hr">${kapak(`${s.ad} ${d.ad} Hocaları`, `${d.hocalar.length} hoca, çok gezme.`).replace('__SEKMELER__', sekmeler)}
 <div class="hr-wrap"><section class="hr-bolum"><div class="hr-bolum-bas"><h2>${s.ad} ${d.ad}</h2><span>${d.hocalar.length} hoca seçkide</span></div>${kartlar}
-<p class="hr-tarama">${D.ad} Baskısı (${D.aralik}) · Bağlantılar her ay kontrol edilir · Son kontrol: ${gunAyYil(d.tarih)}</p></section>
+<p class="hr-tarama">${D.ad} (${D.aralik}) · Bağlantılar her ay kontrol edilir · Son kontrol: ${gunAyYil(d.tarih)}</p></section>
 ${cta('hoca-rehberi', 'Hocanı seçtin, şimdi denemeni kur 🥔', 'Deneme saatini kur, alarm gelsin, netini gir. Krononet gelişimini takip etsin.')}
 ${sssBlok(SSS)}${dipnot}</div></div>${kalpJs}`;
     SAYFALAR.push({ yol: `/hoca-rehberi/${d.slug}/`, baslik: `${s.ad} ${d.ad} Hangi Hoca? YouTube Hocaları | Krono Seçkisi ${D.sezon}`,
