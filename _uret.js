@@ -499,7 +499,8 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 @media(max-width:640px){.hr-kapak .hr-wrap{flex-direction:column-reverse;align-items:flex-start;gap:12px}.hr-muhur{width:170px}}
 .hr-sekmeler{display:flex;flex-wrap:wrap;gap:8px;padding-top:16px}
 .hr-sekme{font-size:14px;font-weight:700;padding:7px 14px;border-radius:999px;border:1px solid #e7dfd2;background:#fff;color:#1f1633;text-decoration:none}
-.hr-sekme.aktif{background:#1f1633;color:#fff;border-color:#1f1633}
+.hr-sekme.aktif{border-color:#7c3aed;color:#7c3aed}
+.hr-sekmeler.kucuk .hr-sekme.aktif{background:#7c3aed;color:#fff}
 .hr-sekme.pasif{color:#b5aebf;cursor:default}
 .hr-sekmeler.kucuk .hr-sekme{font-size:13px;padding:5px 12px}
 .hr-bolum{padding:30px 0 8px}
@@ -521,7 +522,8 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-dugmeler{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
 .hr-ac{display:inline-block;background:#1f1633;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px}
 .hr-ac:hover{background:#7c3aed}
-.hr-ikincil{color:#7c3aed;font-weight:700;font-size:14px;text-decoration:none}
+.hr-ikincil{display:inline-block;background:#fff;color:#7c3aed;border:1px solid #7c3aed;font-weight:700;font-size:14px;padding:9px 15px;border-radius:10px;text-decoration:none}
+.hr-ikincil:hover{background:#f5f0ff}
 .hr-kalp{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:0;border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
 .hr-kalp:hover{background:#fdeaf3}
 .hr-kalp:focus-visible{outline:2px solid #7c3aed}
@@ -581,7 +583,7 @@ ${dipnot}</div></div>`;
   // Ders sayfaları
   for (const d of hazirDersler) {
     const s = d.sinav;
-    const sinavSekme = HR.sinavlar.map((x) => `<a class="hr-sekme${x.kod === s.kod ? ' aktif' : ''}" href="/hoca-rehberi/#${x.kod}">${x.ad}</a>`).join('');
+    const sinavSekme = HR.sinavlar.map((x) => !x.dersler.some((y) => y.hazir) ? `<span class="hr-sekme pasif" title="Yakında">${x.ad}</span>` : `<a class="hr-sekme${x.kod === s.kod ? ' aktif' : ''}" href="/hoca-rehberi/#${x.kod}">${x.ad}</a>`).join('');
     const dersSekme = s.dersler.map((x) => x.kod === d.kod ? `<span class="hr-sekme aktif">${x.ad}</span>`
       : x.hazir ? `<a class="hr-sekme" href="/hoca-rehberi/${x.slug}/">${x.ad}</a>` : `<span class="hr-sekme pasif" title="Yakında">${x.ad}</span>`).join('');
     const sekmeler = `<div class="hr-sekmeler">${sinavSekme}</div><div class="hr-sekmeler kucuk">${dersSekme}</div>`;
@@ -593,8 +595,8 @@ ${dipnot}</div></div>`;
   <p class="hr-not">“${kacis(h.not)}”</p>
   <ul class="hr-bilgi"><li><b>${h.video}</b> video</li>${h.konu ? `<li><b>${h.konu}</b> ünite</li>` : ''}<li>Güncel: <b>${ayYil(h.sonVideo)}</b></li>${h.tempo ? `<li>⏱ <b>${h.tempo}</b></li>` : ''}</ul>
   <div class="hr-dugmeler"><a class="hr-ac" data-sayac="youtube" data-sayac-yer="${h.kanalId.toLowerCase()}" href="https://www.youtube.com/playlist?list=${h.listeId}" target="_blank" rel="noopener">YouTube'da izle ↗</a>
-  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="${h.kanalId.toLowerCase()}" aria-label="Beğen: ${kacis(h.ad)}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button>
-  <a class="hr-ikincil" href="${play('hoca-rehberi')}">Krononet'te programını kur →</a></div>
+  <a class="hr-ikincil" href="${play('hoca-rehberi-kart')}">Krononet'te programını kur →</a>
+  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="${h.kanalId.toLowerCase()}" aria-label="Beğen: ${kacis(h.ad)}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button></div>
 </div></article>`).join('');
     const govde = `${stil}<div class="hr">${kapak(`${s.ad} ${d.ad} Hocaları`, `Krono Seçkisi · ${d.hocalar.length} hoca, çok gezme.`).replace('__SEKMELER__', sekmeler)}
 <div class="hr-wrap"><section class="hr-bolum"><div class="hr-bolum-bas"><h2>${s.ad} ${d.ad}</h2><span>${d.hocalar.length} hoca seçkide</span></div>${kartlar}
