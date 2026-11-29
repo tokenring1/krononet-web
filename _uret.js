@@ -520,10 +520,15 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-ac{display:inline-block;background:#1f1633;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px}
 .hr-ac:hover{background:#7c3aed}
 .hr-ikincil{color:#7c3aed;font-weight:700;font-size:14px;text-decoration:none}
-.hr-kalp{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #f9a8d4;color:#be185d;border-radius:999px;padding:8px 14px;font:700 14px Inter,sans-serif;cursor:pointer}
-.hr-kalp:hover{background:#fdf2f8}
-.hr-kalp .k{font-size:16px;line-height:1}
-.hr-kalp.verildi{background:#fdf2f8;border-color:#ec4899;cursor:default}
+.hr-kalp{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:0;border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hr-kalp:hover{background:#fdeaf3}
+.hr-kalp:focus-visible{outline:2px solid #7c3aed}
+.hr-kalp svg{width:27px;height:27px;fill:none;stroke:#1f1633;stroke-width:1.9;stroke-linejoin:round;transition:fill .15s,stroke .15s}
+.hr-kalp.verildi{cursor:default}
+.hr-kalp.verildi svg{fill:#ec4899;stroke:#ec4899}
+.hr-kalp.pat svg{animation:hrpat .38s ease-out}
+@keyframes hrpat{0%{transform:scale(.6)}55%{transform:scale(1.3)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.hr-kalp.pat svg{animation:none}}
 .hr-cik{color:#16a34a;font-weight:700;font-size:13px;text-decoration:none}
 @media(max-width:640px){.hr-no{display:none}.hr h3{font-size:24px}}
 .hr-tarama{font-size:13px;color:#6b6478;padding:14px 0 0}
@@ -536,11 +541,11 @@ a.hr-ders:hover{border-color:#7c3aed}
 .hr-dipnot a{color:#6b6478}
 </style>`;
   const kalpJs = `<script>(function(){var s=location.pathname.toLowerCase().replace(/index\.html$/,'').slice(0,80)||'/';
-function dolu(b){b.classList.add('verildi');b.querySelector('.k').textContent='💜';b.querySelector('.y').textContent='Krono not aldı';}
+function dolu(b){b.classList.add('verildi');b.setAttribute('aria-pressed','true');}
 function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){dolu(b);cik(b);},0);});});})();</script>`;
+b.addEventListener('click',function(){if(b.classList.contains('verildi'))return;setTimeout(function(){dolu(b);b.classList.add('pat');cik(b);},0);});});})();</script>`;
   const dipnot = `<div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div>`;
@@ -589,7 +594,7 @@ ${dipnot}</div></div>`;
   <p class="hr-not">“${kacis(h.not)}”</p>
   <ul class="hr-bilgi"><li><b>${h.video}</b> video</li>${h.konu ? `<li><b>${h.konu}</b> ünite</li>` : ''}<li>Güncel: <b>${ayYil(h.sonVideo)}</b></li>${h.tempo ? `<li>⏱ <b>${h.tempo}</b></li>` : ''}</ul>
   <div class="hr-dugmeler"><a class="hr-ac" data-sayac="youtube" data-sayac-yer="${h.kanalId.toLowerCase()}" href="https://www.youtube.com/playlist?list=${h.listeId}" target="_blank" rel="noopener">YouTube'da izle ↗</a>
-  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="${h.kanalId.toLowerCase()}" aria-label="Bu hocaya kalp bırak"><span class="k">🤍</span><span class="y">Kalp bırak</span></button>
+  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="${h.kanalId.toLowerCase()}" aria-label="Beğen: ${kacis(h.ad)}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button>
   <a class="hr-ikincil" href="${play('hoca-rehberi')}">Krononet'te programını kur →</a></div>
 </div></article>`).join('');
     const govde = `${stil}<div class="hr">${kapak(`${s.ad} ${d.ad} Hocaları`, `Krono Seçkisi · ${d.hocalar.length} hoca, çok gezme.`).replace('__SEKMELER__', sekmeler)}

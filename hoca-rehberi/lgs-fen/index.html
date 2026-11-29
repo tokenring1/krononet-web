@@ -65,10 +65,15 @@
 .hr-ac{display:inline-block;background:#1f1633;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:10px 16px;border-radius:10px}
 .hr-ac:hover{background:#7c3aed}
 .hr-ikincil{color:#7c3aed;font-weight:700;font-size:14px;text-decoration:none}
-.hr-kalp{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1.5px solid #f9a8d4;color:#be185d;border-radius:999px;padding:8px 14px;font:700 14px Inter,sans-serif;cursor:pointer}
-.hr-kalp:hover{background:#fdf2f8}
-.hr-kalp .k{font-size:16px;line-height:1}
-.hr-kalp.verildi{background:#fdf2f8;border-color:#ec4899;cursor:default}
+.hr-kalp{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;padding:0;background:none;border:0;border-radius:50%;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.hr-kalp:hover{background:#fdeaf3}
+.hr-kalp:focus-visible{outline:2px solid #7c3aed}
+.hr-kalp svg{width:27px;height:27px;fill:none;stroke:#1f1633;stroke-width:1.9;stroke-linejoin:round;transition:fill .15s,stroke .15s}
+.hr-kalp.verildi{cursor:default}
+.hr-kalp.verildi svg{fill:#ec4899;stroke:#ec4899}
+.hr-kalp.pat svg{animation:hrpat .38s ease-out}
+@keyframes hrpat{0%{transform:scale(.6)}55%{transform:scale(1.3)}100%{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.hr-kalp.pat svg{animation:none}}
 .hr-cik{color:#16a34a;font-weight:700;font-size:13px;text-decoration:none}
 @media(max-width:640px){.hr-no{display:none}.hr h3{font-size:24px}}
 .hr-tarama{font-size:13px;color:#6b6478;padding:14px 0 0}
@@ -101,7 +106,7 @@ a.hr-ders:hover{border-color:#7c3aed}
   <p class="hr-not">“Konuları baştan anlatan bir seri: 31 video, dengeli tempoda.”</p>
   <ul class="hr-bilgi"><li><b>31</b> video</li><li>Güncel: <b>Mayıs 2025</b></li><li>⏱ <b>Dengeli</b></li></ul>
   <div class="hr-dugmeler"><a class="hr-ac" data-sayac="youtube" data-sayac-yer="ucedrzsyevc5attpwgyb8bwa" href="https://www.youtube.com/playlist?list=PLIS3YRnBiTwCTfbIUrOQpc9BZ01Ofwbwn" target="_blank" rel="noopener">YouTube'da izle ↗</a>
-  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="ucedrzsyevc5attpwgyb8bwa" aria-label="Bu hocaya kalp bırak"><span class="k">🤍</span><span class="y">Kalp bırak</span></button>
+  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="ucedrzsyevc5attpwgyb8bwa" aria-label="Beğen: mervehocaile" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button>
   <a class="hr-ikincil" href="https://play.google.com/store/apps/details?id=com.krononet.app&referrer=utm_source%3Dkrononet.com%26utm_medium%3Dweb%26utm_campaign%3Dhoca-rehberi">Krononet'te programını kur →</a></div>
 </div></article>
 <article class="hr-giris"><div class="hr-no">02</div><div class="hr-govde">
@@ -112,7 +117,7 @@ a.hr-ders:hover{border-color:#7c3aed}
   <p class="hr-not">“Konuyu bitirdin mi, buraya gel: 46 video boyunca soru çözümü.”</p>
   <ul class="hr-bilgi"><li><b>46</b> video</li><li>Güncel: <b>Şubat 2025</b></li><li>⏱ <b>Dengeli</b></li></ul>
   <div class="hr-dugmeler"><a class="hr-ac" data-sayac="youtube" data-sayac-yer="uchz1b04sr4sdacjiuhhzpga" href="https://www.youtube.com/playlist?list=PLsxOAgVWSKNBzahhsDUmsMTlRzL4Llbgt" target="_blank" rel="noopener">YouTube'da izle ↗</a>
-  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="uchz1b04sr4sdacjiuhhzpga" aria-label="Bu hocaya kalp bırak"><span class="k">🤍</span><span class="y">Kalp bırak</span></button>
+  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="uchz1b04sr4sdacjiuhhzpga" aria-label="Beğen: Mehmet HOCA ile FEN" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button>
   <a class="hr-ikincil" href="https://play.google.com/store/apps/details?id=com.krononet.app&referrer=utm_source%3Dkrononet.com%26utm_medium%3Dweb%26utm_campaign%3Dhoca-rehberi">Krononet'te programını kur →</a></div>
 </div></article>
 <article class="hr-giris"><div class="hr-no">03</div><div class="hr-govde">
@@ -123,7 +128,7 @@ a.hr-ders:hover{border-color:#7c3aed}
   <p class="hr-not">“Sınav öncesi toparlamak için tekrar serisi: 35 video, dengeli tempoda.”</p>
   <ul class="hr-bilgi"><li><b>35</b> video</li><li>Güncel: <b>Mayıs 2026</b></li><li>⏱ <b>Dengeli</b></li></ul>
   <div class="hr-dugmeler"><a class="hr-ac" data-sayac="youtube" data-sayac-yer="ucpdn4vx2dogwmjdjckyvcxq" href="https://www.youtube.com/playlist?list=PLH202Am-t4LJGshiZ1rOJfs1gd-0S9s4q" target="_blank" rel="noopener">YouTube'da izle ↗</a>
-  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="ucpdn4vx2dogwmjdjckyvcxq" aria-label="Bu hocaya kalp bırak"><span class="k">🤍</span><span class="y">Kalp bırak</span></button>
+  <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="ucpdn4vx2dogwmjdjckyvcxq" aria-label="Beğen: tonguç 8. Sınıf" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button>
   <a class="hr-ikincil" href="https://play.google.com/store/apps/details?id=com.krononet.app&referrer=utm_source%3Dkrononet.com%26utm_medium%3Dweb%26utm_campaign%3Dhoca-rehberi">Krononet'te programını kur →</a></div>
 </div></article>
 <p class="hr-tarama">1. Dönem Baskısı (Eylül–Ocak) · Bağlantılar her ay kontrol edilir · Son kontrol: 29 Kasım 2026</p></section>
@@ -131,11 +136,11 @@ a.hr-ders:hover{border-color:#7c3aed}
 <section class="dar" style="padding:20px 0 10px"><h2 style="font-size:24px;margin-bottom:14px">Sık sorulanlar</h2><details class="sss"><summary>Krono Seçkisi nasıl hazırlanıyor?</summary><p>Her ders için güncellik, müfredatı ne kadar kapsadığı ve serinin bütünlüğü gibi Krono ölçütlerine bakılır; her derste en fazla üç hoca seçilir. Seçki her dönem (Eylül–Ocak, Şubat–Haziran) yenilenir, bağlantılar her ay kontrol edilir.</p></details><details class="sss"><summary>Seçkide olmayan hoca kötü mü demek?</summary><p>Hayır. Seçki kısa tutulduğu için birçok iyi hoca listede yer almaz. Seçkide olmamak hiçbir hocanın kötü olduğu anlamına gelmez.</p></details><details class="sss"><summary>Videolar ücretli mi?</summary><p>Hayır. Seçkideki bütün listeler YouTube'da ücretsizdir; bağlantı doğrudan hocanın oynatma listesine gider.</p></details></section><div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div></div></div><script>(function(){var s=location.pathname.toLowerCase().replace(/index.html$/,'').slice(0,80)||'/';
-function dolu(b){b.classList.add('verildi');b.querySelector('.k').textContent='💜';b.querySelector('.y').textContent='Krono not aldı';}
+function dolu(b){b.classList.add('verildi');b.setAttribute('aria-pressed','true');}
 function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){dolu(b);cik(b);},0);});});})();</script>
+b.addEventListener('click',function(){if(b.classList.contains('verildi'))return;setTimeout(function(){dolu(b);b.classList.add('pat');cik(b);},0);});});})();</script>
 <footer><div class="wrap">
   <div class="sutun">
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>
