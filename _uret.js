@@ -94,7 +94,7 @@ const PROGRAMLAR = [
 ];
 
 // ───────────── Ortak parçalar ─────────────
-// Çıkartmalar üst menüde yok (2026-11-29): ana sayfa Krono bölümü + alt bilgi + kalp/net sonrası satır
+// Çıkartmalar üst menüde yok (2026-11-29): ana sayfa Krono bölümü + alt bilgi + net sonrası satır
 const MENU = [
   ['/yks-net-hesaplama/', 'Net Hesaplama'],
   ['/hoca-rehberi/', 'Hoca Rehberi'],
@@ -530,7 +530,6 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-kalp.pat svg{animation:hrpat .38s ease-out}
 @keyframes hrpat{0%{transform:scale(.6)}55%{transform:scale(1.3)}100%{transform:scale(1)}}
 @media(prefers-reduced-motion:reduce){.hr-kalp.pat svg{animation:none}}
-.hr-cik{color:#16a34a;font-weight:700;font-size:13px;text-decoration:none}
 @media(max-width:640px){.hr-no{display:none}.hr h3{font-size:24px}}
 .hr-tarama{font-size:13px;color:#6b6478;padding:14px 0 0}
 .hr-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:14px}
@@ -543,10 +542,9 @@ a.hr-ders:hover{border-color:#7c3aed}
 </style>`;
   const kalpJs = `<script>(function(){var s=location.pathname.toLowerCase().replace(/index\.html$/,'').slice(0,80)||'/';
 function dolu(b,v){b.classList.toggle('verildi',v);b.classList.toggle('pat',false);b.setAttribute('aria-pressed',v?'true':'false');}
-function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b,true);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);if(v){b.classList.add('pat');cik(b);}},0);});});})();</script>`;
+b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);if(v)b.classList.add('pat');},0);});});})();</script>`;
   const dipnot = `<div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div>`;
