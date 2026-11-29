@@ -484,7 +484,7 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
   const ayYil = (t) => { const d = new Date(t); return `${AYLAR[d.getMonth()]} ${d.getFullYear()}`; };
   const gunAyYil = (t) => { const d = new Date(t); return `${d.getDate()} ${AYLAR[d.getMonth()]} ${d.getFullYear()}`; };
   const D = HR.donem;
-  const baski = `KRONONET REHBERİ · ${D.sezon} · ${D.ad.toLocaleUpperCase('tr')} BASKISI`;
+  const baski = `KRONO SEÇKİSİ · ${D.sezon} · ${D.ad.toLocaleUpperCase('tr')}`;
   const birikim = (n) => (n <= 1 ? 'İlk kez bu baskıda' : `${'◆'.repeat(n)} ${n} dönemdir seçkide`);
   const stil = `<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
 <style>
@@ -492,7 +492,7 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-wrap{max-width:880px;margin:0 auto;padding:0 20px}
 .hr-kapak{padding:34px 0 26px;border-bottom:1px solid #e7dfd2}
 .hr-kapak .hr-wrap{display:flex;align-items:center;gap:28px}
-.hr-etiket{font-size:12px;letter-spacing:3px;font-weight:700;color:#b8860b}
+.hr-etiket{font-size:12px;letter-spacing:clamp(1.5px,.5vw,3px);font-weight:700;color:#b8860b}
 .hr h1{font-family:Fraunces,Georgia,serif;font-weight:700;font-size:clamp(34px,6vw,56px);line-height:1.05;margin:10px 0 8px;letter-spacing:-1px}
 .hr-alt{font-family:Fraunces,Georgia,serif;font-size:19px;color:#6b6478}
 .hr-muhur{width:220px;flex-shrink:0}.hr-muhur svg{width:100%;height:auto;display:block}
@@ -503,6 +503,7 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-sekmeler.kucuk .hr-sekme.aktif{background:#7c3aed;color:#fff}
 .hr-sekme.pasif{color:#b5aebf;cursor:default}
 .hr-sekmeler.kucuk .hr-sekme{font-size:13px;padding:5px 12px}
+@media(max-width:400px){.hr-sekmeler:not(.kucuk){gap:6px}.hr-sekmeler:not(.kucuk) .hr-sekme{padding:7px 11px}}
 .hr-bolum{padding:30px 0 8px}
 .hr-bolum-bas{display:flex;align-items:baseline;gap:14px;border-bottom:2px solid #1f1633;padding-bottom:10px}
 .hr-bolum-bas h2{font-family:Fraunces,Georgia,serif;font-size:30px;margin:0}
@@ -585,7 +586,7 @@ b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.c
   fs.writeFileSync(path.join(__dirname, 'hoca-rehberi', 'hocalar.json'), JSON.stringify(hocaHaritasi));
 
   // Giriş sayfası
-  const girisGovde = `${stil}<div class="hr">${kapak('Krono Seçkisi', 'Çok gezme. Seçkideki hocaya git.').replace('__SEKMELER__', '')}
+  const girisGovde = `${stil}<div class="hr">${kapak('Hoca Rehberi', 'Çok gezme. Seçkideki hocaya git.').replace('__SEKMELER__', '')}
 <div class="hr-wrap">${HR.sinavlar.map((s) => `${s.dersler.some((d) => d.hazir) ? '' : `<div class="hr-kat bos" id="${s.kod}"><div class="hr-kat-bas"><h2>${s.ad}</h2><span>Yakında</span></div></div>`}${!s.dersler.some((d) => d.hazir) ? '' : `<details class="hr-kat" id="${s.kod}" name="sinav"><summary class="hr-kat-bas"><h2>${s.ad}</h2><span>${s.dersler.filter((d) => d.hazir).length} ders</span><i></i></summary>
 <div class="hr-izgara">${s.dersler.map((d) => d.hazir
     ? `<a class="hr-ders" href="/hoca-rehberi/${d.slug}/">${d.ad}<small>◆ ${d.hocalar.length} hoca</small></a>`
@@ -613,7 +614,7 @@ ${dipnot}</div></div><script>(function(){function ac(){var e=document.getElement
   <a class="hr-ikincil" href="${play('hoca-rehberi-kart')}">Krononet'te programını kur →</a>
   <button class="hr-kalp" type="button" data-sayac="kalp" data-sayac-yer="${h.kanalId.toLowerCase()}" aria-label="Beğen: ${kacis(h.ad)}" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.3 12.9a4.9 4.9 0 0 1 0-7 5 5 0 0 1 7 0l.7.7.7-.7a5 5 0 0 1 7 0 4.9 4.9 0 0 1 0 7Z"/></svg></button></div>
 </div></article>`).join('');
-    const govde = `${stil}<div class="hr">${kapak(`${s.ad} ${d.ad} Hocaları`, `Krono Seçkisi · ${d.hocalar.length} hoca, çok gezme.`).replace('__SEKMELER__', sekmeler)}
+    const govde = `${stil}<div class="hr">${kapak(`${s.ad} ${d.ad} Hocaları`, `${d.hocalar.length} hoca, çok gezme.`).replace('__SEKMELER__', sekmeler)}
 <div class="hr-wrap"><section class="hr-bolum"><div class="hr-bolum-bas"><h2>${s.ad} ${d.ad}</h2><span>${d.hocalar.length} hoca seçkide</span></div>${kartlar}
 <p class="hr-tarama">${D.ad} Baskısı (${D.aralik}) · Bağlantılar her ay kontrol edilir · Son kontrol: ${gunAyYil(d.tarih)}</p></section>
 ${cta('hoca-rehberi', 'Hocanı seçtin, şimdi denemeni kur 🥔', 'Deneme saatini kur, alarm gelsin, netini gir. Krononet gelişimini takip etsin.')}
