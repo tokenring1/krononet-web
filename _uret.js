@@ -539,6 +539,18 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-ders small{display:block;color:#b8860b;font-weight:700;font-size:12px;margin-top:4px}
 a.hr-ders:hover{border-color:#7c3aed}
 .hr-ders.pasif{color:#b5aebf}.hr-ders.pasif small{color:#cfc8d8}
+.hr-kat{border-bottom:1px solid #e7dfd2;scroll-margin-top:70px}
+.hr-kat-bas{list-style:none;display:flex;align-items:center;gap:14px;padding:20px 0}
+summary.hr-kat-bas{cursor:pointer}
+.hr-kat-bas::-webkit-details-marker{display:none}
+.hr-kat h2{font-family:Fraunces,Georgia,serif;font-size:30px;margin:0}
+.hr-kat-bas span{color:#8a6508;font-weight:700;font-size:14px}
+.hr-kat-bas i{margin:0 6px 0 auto;width:11px;height:11px;border:solid #7c3aed;border-width:0 2.5px 2.5px 0;transform:rotate(45deg);transition:transform .2s}
+.hr-kat[open] .hr-kat-bas i{transform:rotate(-135deg)}
+.hr-kat[open] h2{color:#7c3aed}
+.hr-kat.bos h2,.hr-kat.bos .hr-kat-bas span{color:#b5aebf}
+.hr-kat .hr-izgara{margin:0 0 22px}
+@media(max-width:640px){.hr-izgara{grid-template-columns:1fr 1fr}}
 .hr-dipnot{font-size:13px;color:#6b6478;padding:18px 0 30px;border-top:1px solid #e7dfd2;margin-top:26px}
 .hr-dipnot a{color:#6b6478}
 .uyg .nav .btn,.uyg .hr-ikincil,.uyg .cta,.uyg a[href*="play.google.com"]{display:none}
@@ -574,11 +586,11 @@ b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.c
 
   // Giriş sayfası
   const girisGovde = `${stil}<div class="hr">${kapak('Krono Seçkisi', 'Çok gezme. Seçkideki hocaya git.').replace('__SEKMELER__', '')}
-<div class="hr-wrap">${HR.sinavlar.map((s) => `<section class="hr-bolum" id="${s.kod}"><div class="hr-bolum-bas"><h2>${s.ad}</h2><span>${s.dersler.filter((d) => d.hazir).length}/${s.dersler.length} ders seçkide</span></div>
+<div class="hr-wrap">${HR.sinavlar.map((s) => `${s.dersler.some((d) => d.hazir) ? '' : `<div class="hr-kat bos" id="${s.kod}"><div class="hr-kat-bas"><h2>${s.ad}</h2><span>Yakında</span></div></div>`}${!s.dersler.some((d) => d.hazir) ? '' : `<details class="hr-kat" id="${s.kod}" name="sinav"><summary class="hr-kat-bas"><h2>${s.ad}</h2><span>${s.dersler.filter((d) => d.hazir).length} ders</span><i></i></summary>
 <div class="hr-izgara">${s.dersler.map((d) => d.hazir
     ? `<a class="hr-ders" href="/hoca-rehberi/${d.slug}/">${d.ad}<small>◆ ${d.hocalar.length} hoca</small></a>`
-    : `<span class="hr-ders pasif">${d.ad}<small>Yakında</small></span>`).join('')}</div></section>`).join('')}
-${dipnot}</div></div>`;
+    : `<span class="hr-ders pasif">${d.ad}<small>Yakında</small></span>`).join('')}</div></details>`}`).join('')}
+${dipnot}</div></div><script>(function(){function ac(){var e=document.getElementById(location.hash.slice(1));if(e&&e.tagName==='DETAILS'){e.open=true;e.scrollIntoView();}}ac();addEventListener('hashchange',ac);})();</script>`;
   SAYFALAR.push({ yol: '/hoca-rehberi/', baslik: `Hoca Rehberi: YKS, LGS, KPSS, TUS YouTube Hocaları | Krono Seçkisi ${D.sezon}`,
     aciklama: `Krono Seçkisi ${D.sezon}: TYT, AYT, LGS, KPSS ve TUS için her derste güncel ve eksiksiz en fazla 3 YouTube hocası. Çok gezme, seçkideki hocaya git.`,
     kampanya: 'hoca-rehberi', tamGenislik: true, govde: girisGovde });
