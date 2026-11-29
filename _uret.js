@@ -541,7 +541,10 @@ a.hr-ders:hover{border-color:#7c3aed}
 .hr-ders.pasif{color:#b5aebf}.hr-ders.pasif small{color:#cfc8d8}
 .hr-dipnot{font-size:13px;color:#6b6478;padding:18px 0 30px;border-top:1px solid #e7dfd2;margin-top:26px}
 .hr-dipnot a{color:#6b6478}
-</style>`;
+.uyg .nav .btn,.uyg .hr-ikincil,.uyg .cta,.uyg a[href*="play.google.com"]{display:none}
+</style>
+<script>(function(){if(!/[?&]k=uyg(&|$)/.test(location.search))return;document.documentElement.classList.add('uyg');
+document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a[href^="/hoca-rehberi/"]').forEach(function(a){a.search='?k=uyg';});});})();</script>`;
   const kalpJs = `<script>(function(){var s=location.pathname.toLowerCase().replace(/index\.html$/,'').slice(0,80)||'/';
 function dolu(b,v){b.classList.toggle('verildi',v);b.classList.toggle('pat',false);b.setAttribute('aria-pressed',v?'true':'false');}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');

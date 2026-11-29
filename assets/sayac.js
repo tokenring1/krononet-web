@@ -24,7 +24,9 @@
     } catch (e) {}
   }
 
-  say('goruntu');
+  // Uygulamadan gelen (?k=uyg): görüntüleme /uygulama/... satırında, YouTube tıkı ayrıca /uygulama/youtube'da sayılır.
+  var uyg = /[?&]k=uyg(&|$)/.test(location.search);
+  say('goruntu', uyg ? ('/uygulama' + sayfa).slice(0, 80) : null);
 
   // Play linki (sol/orta tık), çıkartma linkleri (data-sayac="cikartma"),
   // Krono Seçkisi: "YouTube'da izle" (data-sayac="youtube") ve "eskimiş mi?" (data-sayac="eski").
@@ -46,6 +48,7 @@
         if (geri) olay = 'kalp_geri';
         try { if (geri) localStorage.removeItem(anahtar); else localStorage.setItem(anahtar, '1'); } catch (x) {}
       }
+      if (uyg && olay === 'youtube') say('goruntu', '/uygulama/youtube');
       return say(olay, yer ? sayfa.replace(/\/$/, '') + '/' + yer : null);
     }
     if (el.href && /play\.google\.com/.test(el.href)) say('play');
