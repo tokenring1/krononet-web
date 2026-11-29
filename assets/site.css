@@ -282,3 +282,5 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 .cikartmalar img{width:100%;height:auto;aspect-ratio:1;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:6px}
 @media (max-width:600px){.cikartmalar{grid-template-columns:repeat(3,1fr);gap:8px}}
 @media (max-width:1140px){.menu a{padding:8px 6px;font-size:14px}}
+
+.krono-cik{text-align:center;margin:12px 0 0;font-size:14px}.krono-cik a{color:#16a34a;font-weight:700;text-decoration:none}

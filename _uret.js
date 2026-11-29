@@ -92,14 +92,14 @@ const PROGRAMLAR = [
 ];
 
 // ───────────── Ortak parçalar ─────────────
+// Çıkartmalar üst menüde yok (2026-11-29): ana sayfa Krono bölümü + alt bilgi + kalp/net sonrası satır
 const MENU = [
   ['/yks-net-hesaplama/', 'Net Hesaplama'],
+  ['/hoca-rehberi/', 'Hoca Rehberi'],
   ['/sinav-takvimi-2027/', 'Sınav Takvimi'],
   ['/calisma-programi/', 'Çalışma Programları'],
   ['/yks-kac-gun-kaldi/', 'Geri Sayım'],
   ['/#kimler', 'Veli & Koç'],
-  ['/hoca-rehberi/', 'Hoca Rehberi'],
-  ['/krono-cikartma/', 'Çıkartmalar'],
 ];
 const ARACLAR = [
   ['/yks-net-hesaplama/', 'YKS Net Hesaplama', 'TYT · AYT · YDT', '🧮'],
@@ -180,10 +180,13 @@ const webApp = (ad, url) => ({ '@context': 'https://schema.org', '@type': 'WebAp
 const SAYFALAR = [];
 
 // ───────────── Araç sayfaları ─────────────
+// Net girilince görünen küçük çıkartma satırı (sonuç hesaplanmadan gizli)
+const netCikartma = `<p class="krono-cik" hidden><a href="/krono-cikartma/">Netini hesapladın, şimdi Krono'yu kap 🥔 →</a></p>
+<script>document.addEventListener('input',function(e){if(!e.target.matches('.kart input'))return;var p=document.querySelector('.krono-cik');if(p&&e.target.value!=='')p.hidden=false;});</script>`;
 function aracSayfasi({ yol, baslik, aciklama, h1, alt, krono, kampanya, arac, sss }) {
   const y = yolHaritasi([[null, h1.replace(/\?$/, '')]]);
   SAYFALAR.push({ yol, baslik, aciklama, kampanya, ld: [webApp(h1, SITE + yol), sssLd(sss), y.ld],
-    govde: `${y.html}${baslikBlok(h1, alt, krono)}<div class="dar"><div class="kart">${arac}</div>${cta(kampanya)}</div>${sssBlok(sss)}${digerAraclar(yol)}` });
+    govde: `${y.html}${baslikBlok(h1, alt, krono)}<div class="dar"><div class="kart">${arac}</div>${/net-hesaplama/.test(yol) ? netCikartma : ''}${cta(kampanya)}</div>${sssBlok(sss)}${digerAraclar(yol)}` });
 }
 const sayacHtml = (iso, satir) => `<div class="sayac" data-sayac="${iso}"><div><b data-k="gun">–</b><span>gün</span></div><div><b data-k="saat">–</b><span>saat</span></div><div><b data-k="dk">–</b><span>dakika</span></div><div><b data-k="sn">–</b><span>saniye</span></div></div>
 <div class="ekstra"><div><b data-k="hafta">–</b><span>hafta</span></div><div><b data-k="pazar">–</b><span>Pazar = deneme günü</span></div></div><p class="tarih">${satir}</p>`;
@@ -521,6 +524,7 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-kalp:hover{background:#fdf2f8}
 .hr-kalp .k{font-size:16px;line-height:1}
 .hr-kalp.verildi{background:#fdf2f8;border-color:#ec4899;cursor:default}
+.hr-cik{color:#16a34a;font-weight:700;font-size:13px;text-decoration:none}
 @media(max-width:640px){.hr-no{display:none}.hr h3{font-size:24px}}
 .hr-tarama{font-size:13px;color:#6b6478;padding:14px 0 0}
 .hr-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:14px}
@@ -533,9 +537,10 @@ a.hr-ders:hover{border-color:#7c3aed}
 </style>`;
   const kalpJs = `<script>(function(){var s=location.pathname.toLowerCase().replace(/index\.html$/,'').slice(0,80)||'/';
 function dolu(b){b.classList.add('verildi');b.querySelector('.k').textContent='💜';b.querySelector('.y').textContent='Krono not aldı';}
+function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){dolu(b);},0);});});})();</script>`;
+b.addEventListener('click',function(){setTimeout(function(){dolu(b);cik(b);},0);});});})();</script>`;
   const dipnot = `<div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div>`;

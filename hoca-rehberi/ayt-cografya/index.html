@@ -25,9 +25,9 @@
 <body>
 <header class="nav"><div class="wrap">
   <a class="marka" href="/"><i>K</i>Krononet</a>
-  <nav class="menu" aria-label="Ana menü"><a href="/yks-net-hesaplama/">Net Hesaplama</a><a href="/sinav-takvimi-2027/">Sınav Takvimi</a><a href="/calisma-programi/">Çalışma Programları</a><a href="/yks-kac-gun-kaldi/">Geri Sayım</a><a href="/#kimler">Veli & Koç</a><a href="/hoca-rehberi/" aria-current="page">Hoca Rehberi</a><a href="/krono-cikartma/">Çıkartmalar</a></nav>
+  <nav class="menu" aria-label="Ana menü"><a href="/yks-net-hesaplama/">Net Hesaplama</a><a href="/hoca-rehberi/" aria-current="page">Hoca Rehberi</a><a href="/sinav-takvimi-2027/">Sınav Takvimi</a><a href="/calisma-programi/">Çalışma Programları</a><a href="/yks-kac-gun-kaldi/">Geri Sayım</a><a href="/#kimler">Veli & Koç</a></nav>
   <a class="btn" href="https://play.google.com/store/apps/details?id=com.krononet.app&referrer=utm_source%3Dkrononet.com%26utm_medium%3Dweb%26utm_campaign%3Dhoca-rehberi-menu">Uygulamayı İndir</a>
-  <details class="hamburger"><summary aria-label="Menü">☰</summary><nav><a href="/yks-net-hesaplama/">Net Hesaplama</a><a href="/sinav-takvimi-2027/">Sınav Takvimi</a><a href="/calisma-programi/">Çalışma Programları</a><a href="/yks-kac-gun-kaldi/">Geri Sayım</a><a href="/#kimler">Veli & Koç</a><a href="/hoca-rehberi/" aria-current="page">Hoca Rehberi</a><a href="/krono-cikartma/">Çıkartmalar</a><a href="https://play.google.com/store/apps/details?id=com.krononet.app&referrer=utm_source%3Dkrononet.com%26utm_medium%3Dweb%26utm_campaign%3Dhoca-rehberi-menu"><b style="color:var(--accent)">▶ Uygulamayı İndir</b></a></nav></details>
+  <details class="hamburger"><summary aria-label="Menü">☰</summary><nav><a href="/yks-net-hesaplama/">Net Hesaplama</a><a href="/hoca-rehberi/" aria-current="page">Hoca Rehberi</a><a href="/sinav-takvimi-2027/">Sınav Takvimi</a><a href="/calisma-programi/">Çalışma Programları</a><a href="/yks-kac-gun-kaldi/">Geri Sayım</a><a href="/#kimler">Veli & Koç</a><a href="https://play.google.com/store/apps/details?id=com.krononet.app&referrer=utm_source%3Dkrononet.com%26utm_medium%3Dweb%26utm_campaign%3Dhoca-rehberi-menu"><b style="color:var(--accent)">▶ Uygulamayı İndir</b></a></nav></details>
 </div></header>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&display=swap" rel="stylesheet">
 <style>
@@ -69,6 +69,7 @@
 .hr-kalp:hover{background:#fdf2f8}
 .hr-kalp .k{font-size:16px;line-height:1}
 .hr-kalp.verildi{background:#fdf2f8;border-color:#ec4899;cursor:default}
+.hr-cik{color:#16a34a;font-weight:700;font-size:13px;text-decoration:none}
 @media(max-width:640px){.hr-no{display:none}.hr h3{font-size:24px}}
 .hr-tarama{font-size:13px;color:#6b6478;padding:14px 0 0}
 .hr-izgara{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:10px;margin-top:14px}
@@ -131,9 +132,10 @@ a.hr-ders:hover{border-color:#7c3aed}
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div></div></div><script>(function(){var s=location.pathname.toLowerCase().replace(/index.html$/,'').slice(0,80)||'/';
 function dolu(b){b.classList.add('verildi');b.querySelector('.k').textContent='💜';b.querySelector('.y').textContent='Krono not aldı';}
+function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){dolu(b);},0);});});})();</script>
+b.addEventListener('click',function(){setTimeout(function(){dolu(b);cik(b);},0);});});})();</script>
 <footer><div class="wrap">
   <div class="sutun">
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>
