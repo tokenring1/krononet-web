@@ -128,7 +128,7 @@ function dolu(b,v){b.classList.toggle('verildi',v);b.classList.toggle('pat',fals
 function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b,true);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);var c=b.parentNode.querySelector('.hr-cik');if(v){b.classList.add('pat');cik(b);}else if(c)c.remove();},0);});});})();</script>
+b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);if(v){b.classList.add('pat');cik(b);}},0);});});})();</script>
 <footer><div class="wrap">
   <div class="sutun">
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>

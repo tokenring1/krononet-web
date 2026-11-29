@@ -546,7 +546,7 @@ function dolu(b,v){b.classList.toggle('verildi',v);b.classList.toggle('pat',fals
 function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
 try{if(localStorage.getItem(a))dolu(b,true);}catch(e){}
-b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);var c=b.parentNode.querySelector('.hr-cik');if(v){b.classList.add('pat');cik(b);}else if(c)c.remove();},0);});});})();</script>`;
+b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);if(v){b.classList.add('pat');cik(b);}},0);});});})();</script>`;
   const dipnot = `<div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div>`;
