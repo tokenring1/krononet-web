@@ -30,7 +30,8 @@
   // Krono Seçkisi: "YouTube'da izle" (data-sayac="youtube") ve "eskimiş mi?" (data-sayac="eski").
   // data-sayac-yer verilirse sayfa yolunun sonuna eklenir → hoca başına sayım
   // (ör. /hoca-rehberi/lgs-matematik/<kanal kimliği>). SQL: scripts/site_sayac_hoca_rehberi.sql
-  // kalp: aynı tarayıcıdan bir hocaya bir kez sayılır (localStorage işareti; kişi bilgisi yok).
+  // kalp: dolu/boş durumu tarayıcıda (localStorage; kişi bilgisi yok). Geri alınca 'kalp_geri' sayılır,
+  // panel net sayıyı gösterir (scripts/site_sayac_kalp_geri.sql).
   var OLAYLAR = { cikartma: 1, youtube: 1, eski: 1, kalp: 1 };
   function tik(e) {
     var el = e.target && e.target.closest ? e.target.closest('[data-sayac], a') : null;
@@ -40,7 +41,10 @@
       var yer = (el.getAttribute('data-sayac-yer') || '').toLowerCase().replace(/[^a-z0-9_-]/g, '');
       if (olay === 'kalp') {
         var anahtar = 'krono_kalp:' + sayfa + yer;
-        try { if (localStorage.getItem(anahtar)) return; localStorage.setItem(anahtar, '1'); } catch (x) {}
+        // Dolu kalbe basış = geri alma. Durum düğmede (aria-pressed); sayfa betiği onu bu olaydan sonra çevirir.
+        var geri = el.getAttribute('aria-pressed') === 'true';
+        if (geri) olay = 'kalp_geri';
+        try { if (geri) localStorage.removeItem(anahtar); else localStorage.setItem(anahtar, '1'); } catch (x) {}
       }
       return say(olay, yer ? sayfa.replace(/\/$/, '') + '/' + yer : null);
     }

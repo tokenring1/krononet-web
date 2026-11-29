@@ -10,6 +10,8 @@ const ISBIRLIGI_EPOSTA = 'destek@krononet.com';
 // Web3Forms erişim anahtarı (herkese açık olması sorun değil). Boşsa form e-posta uygulamasını açar.
 const WEB3FORMS_ANAHTAR = '98a3ace3-5357-4361-bdc7-15ab1bafefc6';
 const bugun = new Date().toISOString().slice(0, 10);
+// içerik özeti: aynı gün içinde değişse de tarayıcı yenisini alsın
+const sayacSurum = require('crypto').createHash('md5').update(require('fs').readFileSync(require('path').join(__dirname, 'assets', 'sayac.js'), 'utf8').split(String.fromCharCode(13)).join('')).digest('hex').slice(0, 8);
 const play = (k) => `${PLAY}&referrer=${encodeURIComponent(`utm_source=krononet.com&utm_medium=web&utm_campaign=${k}`)}`;
 const kacis = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
@@ -157,7 +159,7 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
   <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
 </div></footer>
 <script src="/assets/hesap.js?v=${bugun}" defer></script>
-<script src="/assets/sayac.js?v=${bugun}" defer></script>
+<script src="/assets/sayac.js?v=${sayacSurum}" defer></script>
 </body>
 </html>
 `;
@@ -524,7 +526,6 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-kalp:hover{background:#fdeaf3}
 .hr-kalp:focus-visible{outline:2px solid #7c3aed}
 .hr-kalp svg{width:27px;height:27px;fill:none;stroke:#1f1633;stroke-width:1.9;stroke-linejoin:round;transition:fill .15s,stroke .15s}
-.hr-kalp.verildi{cursor:default}
 .hr-kalp.verildi svg{fill:#ec4899;stroke:#ec4899}
 .hr-kalp.pat svg{animation:hrpat .38s ease-out}
 @keyframes hrpat{0%{transform:scale(.6)}55%{transform:scale(1.3)}100%{transform:scale(1)}}
@@ -541,11 +542,11 @@ a.hr-ders:hover{border-color:#7c3aed}
 .hr-dipnot a{color:#6b6478}
 </style>`;
   const kalpJs = `<script>(function(){var s=location.pathname.toLowerCase().replace(/index\.html$/,'').slice(0,80)||'/';
-function dolu(b){b.classList.add('verildi');b.setAttribute('aria-pressed','true');}
+function dolu(b,v){b.classList.toggle('verildi',v);b.classList.toggle('pat',false);b.setAttribute('aria-pressed',v?'true':'false');}
 function cik(b){if(b.parentNode.querySelector('.hr-cik'))return;var a=document.createElement('a');a.className='hr-cik';a.href='/krono-cikartma/';a.textContent="Krono’yu WhatsApp’a da al 🥔 →";b.insertAdjacentElement('afterend',a);}
 document.querySelectorAll('.hr-kalp').forEach(function(b){var a='krono_kalp:'+s+(b.getAttribute('data-sayac-yer')||'');
-try{if(localStorage.getItem(a))dolu(b);}catch(e){}
-b.addEventListener('click',function(){if(b.classList.contains('verildi'))return;setTimeout(function(){dolu(b);b.classList.add('pat');cik(b);},0);});});})();</script>`;
+try{if(localStorage.getItem(a))dolu(b,true);}catch(e){}
+b.addEventListener('click',function(){setTimeout(function(){var v=!b.classList.contains('verildi');dolu(b,v);var c=b.parentNode.querySelector('.hr-cik');if(v){b.classList.add('pat');cik(b);}else if(c)c.remove();},0);});});})();</script>`;
   const dipnot = `<div class="hr-dipnot">Krono Seçkisi Krononet'in kendi değerlendirmesidir; YouTube tarafından yapılmamıştır. Videolar YouTube'da izlenir.
 <br><a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener">YouTube Hizmet Şartları</a> · <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Gizlilik Politikası</a> · <a href="/privacy.html">Gizlilik</a> · <a href="/kullanim-sartlari.html">Kullanım Şartları</a>
 <br>Hoca mısınız? Seçkiyle ilgili her şey için: destek@krononet.com</div>`;
