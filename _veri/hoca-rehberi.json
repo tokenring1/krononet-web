@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-29T15:49:01.325Z",
+  "uretim": "2026-11-30T18:23:44.291Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -40,11 +40,11 @@
               "liste": "2027 TYT Türkçe Soru Bankası Kampı / 21 günde TYT Türkçe",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 21,
+              "video": 23,
               "konu": null,
               "sonVideo": "2026-11-25T15:30:09Z",
               "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 21 video boyunca soru çözümü.",
+              "not": "Konuyu bitirdin mi, buraya gel: 23 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
@@ -138,15 +138,15 @@
             {
               "ad": "Eyüp B. Matematik Geometri",
               "kanalId": "UCbv-0vMCnLqwlZXUWoI4a5w",
-              "listeId": "PLto0Y-Oz3y1r6p8MM-oa8gzAVk4xvIj5V",
-              "liste": "1SoruYorum TYT",
+              "listeId": "PLto0Y-Oz3y1orkB35aFflL3jLxZi3DqKg",
+              "liste": "Eyüp B.TYT AYT Geometri Soru Bankası Çözümleri",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 46,
+              "video": 158,
               "konu": null,
-              "sonVideo": "2026-11-23T15:06:33Z",
-              "tempo": "Kısa ve öz",
-              "not": "Konuyu bitirdin mi, buraya gel: 46 video boyunca soru çözümü.",
+              "sonVideo": "2026-04-14T06:48:01Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 158 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
@@ -545,31 +545,31 @@
           "tarih": "2026-11-28",
           "hocalar": [
             {
-              "ad": "Eyüp B. Matematik Geometri",
-              "kanalId": "UCbv-0vMCnLqwlZXUWoI4a5w",
-              "listeId": "PLXH23KK5BEgk",
-              "liste": "2027 YKS REHBERLİK",
+              "ad": "Kenan Kara ile Geometri",
+              "kanalId": "UC1X0FciySnrdUZld0O_tDXw",
+              "listeId": "PLHOH0vOSZTZPP_GPOcAPdjSL0Z4PoRstw",
+              "liste": "GEOMETRİ KONU ANLATIMI | TYT-AYT | 2026 Tayfa",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 18,
+              "video": 110,
               "konu": null,
-              "sonVideo": "2026-11-21T11:00:30Z",
-              "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 18 video, dengeli tempoda.",
+              "sonVideo": "2025-11-21T14:00:17Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 110 video, derinlemesine tempoda.",
               "donemSayisi": 1
             },
             {
-              "ad": "Matematik Feneri",
-              "kanalId": "UCaI-_lW8HQFJIyvrZz1DOQQ",
-              "listeId": "PLPw5a43uNVAi6iXDfpz0qb2-E8IUkW05v",
-              "liste": "Acil Yayınları Geometrinin İlacı TYT-AYT Geometri Soru Bankası 2026",
+              "ad": "Eyüp B. Matematik Geometri",
+              "kanalId": "UCbv-0vMCnLqwlZXUWoI4a5w",
+              "listeId": "PLto0Y-Oz3y1orkB35aFflL3jLxZi3DqKg",
+              "liste": "Eyüp B.TYT AYT Geometri Soru Bankası Çözümleri",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 142,
+              "video": 158,
               "konu": null,
-              "sonVideo": "2026-05-03T11:06:40Z",
-              "tempo": "Kısa ve öz",
-              "not": "Konuyu bitirdin mi, buraya gel: 142 video boyunca soru çözümü.",
+              "sonVideo": "2026-04-14T06:48:01Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 158 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
@@ -746,7 +746,7 @@
           "ad": "Türk Edebiyatı",
           "slug": "ayt-edebiyat",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-11-28",
           "hocalar": [
             {
               "ad": "Kadir Gümüş",
@@ -899,7 +899,7 @@
           "ad": "Felsefe Grubu",
           "slug": "ayt-felsefe",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-11-28",
           "hocalar": [
             {
               "ad": "Felsefe Atölyesi",
@@ -958,7 +958,7 @@
           "ad": "Türkçe",
           "slug": "lgs-turkce",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-11-28",
           "hocalar": [
             {
               "ad": "Rüştü Hoca ile LGS Türkçe",
@@ -1060,7 +1060,7 @@
           "ad": "Fen Bilimleri",
           "slug": "lgs-fen",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-11-28",
           "hocalar": [
             {
               "ad": "mervehocaile",
@@ -1167,15 +1167,15 @@
             {
               "ad": "Buğra Hoca",
               "kanalId": "UCsNqsVYkjwO4bMRXXqO1tRg",
-              "listeId": "PLsAsBPsriHNaUGPtgaKrkZXpIr4HGDer3",
-              "liste": "8.sınıf İnkılap Tarihi Konu Anlatımı",
+              "listeId": "PLsAsBPsriHNbXit4Ra3iuBrk1ZHZWxsOR",
+              "liste": "LGS 2027 Güncel Konu Anlatımı",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 38,
+              "video": 92,
               "konu": null,
-              "sonVideo": "2025-05-04T11:30:33Z",
+              "sonVideo": "2026-11-22T15:30:25Z",
               "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 38 video, dengeli tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 92 video, dengeli tempoda.",
               "donemSayisi": 1
             },
             {
@@ -1213,7 +1213,7 @@
           "ad": "Din Kültürü",
           "slug": "lgs-din",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-11-28",
           "hocalar": [
             {
               "ad": "Cebrail Hocam",
@@ -1319,6 +1319,20 @@
           "tarih": "2026-11-29",
           "hocalar": [
             {
+              "ad": "Ali Hoca Tarih",
+              "kanalId": "UCfcnopQUWt9agHXouXigv5g",
+              "listeId": "PLkETdzI-uwsRnSPgEUClbMv8z3tW7_B4f",
+              "liste": "2026 / KPSS / AGS - Tarih - Konu Anlatımı",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 20,
+              "konu": null,
+              "sonVideo": "2026-06-06T19:00:06Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 20 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
               "ad": "Tarihane",
               "kanalId": "UCMM39iGy3FfJx-jjeSjD4mA",
               "listeId": "PL_gvzzNavFQd-o3hglVinN-g68JDZ45wp",
@@ -1330,20 +1344,6 @@
               "sonVideo": "2026-07-03T17:00:21Z",
               "tempo": "Derinlemesine",
               "not": "Konuyu bitirdin mi, buraya gel: 15 video boyunca soru çözümü.",
-              "donemSayisi": 1
-            },
-            {
-              "ad": "Ali Hoca Tarih",
-              "kanalId": "UCfcnopQUWt9agHXouXigv5g",
-              "listeId": "PLkETdzI-uwsR2OwlvgJX_ELv0AKO-7kiB",
-              "liste": "KPSS 2026 DENEMELER",
-              "tarz": "ozet",
-              "tarzAd": "Son tekrar",
-              "video": 105,
-              "konu": null,
-              "sonVideo": "2026-10-24T13:00:06Z",
-              "tempo": "Dengeli",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 105 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
