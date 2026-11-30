@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-30T18:27:28.996Z",
+  "uretim": "2026-11-30T18:37:08.204Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -524,15 +524,15 @@
             {
               "ad": "Sıfırdan Sonsuza Matematik",
               "kanalId": "UCUjQPFdtqTdWmpRteR9q9Tw",
-              "listeId": "PLKnwXmWGonPk-EogodCSuvZdWCO9ho6hD",
-              "liste": "14 Günde AYT Matematik",
+              "listeId": "PLKnwXmWGonPlsUgCh9lJbweZUDEt7hHhQ",
+              "liste": "14 Günde AYT 2026",
               "tarz": "ozet",
               "tarzAd": "Son tekrar",
-              "video": 16,
+              "video": 19,
               "konu": null,
-              "sonVideo": "2025-06-04T15:00:06Z",
+              "sonVideo": "2026-05-27T12:00:06Z",
               "tempo": "Derinlemesine",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 16 video, derinlemesine tempoda.",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 19 video, derinlemesine tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -677,15 +677,15 @@
             {
               "ad": "Kimya Köyü",
               "kanalId": "UCeZGjRhvs75GWOWhfGJ5yjw",
-              "listeId": "PLqCoHmM_ms0PQxnCDqGRE5iboBm1EAnOb",
-              "liste": "AYT SHORTS",
-              "tarz": "ozet",
-              "tarzAd": "Son tekrar",
-              "video": 29,
+              "listeId": "PLqCoHmM_ms0M7ifD7fJi24iBINRXpcdqQ",
+              "liste": "2026 AYT KİMYA CHECKUP",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 21,
               "konu": null,
-              "sonVideo": "2025-06-21T13:47:35Z",
-              "tempo": "Kısa ve öz",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 29 video, kısa ve öz tempoda.",
+              "sonVideo": "2026-06-19T18:39:58Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuyu bitirdin mi, buraya gel: 21 video boyunca soru çözümü.",
               "donemSayisi": 1
             }
           ]
@@ -1028,29 +1028,29 @@
             {
               "ad": "Ortaokul Matematik-İMT Hoca",
               "kanalId": "UCRp5YEJBtCEaiOJbwRNsTaA",
-              "listeId": "PLaGCfQWLxOaC_k-K6jp1X8fvItuJHY55i",
-              "liste": "HIZ 8.SINIF LGS MATEMATİK HAFTALIK DENEME ÇÖZÜMLERİ",
+              "listeId": "PLaGCfQWLxOaB7ejnLPPCvx8pWx58IxArg",
+              "liste": "HIZ 8.SINIF LGS MATEMATİK UZMANI ÇÖZÜMLERİ",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 46,
+              "video": 83,
               "konu": "12/12",
-              "sonVideo": "2024-12-28T10:31:36Z",
-              "tempo": "Dengeli",
+              "sonVideo": "2025-12-04T20:12:05Z",
+              "tempo": "Kısa ve öz",
               "not": "Konuyu bitirdin mi, buraya gel: 12 ünitenin 12'i boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
               "ad": "Çopur Hoca",
               "kanalId": "UChEl9rRzsv6ytZiDytGABdA",
-              "listeId": "PLXxILn-tVjICi2yktMIg5xxWtkPOl6Yt-",
-              "liste": "LGS 2025 | 8. Sınıf Matematik",
-              "tarz": "ozet",
-              "tarzAd": "Son tekrar",
-              "video": 44,
+              "listeId": "PLXxILn-tVjIBzpkZrqh9bBFMhk20QLpXE",
+              "liste": "LGS 2026 | 8. Sınıf Matematik",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 34,
               "konu": "12/12",
-              "sonVideo": "2025-04-15T16:01:22Z",
+              "sonVideo": "2026-05-07T16:01:11Z",
               "tempo": "Dengeli",
-              "not": "Bütün üniteleri baştan sona toparlıyor; sınav öncesi tekrar turu için.",
+              "not": "Bütün üniteleri konu konu, baştan sona anlatıyor.",
               "donemSayisi": 1
             }
           ]
@@ -1247,15 +1247,15 @@
             {
               "ad": "Türkçenin Matematiği",
               "kanalId": "UCCAmWzulVvB1DjnR5IQCTUQ",
-              "listeId": "PLkS4qTSqMqqh4fTEAhwPsue6MVfPlNHcd",
-              "liste": "2025 KPSS TÜRKÇE KONU ANLATIM VİDEOLARI",
+              "listeId": "PLkS4qTSqMqqic_VUOzZuZXtivyj5_mLWS",
+              "liste": "2026 KPSS TÜRKÇE KONU ANLATIMI / 30 GÜNDE KPSS TÜRKÇE KAMPI",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 71,
+              "video": 78,
               "konu": null,
               "sonVideo": "2026-10-25T15:00:09Z",
-              "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 71 video, dengeli tempoda.",
+              "tempo": "Derinlemesine",
+              "not": "Konuları baştan anlatan bir seri: 78 video, derinlemesine tempoda.",
               "donemSayisi": 1
             },
             {
@@ -1443,7 +1443,7 @@
           "ad": "Biyokimya",
           "slug": "tus-biyokimya",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1451,7 +1451,7 @@
           "ad": "Mikrobiyoloji",
           "slug": "tus-mikrobiyoloji",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1459,7 +1459,7 @@
           "ad": "Patoloji",
           "slug": "tus-patoloji",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1467,7 +1467,7 @@
           "ad": "Farmakoloji",
           "slug": "tus-farmakoloji",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1475,7 +1475,7 @@
           "ad": "Dahiliye",
           "slug": "tus-dahiliye",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1483,7 +1483,7 @@
           "ad": "Pediatri",
           "slug": "tus-pediatri",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1491,7 +1491,7 @@
           "ad": "Genel Cerrahi",
           "slug": "tus-cerrahi",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         },
         {
@@ -1499,7 +1499,7 @@
           "ad": "Kadın Doğum",
           "slug": "tus-kadin-dogum",
           "hazir": false,
-          "tarih": null,
+          "tarih": "2026-11-29",
           "hocalar": []
         }
       ]
