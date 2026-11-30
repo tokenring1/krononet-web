@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-30T18:37:08.204Z",
+  "uretim": "2026-11-30T18:46:48.353Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -935,17 +935,61 @@
           "kod": "din",
           "ad": "Din Kültürü",
           "slug": "ayt-din",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "ENİSE HOCAM",
+              "kanalId": "UCVNzqn51MKjA6wLBrfAWM1w",
+              "listeId": "PL-3G5m_s7HYhudyjm8a3LqMN4OAIcYfa2",
+              "liste": "2X HIZINDA AYT",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 16,
+              "konu": null,
+              "sonVideo": "2026-05-17T09:00:48Z",
+              "tempo": "Dengeli",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 16 video, dengeli tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "ydt",
           "ad": "Yabancı Dil (YDT)",
           "slug": "ayt-ydt",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "Dilci Burak Hoca",
+              "kanalId": "UCJ-W3ThMGrkOXXUCK2yXzGQ",
+              "listeId": "PLJvvldO9B2uY",
+              "liste": "12 Günde Skills Kampı | YDS - YDT - YÖKDİL",
+              "tarz": "diger",
+              "tarzAd": "Konu + soru",
+              "video": 20,
+              "konu": null,
+              "sonVideo": "2026-08-12T18:07:52Z",
+              "tempo": "Dengeli",
+              "not": "Konu ve soru bir arada: 20 video, dengeli tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Berk Hoca",
+              "kanalId": "UCEjmgsFei7A6gICltbvfkmA",
+              "listeId": "PLbMztPxbspkY",
+              "liste": "12 Günde Grammar Kampı | YDT - YDS - YÖKDİL",
+              "tarz": "konu",
+              "tarzAd": "Konu anlatımı",
+              "video": 22,
+              "konu": null,
+              "sonVideo": "2026-10-06T11:15:22Z",
+              "tempo": "Dengeli",
+              "not": "Konuları baştan anlatan bir seri: 22 video, dengeli tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         }
       ]
     },
@@ -1412,9 +1456,38 @@
           "kod": "guncel",
           "ad": "Güncel Bilgiler",
           "slug": "kpss-guncel",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "Memur Jargonu",
+              "kanalId": "UCWBJxsDm6HvI9B8E4vzvxPA",
+              "listeId": "PLAD-Ad8Ja_jcsCBW-ulLCFohXAecqCIRi",
+              "liste": "2026 KPSS GÜNCEL BİLGİLER SERİSİ",
+              "tarz": "diger",
+              "tarzAd": "Konu + soru",
+              "video": 19,
+              "konu": null,
+              "sonVideo": "2026-09-03T14:42:44Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konu ve soru bir arada: 19 video, kısa ve öz tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Güncel Bilgiler Kanalı",
+              "kanalId": "UC_KS38b_ber2XauQVphM4vw",
+              "listeId": "PLHbDRnHx-AYbNb34MU_qzrQVV2SsMP030",
+              "liste": "KPSS 2026 GÜNCEL BİLGİLER | KPSS 2026 LİSANS, ÖNLİSANS, ORTAÖĞRETİM",
+              "tarz": "diger",
+              "tarzAd": "Konu + soru",
+              "video": 28,
+              "konu": null,
+              "sonVideo": "2026-11-19T11:48:16Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konu ve soru bir arada: 28 video, kısa ve öz tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         }
       ]
     },
@@ -1426,9 +1499,38 @@
           "kod": "anatomi",
           "ad": "Anatomi",
           "slug": "tus-anatomi",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "Smt Anatomi",
+              "kanalId": "UCrsaJW0nQE2KakS9kj4rgzA",
+              "listeId": "PLQRWU_FAOitR2lCE2qvHR-xTdbccbiK8o",
+              "liste": "TUS/DUS Anatomi Analizleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 12,
+              "konu": null,
+              "sonVideo": "2024-08-03T17:58:56Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 12 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Prof. Dr. Davut ÖZBAĞ (DOZBAGANATOMİ)",
+              "kanalId": "UCLjpNrPl5zCZrtQDAlgEzdw",
+              "listeId": "PLI8J1I7r1s_77RsDurCapSggdo7DpP2-i",
+              "liste": "TUS Soru ve Çözümleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 23,
+              "konu": null,
+              "sonVideo": "2024-08-23T13:27:43Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 23 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "fizyoloji",
@@ -1442,17 +1544,47 @@
           "kod": "biyokimya",
           "ad": "Biyokimya",
           "slug": "tus-biyokimya",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "Yavuz Sahin",
+              "kanalId": "UC_6MtrvHHgU7LQx-_g6zkmg",
+              "listeId": "PL38XPHZ8eXtlJt0u__SRtS0u2f7Be0mSp",
+              "liste": "TIPakademisi TUS Biyokimya Denemeleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 8,
+              "konu": null,
+              "sonVideo": "2026-10-16T11:03:42Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 8 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "mikrobiyoloji",
           "ad": "Mikrobiyoloji",
           "slug": "tus-mikrobiyoloji",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "DrAnatoMikrobiyoloji",
+              "kanalId": "UCmKvzIym63O6FgZlm8f7U0Q",
+              "listeId": "PLNEJ3dHOf1no",
+              "liste": "2026-2. TUS ÖNCESİ MİKROBİYOLOJİ CHECKLIST DERSLERİ",
+              "tarz": "ozet",
+              "tarzAd": "Son tekrar",
+              "video": 11,
+              "konu": null,
+              "sonVideo": "2026-08-19T19:39:56Z",
+              "tempo": "Dengeli",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 11 video, dengeli tempoda.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "patoloji",
@@ -1466,17 +1598,47 @@
           "kod": "farmakoloji",
           "ad": "Farmakoloji",
           "slug": "tus-farmakoloji",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "Yavuz Sahin",
+              "kanalId": "UC_6MtrvHHgU7LQx-_g6zkmg",
+              "listeId": "PL38XPHZ8eXtm_HoHXPgSQq_2_FuPNL-Ol",
+              "liste": "TIPakademisi TUS Farmakoloji Denemeleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 12,
+              "konu": null,
+              "sonVideo": "2026-11-22T16:00:09Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 12 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "dahiliye",
           "ad": "Dahiliye",
           "slug": "tus-dahiliye",
-          "hazir": false,
+          "hazir": true,
           "tarih": "2026-11-29",
-          "hocalar": []
+          "hocalar": [
+            {
+              "ad": "MD Kampüs",
+              "kanalId": "UC4IWFs-xG1SPeUuq7YEBG6A",
+              "listeId": "PLgobITew7KS3CBbP3EeE0tZm9O7L2HjBd",
+              "liste": "2025 TUS Dahiliye Denemeleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 15,
+              "konu": null,
+              "sonVideo": "2026-08-11T18:00:33Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuyu bitirdin mi, buraya gel: 15 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            }
+          ]
         },
         {
           "kod": "pediatri",
