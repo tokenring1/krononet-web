@@ -154,7 +154,7 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>
     <div><h4>Araçlar</h4>${ARACLAR.map(([h, ad]) => `<a href="${h}">${ad}</a>`).join('')}</div>
     <div><h4>Programlar</h4><a href="/sinav-takvimi-2027/">2027 Sınav Takvimi</a>${PROGRAMLAR.map((p) => `<a href="/calisma-programi/${p.slug}/">${p.kisa} Çalışma Programı</a>`).join('')}</div>
-    <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/kullanim-sartlari.html">Kullanım Şartları</a><a href="/hoca-rehberi/">Hoca Rehberi · Krono Seçkisi</a><a href="/krono-cikartma/">Krono Çıkartmaları</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a></div>
+    <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/kullanim-sartlari.html">Kullanım Şartları</a><a href="/hoca-rehberi/">Hoca Rehberi · Krono Seçkisi</a><a href="/krono-cikartma/">Krono Çıkartmaları</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a><a href="https://www.youtube.com/@Krononet_App" rel="me noopener" target="_blank">YouTube</a><a href="https://www.instagram.com/krononet.app/" rel="me noopener" target="_blank">Instagram</a></div>
   </div>
   <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
 </div></footer>
@@ -429,8 +429,10 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     aciklama: 'Deneme saatini kur, alarm çalsın, netini gir. YKS, LGS, KPSS ve TUS için deneme programı, net takibi, sınav takvimi ve hazır çalışma programları. Öğrencilere ücretsiz.',
     ld: [
       { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Krononet', operatingSystem: 'Android', applicationCategory: 'EducationalApplication', inLanguage: 'tr', url: SITE + '/', downloadUrl: PLAY, image: SITE + '/img/ikon.png', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
-      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Krononet', url: SITE + '/', logo: SITE + '/img/ikon.png', email: 'destek@krononet.com' },
-      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Krononet', url: SITE + '/', inLanguage: 'tr' },
+      // sameAs: Google "krononet"i "kronometre"ye düzeltiyor (2026-12-02) → markanın resmî hesapları
+      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Krononet', url: SITE + '/', logo: SITE + '/img/ikon.png', email: 'destek@krononet.com',
+        sameAs: ['https://play.google.com/store/apps/details?id=com.krononet.app', 'https://www.youtube.com/@Krononet_App', 'https://www.instagram.com/krononet.app/'] },
+      { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Krononet', alternateName: 'krononet.com', url: SITE + '/', inLanguage: 'tr' },
       sssLd(sss)] });
 }
 
