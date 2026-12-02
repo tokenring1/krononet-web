@@ -2,7 +2,14 @@
 // Kişi/IP/çerez tutulmaz: yalnız (gün, sayfa, olay) başına sayı. Hata olursa sessiz kalır.
 (function () {
   if (location.hostname !== 'krononet.com') return;                 // yerel deneme sayılmaz
-  if (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview/i.test(navigator.userAgent)) return;
+  // Search Console "Canlı URL'yi test et" / dizin isteği: Google-InspectionTool (UA'da "bot" geçmiyor).
+  if (navigator.webdriver || /bot|crawl|spider|slurp|lighthouse|headless|preview|inspectiontool|google-|googleother/i.test(navigator.userAgent)) return;
+  // Kendi ziyaretlerin: bir kez https://krononet.com/?ben=1 aç → o tarayıcı bir daha sayılmaz (?ben=0 geri alır).
+  try {
+    if (/[?&]ben=1(&|$)/.test(location.search)) localStorage.setItem('krono_ben', '1');
+    if (/[?&]ben=0(&|$)/.test(location.search)) localStorage.removeItem('krono_ben');
+    if (localStorage.getItem('krono_ben') === '1') return;
+  } catch (e) {}
 
   var URL = 'https://qppaqpxviekfxmddunix.supabase.co/rest/v1/rpc/site_sayac_artir';
   var KEY = 'sb_publishable_qHpGv2LyXSy9p_z4EIqgug_QpCHko9N';   // herkese açık anon anahtar (uygulamada da var)

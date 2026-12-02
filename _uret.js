@@ -366,7 +366,10 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
   </div>
   <div class="sahne">
     <div class="telefon arka" aria-hidden="true"><div class="alarm"><div class="ust">Krononet · Deneme zamanı</div><img src="/img/odakli.webp" alt="" width="118" height="118"><div class="saat">19:45</div><div class="ders">LGS · Din Kültürü</div><div class="kaynak">Branş Denemesi · 10 soru</div><div class="b1">BAŞLIYORUM</div><div class="b2">10 dk ertele</div></div></div>
-    <div class="telefon on"><img class="gercek" src="/img/ekran-bugun.webp?v=2" alt="Krononet Bugün ekranı: Bu Hafta kartı, tamamlanan ve bekleyen denemeler" width="540" height="1093"></div>
+    <div class="telefon on tanitim"><video id="tanitim" src="/video/krononet-tanitim.mp4?v=1" poster="/img/tanitim-kapak.webp?v=1" muted loop playsinline autoplay preload="metadata" aria-label="Krononet tanıtım videosu: alarm, kronometre, net girişi, gelişim grafiği, Hoca Rehberi, 25 dakika odak, veli takibi"></video><button class="ses" id="tanitimSes" type="button" aria-label="Sesi aç">🔇 Sesi aç</button></div>
+    <script>(function(){var v=document.getElementById('tanitim'),b=document.getElementById('tanitimSes');if(!v||!b)return;
+      if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches){v.removeAttribute('autoplay');v.pause();v.controls=true;}
+      b.addEventListener('click',function(){if(v.muted){v.muted=false;v.currentTime=0;v.play();b.textContent='🔊 Sesi kapat';b.setAttribute('aria-label','Sesi kapat');}else{v.muted=true;b.textContent='🔇 Sesi aç';b.setAttribute('aria-label','Sesi aç');}});})();</script>
   </div>
 </div></section>
 
