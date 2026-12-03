@@ -126,8 +126,9 @@ function sablon({ yol, baslik, aciklama, govde, ld = [], kampanya = 'site', tamG
 <meta name="description" content="${kacis(aciklama)}">
 <link rel="canonical" href="${url}">
 <meta name="theme-color" content="#7c3aed">
-<link rel="icon" type="image/png" href="/img/favicon.png">
-<link rel="apple-touch-icon" href="/img/ikon.png">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/img/krononet-ikon-192.png">
+<link rel="apple-touch-icon" href="/img/krononet-ikon-192.png">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="tr_TR">
 <meta property="og:site_name" content="Krononet">
@@ -428,9 +429,9 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     baslik: 'Krononet – Deneme Programı, Alarm ve Net Takibi | YKS, LGS, KPSS, TUS',
     aciklama: 'Deneme saatini kur, alarm çalsın, netini gir. YKS, LGS, KPSS ve TUS için deneme programı, net takibi, sınav takvimi ve hazır çalışma programları. Öğrencilere ücretsiz.',
     ld: [
-      { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Krononet', operatingSystem: 'Android', applicationCategory: 'EducationalApplication', inLanguage: 'tr', url: SITE + '/', downloadUrl: PLAY, image: SITE + '/img/ikon.png', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
+      { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Krononet', operatingSystem: 'Android', applicationCategory: 'EducationalApplication', inLanguage: 'tr', url: SITE + '/', downloadUrl: PLAY, image: SITE + '/img/krononet-ikon-512.png', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
       // sameAs: Google "krononet"i "kronometre"ye düzeltiyor (2026-12-02) → markanın resmî hesapları
-      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Krononet', url: SITE + '/', logo: SITE + '/img/ikon.png', email: 'destek@krononet.com',
+      { '@context': 'https://schema.org', '@type': 'Organization', name: 'Krononet', url: SITE + '/', logo: SITE + '/img/krononet-ikon-512.png', email: 'destek@krononet.com',
         sameAs: ['https://play.google.com/store/apps/details?id=com.krononet.app', 'https://www.youtube.com/@Krononet_App', 'https://www.instagram.com/krononet.app/'] },
       { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Krononet', alternateName: 'krononet.com', url: SITE + '/', inLanguage: 'tr' },
       sssLd(sss)] });
