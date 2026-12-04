@@ -305,7 +305,7 @@ ${satirlar}
 </tbody></table>
 <p style="color:var(--dim2);font-size:13px;margin-top:10px">Kaynak: ÖSYM 2027 Yılı Sınav Takvimi (28.10.2026) ve MEB 2027 Sınav Uygulama Takvimi (30.10.2026). Kurumlar değişiklik yapabilir.</p>
 <p style="margin-top:14px"><a href="/mebi-deneme-takvimi/"><b>📝 MEBİ Türkiye geneli deneme takvimi (YKS · LGS) →</b></a></p>
-<div class="dar">${cta('takvim', 'Başvuru ve sınav gününü Krono hatırlatsın 📲', 'Başvuru başlarken, son gün gelmeden ve sınavdan önce Krono haber verir. Deneme saatlerini kur, netlerini gir.')}</div>
+<div class="dar">${cta('takvim', 'Başvuru ve sınav gününü Krono hatırlatsın 📲', 'Başvuru başlarken, son günden önce ve MEBİ deneme haftalarında Krono haber verir. Öğrenciye ücretsiz.')}</div>
 ${sssBlok(sss)}${digerAraclar(yol)}` });
 }
 
@@ -340,7 +340,7 @@ ${liste.map(([a, b]) => `<tr><td><b>${aralik(a, b)} ${a.slice(0, 4)}</b></td><td
     aciklama: 'MEBİ 2026-2027 YKS ve LGS Türkiye geneli deneme tarihleri: ücretsiz, online deneme haftaları ve kalan gün. Sıradaki MEBİ denemesi ne zaman?',
     ld: [sssLd(sss), y.ld, ...olaylar],
     govde: `${y.html}${baslikBlok('MEBİ Deneme Takvimi', 'YKS ve LGS · ücretsiz Türkiye geneli denemeler · 2026-2027', 'sinav')}
-<div class="dar">${cta('mebi', 'MEBİ haftası gelince Krono haber versin 📲', 'Deneme haftası açılmadan Krono hatırlatır. Çözünce netini gir, gelişimini gör.')}</div>
+<div class="dar">${cta('mebi', 'MEBİ haftası gelince Krono haber versin 📲', 'Deneme haftası açılmadan Krono hatırlatır. Öğrenciye ücretsiz.')}</div>
 <h2 style="font-size:24px;margin:26px 0 12px">MEBİ YKS denemeleri</h2>
 ${tablo(MEBI.yks, 'TYT · AYT · YDT')}
 <h2 style="font-size:24px;margin:26px 0 12px">MEBİ LGS denemeleri</h2>
