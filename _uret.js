@@ -154,7 +154,7 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
   <div class="sutun">
     <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrencilere ücretsiz.</p></div>
     <div><h4>Araçlar</h4>${ARACLAR.map(([h, ad]) => `<a href="${h}">${ad}</a>`).join('')}</div>
-    <div><h4>Programlar</h4><a href="/sinav-takvimi-2027/">2027 Sınav Takvimi</a>${PROGRAMLAR.map((p) => `<a href="/calisma-programi/${p.slug}/">${p.kisa} Çalışma Programı</a>`).join('')}</div>
+    <div><h4>Programlar</h4><a href="/sinav-takvimi-2027/">2027 Sınav Takvimi</a><a href="/mebi-deneme-takvimi/">MEBİ Deneme Takvimi</a>${PROGRAMLAR.map((p) => `<a href="/calisma-programi/${p.slug}/">${p.kisa} Çalışma Programı</a>`).join('')}</div>
     <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/kullanim-sartlari.html">Kullanım Şartları</a><a href="/hoca-rehberi/">Hoca Rehberi · Krono Seçkisi</a><a href="/krono-cikartma/">Krono Çıkartmaları</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a><a href="https://www.youtube.com/@Krononet_App" rel="me noopener" target="_blank">YouTube</a><a href="https://www.instagram.com/krononet.app/" rel="me noopener" target="_blank">Instagram</a></div>
   </div>
   <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
@@ -304,7 +304,48 @@ ${filtre}
 ${satirlar}
 </tbody></table>
 <p style="color:var(--dim2);font-size:13px;margin-top:10px">Kaynak: ÖSYM 2027 Yılı Sınav Takvimi (28.10.2026) ve MEB 2027 Sınav Uygulama Takvimi (30.10.2026). Kurumlar değişiklik yapabilir.</p>
-<div class="dar">${cta('takvim', 'Sınav gününe kadar her denemen planlı olsun', 'Deneme saatlerini kur, alarm hatırlatsın, netlerini gir. Sınava kaç deneme kaldığını hep bil.')}</div>
+<p style="margin-top:14px"><a href="/mebi-deneme-takvimi/"><b>📝 MEBİ Türkiye geneli deneme takvimi (YKS · LGS) →</b></a></p>
+<div class="dar">${cta('takvim', 'Başvuru ve sınav gününü Krono hatırlatsın 📲', 'Başvuru başlarken, son gün gelmeden ve sınavdan önce Krono haber verir. Deneme saatlerini kur, netlerini gir.')}</div>
+${sssBlok(sss)}${digerAraclar(yol)}` });
+}
+
+// ───────────── MEBİ deneme takvimi ─────────────
+// Kaynak: MEB ilçe/okul siteleri + eğitim haberleri (2026-12-04 derlendi). YALNIZ kaynakların aynı verdiği tarihler;
+// çelişkili olanlar (YKS 10-11, LGS 2-5-6-8-10) bilerek yok (kullanıcı kararı). Krononet/scripts/resmi_takvim.sql 'mebi' satırlarıyla uyumlu tut.
+const MEBI = {
+  yks: [['2026-09-21', '2026-09-27'], ['2026-10-12', '2026-10-18'], ['2026-11-09', '2026-11-15'], ['2026-12-14', '2026-12-20'],
+    ['2027-01-11', '2027-01-17'], ['2027-02-15', '2027-02-21'], ['2027-03-15', '2027-03-21'], ['2027-04-12', '2027-04-18'],
+    ['2027-05-10', '2027-05-16'], ['2027-06-07', '2027-06-13']],
+  lgs: [['2026-11-02', '2026-11-08'], ['2027-01-02', '2027-01-08'], ['2027-02-02', '2027-02-08'], ['2027-04-19', '2027-04-25'],
+    ['2027-05-24', '2027-05-30']],
+};
+{
+  const yol = '/mebi-deneme-takvimi/';
+  const y = yolHaritasi([['/sinav-takvimi-2027/', 'Sınav Takvimi'], [null, 'MEBİ Deneme Takvimi']]);
+  const tablo = (liste, oturum) => `<table class="takvim"><thead><tr><th>Deneme haftası</th><th>Oturumlar</th><th>Kalan</th></tr></thead><tbody>
+${liste.map(([a, b]) => `<tr><td><b>${aralik(a, b)} ${a.slice(0, 4)}</b></td><td data-b="Oturumlar">${oturum}</td><td data-b="Kalan" class="kalan" data-kalan="${a}" data-bitis="${b}">–</td></tr>`).join('\n')}
+</tbody></table>`;
+  const olaylar = [...MEBI.yks.map((x) => ['YKS', x]), ...MEBI.lgs.map((x) => ['LGS', x])].map(([s, [a, b]]) => ({
+    '@context': 'https://schema.org', '@type': 'Event', name: `MEBİ ${s} Türkiye Geneli Deneme`, startDate: a, endDate: b,
+    eventStatus: 'https://schema.org/EventScheduled', eventAttendanceMode: 'https://schema.org/OnlineEventAttendanceMode',
+    location: { '@type': 'VirtualLocation', url: 'https://mebi.eba.gov.tr' }, isAccessibleForFree: true,
+    organizer: { '@type': 'Organization', name: 'Millî Eğitim Bakanlığı', url: 'https://www.meb.gov.tr' } }));
+  const sss = [
+    ['MEBİ nedir?', 'MEBİ, Millî Eğitim Bakanlığı\'nın YKS ve LGS hazırlık platformu. Türkiye geneli denemeleri ücretsiz ve online: <a href="https://mebi.eba.gov.tr" rel="nofollow">mebi.eba.gov.tr</a>.'],
+    ['MEBİ denemesi ne zaman çözülür?', 'Her deneme bir hafta açık kalır. Tablodaki hafta içinde istediğin gün çözebilirsin.'],
+    ['Bu listede neden bazı denemeler yok?', 'Yalnız kaynakların aynı verdiği tarihleri yazdık. Eksik haftalar için <a href="https://mebi.eba.gov.tr" rel="nofollow">mebi.eba.gov.tr</a> duyurularına bak.'],
+    ['Netimi nereye yazayım?', 'Krononet\'e gir, netini kaydet: hangi derste ilerlediğini grafikte gör.']];
+  SAYFALAR.push({ yol, kampanya: 'mebi',
+    baslik: 'MEBİ Deneme Takvimi 2026-2027 – YKS ve LGS Türkiye Geneli | Krononet',
+    aciklama: 'MEBİ 2026-2027 YKS ve LGS Türkiye geneli deneme tarihleri: ücretsiz, online deneme haftaları ve kalan gün. Sıradaki MEBİ denemesi ne zaman?',
+    ld: [sssLd(sss), y.ld, ...olaylar],
+    govde: `${y.html}${baslikBlok('MEBİ Deneme Takvimi', 'YKS ve LGS · ücretsiz Türkiye geneli denemeler · 2026-2027', 'sinav')}
+<div class="dar">${cta('mebi', 'MEBİ haftası gelince Krono haber versin 📲', 'Deneme haftası açılmadan Krono hatırlatır. Çözünce netini gir, gelişimini gör.')}</div>
+<h2 style="font-size:24px;margin:26px 0 12px">MEBİ YKS denemeleri</h2>
+${tablo(MEBI.yks, 'TYT · AYT · YDT')}
+<h2 style="font-size:24px;margin:26px 0 12px">MEBİ LGS denemeleri</h2>
+${tablo(MEBI.lgs, 'Sözel · Sayısal')}
+<p style="color:var(--dim2);font-size:13px;margin-top:10px">Kaynak: MEB il/ilçe ve okul duyuruları (2026-2027 MEBİ deneme takvimi). Denemeler <a href="https://mebi.eba.gov.tr" rel="nofollow">mebi.eba.gov.tr</a>'de. MEB değişiklik yapabilir.</p>
 ${sssBlok(sss)}${digerAraclar(yol)}` });
 }
 

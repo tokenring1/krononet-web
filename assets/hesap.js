@@ -157,8 +157,11 @@
     document.querySelectorAll('[data-kalan]').forEach(function (td) {
       var p = td.getAttribute('data-kalan').split('-');
       var gun = Math.round((new Date(+p[0], +p[1] - 1, +p[2]) - simdi) / 86400000);
-      td.textContent = gun > 0 ? gun + ' gün' : gun === 0 ? 'Bugün' : 'Yapıldı';
-      if (gun < 0) td.parentNode.classList.add('gecti');
+      // data-bitis: aralıklı olay (MEBİ deneme haftası) — başladı ama bitmediyse "Şu an açık"
+      var b = td.getAttribute('data-bitis'), bitisGun = gun;
+      if (b) { var q = b.split('-'); bitisGun = Math.round((new Date(+q[0], +q[1] - 1, +q[2]) - simdi) / 86400000); }
+      td.textContent = gun > 0 ? gun + ' gün' : gun === 0 ? 'Bugün' : bitisGun >= 0 ? 'Şu an açık' : 'Yapıldı';
+      if (bitisGun < 0) td.parentNode.classList.add('gecti');
     });
     var f = document.querySelector('[data-filtre]');
     if (!f) return;
