@@ -204,6 +204,10 @@ footer a{display:block;color:#bdb6d6;text-decoration:none;font-size:14px;padding
 footer a:hover{color:#fff}
 footer .marka{color:#fff;margin-bottom:10px}
 footer p{font-size:14px;max-width:280px}
+footer .sosyal{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+footer .sosyal a{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border:1px solid #3a3160;border-radius:999px;color:#fff;font-weight:600}
+footer .sosyal a:hover{background:#2a2346}
+footer .sosyal svg{width:18px;height:18px;fill:currentColor}
 footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-size:13px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 @media (max-width:960px){
