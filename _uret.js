@@ -194,9 +194,9 @@ function aracSayfasi({ yol, baslik, aciklama, h1, alt, krono, kampanya, arac, ss
 const sayacHtml = (iso, satir) => `<div class="sayac" data-sayac="${iso}"><div><b data-k="gun">–</b><span>gün</span></div><div><b data-k="saat">–</b><span>saat</span></div><div><b data-k="dk">–</b><span>dakika</span></div><div><b data-k="sn">–</b><span>saniye</span></div></div>
 <div class="ekstra"><div><b data-k="hafta">–</b><span>hafta</span></div><div><b data-k="pazar">–</b><span>Pazar = deneme günü</span></div></div><p class="tarih">${satir}</p>`;
 
-aracSayfasi({ yol: '/yks-net-hesaplama/', h1: 'YKS Net Hesaplama', krono: 'sinav', kampanya: 'yks-net',
-  baslik: 'YKS Net Hesaplama 2027 – TYT, AYT, YDT Net Hesapla | Krononet',
-  aciklama: 'TYT, AYT ve YDT netini ders ders hesapla. 4 yanlış 1 doğruyu götürür; AYT Sayısal, Eşit Ağırlık ve Sözel netlerin otomatik çıkar.',
+aracSayfasi({ yol: '/yks-net-hesaplama/', h1: 'YKS Net ve Puan Hesaplama', krono: 'sinav', kampanya: 'yks-net',
+  baslik: 'YKS Net ve Puan Hesaplama 2027 – TYT, AYT Puan Hesapla | Krononet',
+  aciklama: 'TYT, AYT ve YDT netini ders ders hesapla, yaklaşık TYT, SAY, EA ve SÖZ puanını gör. 4 yanlış 1 doğruyu götürür; ÖSYM 2026 verileriyle.',
   alt: 'TYT, AYT ve YDT · 4 yanlış 1 doğruyu götürür', arac: '<div data-sinavlar="tyt,ayt,ydt"></div>',
   sss: [
     ['YKS net nasıl hesaplanır?', 'Net = Doğru − (Yanlış ÷ 4). Örneğin 30 doğru 8 yanlış yaptıysan netin 30 − 2 = 28 olur. Boş bıraktığın sorular netini etkilemez.'],
@@ -204,28 +204,28 @@ aracSayfasi({ yol: '/yks-net-hesaplama/', h1: 'YKS Net Hesaplama', krono: 'sinav
     ['AYT alan netleri nasıl çıkıyor?', 'Sayısal = Matematik + Fen Bilimleri; Eşit Ağırlık = Matematik + Türk Dili ve Edebiyatı–Sosyal Bilimler 1; Sözel = Türk Dili ve Edebiyatı–Sosyal Bilimler 1 + Sosyal Bilimler 2 testlerinin netleridir.'],
     ['TYT\'de hangi dersten kaç soru var?', 'Türkçe 40, Sosyal Bilimler 20 (Tarih 5, Coğrafya 5, Felsefe 5, Din Kültürü 5), Temel Matematik 40, Fen Bilimleri 20 (Fizik 7, Kimya 7, Biyoloji 6). Toplam 120 soru.'],
     ['AYT\'de hangi dersten kaç soru var?', 'Matematik 40; Fen Bilimleri 40 (Fizik 14, Kimya 13, Biyoloji 13); Türk Dili ve Edebiyatı–Sosyal Bilimler 1 40 (Edebiyat 24, Tarih-1 10, Coğrafya-1 6); Sosyal Bilimler 2 40 (Tarih-2 11, Coğrafya-2 11, Felsefe Grubu 12, Din Kültürü 6).'],
-    ['Bu araç puanımı da hesaplıyor mu?', 'Hayır. YKS puanı, o yılın ortalama ve standart sapmasına göre ÖSYM tarafından hesaplanır. Bu araç yalnızca neti hesaplar.'],
+    ['Bu araç puanımı da hesaplıyor mu?', 'Yaklaşık olarak evet. TYT puanın TYT netlerinden; SAY, EA ve SÖZ puanların AYT netlerinle birlikte TYT sekmesine girdiğin netlerden çıkar. Hesap, ÖSYM\'nin 2026 YKS sayısal bilgileri ve kılavuzdaki ağırlıklarla yapılır; diploma notu (OBP) eklenmez. Gerçek puan o yılın ortalamalarına göre değiştiği için birkaç puan sapabilir.'],
     ['Girdiğim netler kaydediliyor mu?', 'Yalnızca kendi tarayıcında durur, hiçbir yere gönderilmez. Denemelerinin geçmişini tutmak istersen Krononet uygulamasını kullanabilirsin.']] });
 
-aracSayfasi({ yol: '/lgs-net-hesaplama/', h1: 'LGS Net Hesaplama', krono: 'sinav', kampanya: 'lgs-net',
-  baslik: 'LGS Net Hesaplama 2027 – 3 Yanlış 1 Doğru | Krononet',
-  aciklama: 'LGS netini ders ders hesapla: Türkçe, Matematik, Fen, İnkılap, Din ve İngilizce. 3 yanlış 1 doğruyu götürür, toplam netin anında çıkar.',
+aracSayfasi({ yol: '/lgs-net-hesaplama/', h1: 'LGS Net ve Puan Hesaplama', krono: 'sinav', kampanya: 'lgs-net',
+  baslik: 'LGS Net ve Puan Hesaplama 2027 – 3 Yanlış 1 Doğru | Krononet',
+  aciklama: 'LGS netini ders ders hesapla, yaklaşık LGS puanını gör: Türkçe, Matematik, Fen, İnkılap, Din ve İngilizce. 3 yanlış 1 doğruyu götürür.',
   alt: '90 soru · 3 yanlış 1 doğruyu götürür', arac: '<div data-sinavlar="lgs"></div>',
   sss: [
     ['LGS net nasıl hesaplanır?', 'Net = Doğru − (Yanlış ÷ 3). Örneğin Matematikte 15 doğru 3 yanlış yaptıysan netin 15 − 1 = 14 olur. Boş bıraktığın sorular netini etkilemez.'],
     ['LGS\'de kaç yanlış bir doğruyu götürür?', '3 yanlış 1 doğruyu götürür.'],
     ['LGS\'de hangi dersten kaç soru var?', 'Sözel bölüm (75 dakika): Türkçe 20, T.C. İnkılap Tarihi 10, Din Kültürü 10, Yabancı Dil 10. Sayısal bölüm (80 dakika): Matematik 20, Fen Bilimleri 20. Toplam 90 soru.'],
-    ['Bu araç LGS puanımı hesaplıyor mu?', 'Hayır. LGS puanı MEB\'in o yılki ortalama ve standart sapmaya dayalı hesabıyla bulunur. Bu araç yalnızca neti hesaplar.'],
+    ['Bu araç LGS puanımı hesaplıyor mu?', 'Yaklaşık olarak evet; bütün netler tam olunca 500 çıkar. Gerçek LGS puanı MEB\'in o yılki ortalama ve standart sapmasına göre hesaplandığı için birkaç puan sapabilir.'],
     ['Girdiğim netler kaydediliyor mu?', 'Yalnızca kendi tarayıcında durur, hiçbir yere gönderilmez.']] });
 
-aracSayfasi({ yol: '/kpss-net-hesaplama/', h1: 'KPSS Net Hesaplama', krono: 'odakli', kampanya: 'kpss-net',
-  baslik: 'KPSS Net Hesaplama – Genel Yetenek, Genel Kültür | Krononet',
-  aciklama: 'KPSS GY-GK netini ders ders hesapla: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, Güncel. 4 yanlış 1 doğruyu götürür.',
+aracSayfasi({ yol: '/kpss-net-hesaplama/', h1: 'KPSS Net ve Puan Hesaplama', krono: 'odakli', kampanya: 'kpss-net',
+  baslik: 'KPSS Net ve Puan Hesaplama – Genel Yetenek, Genel Kültür | Krononet',
+  aciklama: 'KPSS GY-GK netini ders ders hesapla, yaklaşık P3 puanını gör: Türkçe, Matematik, Tarih, Coğrafya, Vatandaşlık, Güncel. 4 yanlış 1 doğruyu götürür.',
   alt: 'Genel Yetenek + Genel Kültür · 4 yanlış 1 doğru', arac: '<div data-sinavlar="kpss"></div>',
   sss: [
     ['KPSS net nasıl hesaplanır?', 'Net = Doğru − (Yanlış ÷ 4). Boş bıraktığın sorular netini etkilemez.'],
     ['KPSS GY-GK\'da hangi dersten kaç soru var?', 'Genel Yetenek: Türkçe 30, Matematik 30. Genel Kültür: Tarih 27, Coğrafya 18, Vatandaşlık 9, Güncel Bilgiler 6. Toplam 120 soru.'],
-    ['Bu araç KPSS puanımı hesaplıyor mu?', 'Hayır. KPSS puanı ÖSYM tarafından standart puanla hesaplanır; bu araç yalnızca neti hesaplar.']] });
+    ['Bu araç KPSS puanımı hesaplıyor mu?', 'Yaklaşık P3 puanını gösterir. Gerçek puan ÖSYM tarafından o yılın ortalamalarına göre standart puanla hesaplandığı için birkaç puan sapabilir.']] });
 
 aracSayfasi({ yol: '/yks-kac-gun-kaldi/', h1: 'YKS\'ye kaç gün kaldı?', krono: 'odakli', kampanya: 'yks-sayac',
   baslik: 'YKS\'ye Kaç Gün Kaldı? 2027 YKS Geri Sayım | Krononet',
