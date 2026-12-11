@@ -96,7 +96,7 @@ const PROGRAMLAR = [
 // ───────────── Ortak parçalar ─────────────
 // Çıkartmalar üst menüde yok (2026-11-29): ana sayfa Krono bölümü + alt bilgi + net sonrası satır
 const MENU = [
-  ['/yks-net-hesaplama/', 'Net Hesaplama'],
+  ['/net-hesaplama/', 'Net Hesaplama'], // 2026-12-11: önce doğrudan YKS'ye gidiyordu → sınav seçimi
   ['/hoca-rehberi/', 'Hoca Rehberi'],
   ['/sinav-takvimi-2027/', 'Sınav Takvimi'],
   ['/calisma-programi/', 'Çalışma Programları'],
@@ -116,7 +116,8 @@ const ARACLAR = [
 
 function sablon({ yol, baslik, aciklama, govde, ld = [], kampanya = 'site', tamGenislik = false }) {
   const url = SITE + yol;
-  const menu = MENU.map(([h, ad]) => `<a href="${h}"${!h.includes('#') && yol.startsWith(h) ? ' aria-current="page"' : ''}>${ad}</a>`).join('');
+  const secili = (h) => h === '/net-hesaplama/' ? yol.endsWith('net-hesaplama/') : !h.includes('#') && yol.startsWith(h);
+  const menu = MENU.map(([h, ad]) => `<a href="${h}"${secili(h) ? ' aria-current="page"' : ''}>${ad}</a>`).join('');
   return `<!doctype html>
 <html lang="tr">
 <head>
@@ -378,6 +379,23 @@ for (const p of PROGRAMLAR) {
 ${sssBlok(sss)}
 <section style="padding:30px 0"><h2 style="font-size:24px">Diğer programlar</h2>${kutular(PROGRAMLAR.filter((x) => x !== p).map((x) => [`/calisma-programi/${x.slug}/`, x.kisa, 'Haftalık çalışma programı', '📅']), 'i4')}</section>` });
 }
+// Net hesaplama seçimi (2026-12-11): menüdeki "Net Hesaplama" buraya gelir, sınavı öğrenci seçer
+{
+  const yol = '/net-hesaplama/';
+  const y = yolHaritasi([[null, 'Net Hesaplama']]);
+  SAYFALAR.push({ yol, kampanya: 'net-secim',
+    baslik: 'Net ve Puan Hesaplama 2027 – YKS, LGS, KPSS, TUS | Krononet',
+    aciklama: 'Sınavını seç, netini ders ders hesapla: YKS (TYT, AYT, YDT), LGS, KPSS ve TUS. YKS, LGS ve KPSS\'de yaklaşık puanın da çıkar. Ücretsiz.',
+    ld: [y.ld],
+    govde: `${y.html}${baslikBlok('Net Hesaplama', 'Hangi sınava hazırlanıyorsun?', 'sinav')}
+${kutular([
+  ['/yks-net-hesaplama/', 'YKS', 'TYT · AYT · YDT · puanınla', '🎯'],
+  ['/lgs-net-hesaplama/', 'LGS', '3 yanlış 1 doğru · puanınla', '📖'],
+  ['/kpss-net-hesaplama/', 'KPSS', 'GY · GK · P3 puanınla', '📝'],
+  ['/tus-net-hesaplama/', 'TUS', 'Temel · Klinik', '🩺'],
+], 'i4')}` });
+}
+
 {
   const yol = '/calisma-programi/';
   const y = yolHaritasi([[null, 'Çalışma Programları']]);
