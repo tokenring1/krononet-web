@@ -126,6 +126,7 @@ function sablon({ yol, baslik, aciklama, govde, ld = [], kampanya = 'site', tamG
 <title>${kacis(baslik)}</title>
 <meta name="description" content="${kacis(aciklama)}">
 <link rel="canonical" href="${url}">
+<meta name="robots" content="max-image-preview:large">
 <meta name="theme-color" content="#7c3aed">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="192x192" href="/img/krononet-ikon-192.png">
