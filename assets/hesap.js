@@ -76,6 +76,37 @@
   function yuvarla(x) { return Math.round(x * 100) / 100; }
   function goster(x) { return yuvarla(x).toLocaleString('tr-TR', { maximumFractionDigits: 2 }); }
 
+  // ── Sayaç (assets/sayac.js; o dosya bundan sonra yüklenir → bekleyenler kuyrukta) + "gelişimin" şeridi
+  // Denemeler yalnız bu tarayıcıda (krn_gecmis_<kod>, gün başına 1, en fazla 6); sunucuya net gitmez.
+  var PLAY = 'https://play.google.com/store/apps/details?id=com.krononet.app';
+  var sayilan = {};
+  function olaySay(ad) {
+    if (sayilan[ad]) return;            // sayfa açılışı başına en fazla 1
+    sayilan[ad] = true;
+    if (window.kronoSay) return window.kronoSay(ad);
+    if (window.kronoBekleyen !== null) (window.kronoBekleyen = window.kronoBekleyen || []).push(ad);
+  }
+  function bugunGun() {
+    var d = new Date();
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function gecmisYaz(kod, net) {           // net = null → bugünkü kaydı sil (Temizle)
+    var liste = (oku('krn_gecmis_' + kod) || []).filter(function (x) { return x && x.g !== bugunGun(); });
+    if (net != null) liste.push({ g: bugunGun(), n: yuvarla(net) });
+    sakla('krn_gecmis_' + kod, liste.slice(-6));
+  }
+  function gelisimCiz(kutu, kod) {
+    var liste = oku('krn_gecmis_' + kod) || [];
+    if (liste.length < 2) { kutu.hidden = true; return; }
+    var son = liste.slice(-3), ilk = son[0].n, sonN = son[son.length - 1].n;
+    var link = PLAY + '&referrer=' + encodeURIComponent('utm_source=krononet.com&utm_medium=web&utm_campaign=gelisim-' + kod);
+    kutu.innerHTML = '<b>Son denemelerin: ' + son.map(function (x) { return goster(x.n); }).join(' → ') + ' ' + (sonN > ilk ? '📈' : '💪') + '</b>' +
+      '<span>Her denemede Krono tutsun, saati gelince alarmını da çalsın 🥔</span>' +
+      '<a class="btn" href="' + link + '">▶ Google Play\'den ücretsiz indir</a>';
+    kutu.hidden = false;
+    olaySay('gelisim');
+  }
+
   function sakla(anahtar, deger) { try { localStorage.setItem(anahtar, JSON.stringify(deger)); } catch (e) {} }
   function oku(anahtar) { try { return JSON.parse(localStorage.getItem(anahtar) || 'null'); } catch (e) { return null; } }
 
@@ -132,10 +163,12 @@
       (s.alanlar ? '<div class="ekstra" data-s="alan" style="grid-template-columns:repeat(3,1fr)"></div>' : '') +
       '<div class="puan" data-s="puan" hidden></div>' +
       '<div class="uyari" aria-live="polite"></div>' +
-      '<button type="button" class="temizle">Temizle</button></div>';
+      '<button type="button" class="temizle">Temizle</button></div>' +
+      '<div class="gelisim" hidden></div>';
     alan.innerHTML = html;
 
-    function hesapla() {
+    var gelisimKutu = null;
+    function hesapla(kullanici) {
       var td = 0, ty = 0, tn = 0, hatali = false, kayitYeni = {}, grupNet = {}, girildi = false;
       satirlar.forEach(function (r) {
         var tr = alan.querySelector('tr[data-id="' + r.id + '"]');
@@ -176,13 +209,20 @@
       puanKutu.hidden = !puanHtml;
       alan.querySelector('.uyari').textContent = hatali ? 'Doğru + yanlış, dersin soru sayısını geçemez.' : '';
       sakla('krn_net_' + kod, kayitYeni);
+      // Yalnız kişinin kendi girişi kaydedilir (açılışta dolu gelen eski netler bugünün denemesi sayılmaz)
+      if (kullanici === true) {
+        if (!girildi) gecmisYaz(kod, null);
+        else if (!hatali && td + ty >= 5) { gecmisYaz(kod, tn); olaySay('hesap'); }
+      }
+      gelisimCiz(gelisimKutu, kod);
     }
-    alan.oninput = hesapla; // sekme değişince eski dinleyici kalmasın
+    gelisimKutu = alan.querySelector('.gelisim');
+    alan.oninput = function () { hesapla(true); }; // sekme değişince eski dinleyici kalmasın
     alan.querySelector('.temizle').onclick = function () {
       Array.prototype.forEach.call(alan.querySelectorAll('input'), function (i) { i.value = ''; });
-      hesapla();
+      hesapla(true);
     };
-    hesapla();
+    hesapla(false);
   }
 
   // Geri sayım: <div data-sayac="2027-06-19T10:15:00+03:00">
@@ -356,7 +396,20 @@
     });
   }
 
+  // MEBİ sayfası: açık deneme haftası varsa üstte "bu hafta açık · netini hesapla"
+  function mebiAcikKur(kok) {
+    var bugun = bugunGun(), acik = [];
+    try { acik = JSON.parse(kok.getAttribute('data-haftalar')).filter(function (h) { return h[1] <= bugun && bugun <= h[2]; }); } catch (e) {}
+    if (!acik.length) return;
+    var ay = function (iso) { var q = iso.split('-'); return new Date(+q[0], +q[1] - 1, +q[2]).toLocaleDateString('tr-TR', { day: 'numeric', month: 'short' }); };
+    kok.innerHTML = acik.map(function (h) {
+      return '<a href="' + h[3] + '"><b>📝 MEBİ ' + h[0] + ' denemesi bu hafta açık · ' + ay(h[1]) + ' – ' + ay(h[2]) + '</b><span>Çözünce netini ve puanını hesapla →</span></a>';
+    }).join('');
+    kok.hidden = false;
+  }
+
   document.querySelectorAll('[data-sinavlar]').forEach(kur);
+  document.querySelectorAll('.mebi-acik').forEach(mebiAcikKur);
   document.querySelectorAll('[data-sayac]').forEach(sayacKur);
   document.querySelectorAll('[data-iletisim]').forEach(iletisimKur);
   takvimKur();

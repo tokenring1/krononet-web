@@ -342,6 +342,7 @@ ${liste.map(([a, b]) => `<tr><td><b>${aralik(a, b)} ${a.slice(0, 4)}</b></td><td
     aciklama: 'MEBİ 2026-2027 YKS ve LGS Türkiye geneli deneme tarihleri: ücretsiz, online deneme haftaları ve kalan gün. Sıradaki MEBİ denemesi ne zaman?',
     ld: [sssLd(sss), y.ld, ...olaylar],
     govde: `${y.html}${baslikBlok('MEBİ Deneme Takvimi', 'YKS ve LGS · ücretsiz Türkiye geneli denemeler · 2026-2027', 'sinav')}
+<div class="mebi-acik" hidden data-haftalar='${JSON.stringify([...MEBI.yks.map(([a, b]) => ['YKS', a, b, '/yks-net-hesaplama/']), ...MEBI.lgs.map(([a, b]) => ['LGS', a, b, '/lgs-net-hesaplama/'])])}'></div>
 <div class="dar">${cta('mebi', 'MEBİ haftası gelince Krono haber versin 📲', 'Deneme haftası açılmadan Krono hatırlatır. Öğrenciye ücretsiz.')}</div>
 <h2 style="font-size:24px;margin:26px 0 12px">MEBİ YKS denemeleri</h2>
 ${tablo(MEBI.yks, 'TYT · AYT · YDT')}
@@ -376,7 +377,7 @@ for (const p of PROGRAMLAR) {
 <div class="ozet"><div><b>${testSayisi}</b><span>test / hafta</span></div><div><b>${soru}</b><span>soru / hafta</span></div><div><b>${(Math.round(dakika / 6) / 10).toLocaleString('tr-TR')} saat</b><span>haftalık süre</span></div><div><b>Pazar</b><span>dinlenme</span></div></div>
 <div class="hafta">${gunler}</div>
 <div class="lejant">${[...new Set(p.dersler.map((d) => d[1]))].map((k) => `<span><i style="background:${{ b: '#ede4ff', s: '#fbdcec', f: '#cffafe' }[KAYNAK_SINIF[k]]}"></i>${k}</span>`).join('')}</div>
-<div class="dar">${cta(`program-${p.slug}`, 'Bu programı uygulamaya tek dokunuşla kur', `Krononet'te Hazır Programlar → ${p.kisa}. Her ders için alarm kendiliğinden kurulur, netlerini girdikçe gelişimini görürsün.`)}</div>
+<div class="dar">${cta(`program-${p.slug}`, 'Bu program Krononet\'te hazır 📲', `İndir, kayıt ol, Hazır Program ekranında ${p.kisa} paketini seç. Her ders için alarm kendiliğinden kurulur, netlerini girdikçe gelişimini görürsün.`)}</div>
 ${sssBlok(sss)}
 <section style="padding:30px 0"><h2 style="font-size:24px">Diğer programlar</h2>${kutular(PROGRAMLAR.filter((x) => x !== p).map((x) => [`/calisma-programi/${x.slug}/`, x.kisa, 'Haftalık çalışma programı', '📅']), 'i4')}</section>` });
 }

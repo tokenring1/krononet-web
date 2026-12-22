@@ -32,6 +32,11 @@
   }
 
   // Uygulamadan gelen (?k=uyg): görüntüleme /uygulama/... satırında, YouTube tıkı ayrıca /uygulama/youtube'da sayılır.
+  // hesap.js (net hesaplama) da sayar: 'hesap' (net girildi), 'gelisim' (Son denemelerin şeridi göründü)
+  window.kronoSay = function (olay) { if (olay === 'hesap' || olay === 'gelisim') say(olay); };
+  (window.kronoBekleyen || []).forEach(window.kronoSay);   // hesap.js bu dosyadan önce yüklenir
+  window.kronoBekleyen = null;
+
   var uyg = /[?&]k=uyg(&|$)/.test(location.search);
   say('goruntu', uyg ? ('/uygulama' + sayfa).slice(0, 80) : null);
 
@@ -58,7 +63,10 @@
       if (uyg && olay === 'youtube') say('goruntu', '/uygulama/youtube');
       return say(olay, yer ? sayfa.replace(/\/$/, '') + '/' + yer : null);
     }
-    if (el.href && /play\.google\.com/.test(el.href)) say('play');
+    if (el.href && /play\.google\.com/.test(el.href)) {
+      say('play');
+      if (el.closest('.gelisim')) say('gelisim_play');   // "Son denemelerin" şeridindeki düğme
+    }
   }
   document.addEventListener('click', tik, true);
   document.addEventListener('auxclick', tik, true);
