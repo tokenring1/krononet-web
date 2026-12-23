@@ -96,7 +96,7 @@ const PROGRAMLAR = [
 // ───────────── Ortak parçalar ─────────────
 // Çıkartmalar üst menüde yok (2026-11-29): ana sayfa Krono bölümü + alt bilgi + net sonrası satır
 const MENU = [
-  ['/net-hesaplama/', 'Net Hesaplama'], // 2026-12-11: önce doğrudan YKS'ye gidiyordu → sınav seçimi
+  ['/net-hesaplama/', 'Net & Puan'], // 2026-12-11: önce doğrudan YKS'ye gidiyordu → sınav seçimi
   ['/hoca-rehberi/', 'Hoca Rehberi'],
   ['/sinav-takvimi-2027/', 'Sınav Takvimi'],
   ['/calisma-programi/', 'Çalışma Programları'],
@@ -607,7 +607,7 @@ ${cta('cikartma', 'Krono\'yu uygulamada da büyüt 🌱', 'Deneme çözdükçe f
 .hr-ders small{display:block;color:#b8860b;font-weight:700;font-size:12px;margin-top:4px}
 a.hr-ders:hover{border-color:#7c3aed}
 .hr-ders.pasif{color:#b5aebf}.hr-ders.pasif small{color:#cfc8d8}
-.hr-kat{border-bottom:1px solid #e7dfd2;scroll-margin-top:70px}
+.hr-kat{border-bottom:1px solid #e7dfd2;scroll-margin-top:96px}
 .hr-kat-bas{list-style:none;display:flex;align-items:center;gap:14px;padding:20px 0}
 summary.hr-kat-bas{cursor:pointer}
 .hr-kat-bas::-webkit-details-marker{display:none}
