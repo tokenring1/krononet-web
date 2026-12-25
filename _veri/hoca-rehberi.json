@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-12-25T19:09:27.078Z",
+  "uretim": "2026-12-25T19:16:01.372Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -198,6 +198,20 @@
               "sonVideo": "2026-02-23T16:30:00Z",
               "tempo": "Derinlemesine",
               "not": "Sınav öncesi toparlamak için tekrar serisi: 16 video, derinlemesine tempoda.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Altuğ Güneş FİZİK",
+              "kanalId": "UCx4651yGDx7DR6KiyxG_CUA",
+              "listeId": "PLHh0uOL_ATaE",
+              "liste": "2027 TYT Twins Soru Bankası Çözümleri",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 19,
+              "konu": null,
+              "sonVideo": "2026-12-15T05:00:12Z",
+              "tempo": "Dengeli",
+              "not": "Konuyu bitirdin mi, buraya gel: 19 video boyunca soru çözümü.",
               "donemSayisi": 1
             }
           ]
