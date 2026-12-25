@@ -1,5 +1,5 @@
 {
-  "uretim": "2026-11-30T18:46:48.353Z",
+  "uretim": "2026-12-25T19:09:27.078Z",
   "donem": {
     "sezon": "2026–27",
     "no": 1,
@@ -17,7 +17,7 @@
           "ad": "Türkçe",
           "slug": "tyt-turkce",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Deniz Hoca",
@@ -26,11 +26,11 @@
               "liste": "Short TYT Türkçe",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 395,
+              "video": 397,
               "konu": null,
-              "sonVideo": "2026-11-19T14:48:28Z",
+              "sonVideo": "2026-12-23T17:28:40Z",
               "tempo": "Kısa ve öz",
-              "not": "Konuları baştan anlatan bir seri: 395 video, kısa ve öz tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 397 video, kısa ve öz tempoda.",
               "donemSayisi": 1
             },
             {
@@ -40,11 +40,11 @@
               "liste": "2027 TYT Türkçe Soru Bankası Kampı / 21 günde TYT Türkçe",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 23,
+              "video": 28,
               "konu": null,
-              "sonVideo": "2026-11-25T15:30:09Z",
-              "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 23 video boyunca soru çözümü.",
+              "sonVideo": "2026-12-19T15:15:07Z",
+              "tempo": "Derinlemesine",
+              "not": "Konuyu bitirdin mi, buraya gel: 28 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
@@ -68,7 +68,7 @@
           "ad": "Matematik",
           "slug": "tyt-matematik",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Mert Hoca",
@@ -119,7 +119,7 @@
           "ad": "Geometri",
           "slug": "tyt-geometri",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Kenan Kara ile Geometri",
@@ -170,7 +170,7 @@
           "ad": "Fizik",
           "slug": "tyt-fizik",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Özcan Aykın FİZİK",
@@ -184,20 +184,6 @@
               "sonVideo": "2026-07-01T14:28:12Z",
               "tempo": "Dengeli",
               "not": "Konuları baştan anlatan bir seri: 119 video, dengeli tempoda.",
-              "donemSayisi": 1
-            },
-            {
-              "ad": "Fizik.Net.Tr-Ahmet Yılmaz",
-              "kanalId": "UCJuVuV2acrUKy6IWE5gGN4Q",
-              "listeId": "PL-Lp5P_OETvLeeR1-FPPRyjLtp8t04CUV",
-              "liste": "Hız Yayınları TYT Fizik Soru Bankası",
-              "tarz": "soru",
-              "tarzAd": "Soru çözümü",
-              "video": 142,
-              "konu": null,
-              "sonVideo": "2026-09-11T22:17:17Z",
-              "tempo": "Kısa ve öz",
-              "not": "Konuyu bitirdin mi, buraya gel: 142 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
@@ -221,7 +207,7 @@
           "ad": "Kimya",
           "slug": "tyt-kimya",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Meschemy Kimya",
@@ -272,7 +258,7 @@
           "ad": "Biyoloji",
           "slug": "tyt-biyoloji",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Biosem Biyoloji",
@@ -309,7 +295,7 @@
           "ad": "Tarih",
           "slug": "tyt-tarih",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Ardıç Tarih",
@@ -360,7 +346,7 @@
           "ad": "Coğrafya",
           "slug": "tyt-cografya",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Coğrafyanın Kodları",
@@ -411,7 +397,7 @@
           "ad": "Felsefe",
           "slug": "tyt-felsefe",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Felsefe Atölyesi",
@@ -462,7 +448,7 @@
           "ad": "Din Kültürü",
           "slug": "tyt-din",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Cumali Öğretmen",
@@ -491,7 +477,7 @@
           "ad": "Matematik",
           "slug": "ayt-matematik",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Eyüp B. Matematik Geometri",
@@ -514,11 +500,11 @@
               "liste": "AYT MATEMATİK -Tunç Kurt",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 260,
+              "video": 267,
               "konu": null,
-              "sonVideo": "2026-11-24T16:45:29Z",
+              "sonVideo": "2026-12-22T17:22:02Z",
               "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 260 video boyunca soru çözümü.",
+              "not": "Konuyu bitirdin mi, buraya gel: 267 video boyunca soru çözümü.",
               "donemSayisi": 1
             },
             {
@@ -542,7 +528,7 @@
           "ad": "Geometri",
           "slug": "ayt-geometri",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Kenan Kara ile Geometri",
@@ -593,7 +579,7 @@
           "ad": "Fizik",
           "slug": "ayt-fizik",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Fizikfinito",
@@ -644,7 +630,7 @@
           "ad": "Kimya",
           "slug": "ayt-kimya",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Ferrum",
@@ -695,7 +681,7 @@
           "ad": "Biyoloji",
           "slug": "ayt-biyoloji",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Dr. Biyoloji",
@@ -746,7 +732,7 @@
           "ad": "Türk Edebiyatı",
           "slug": "ayt-edebiyat",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Kadir Gümüş",
@@ -797,7 +783,7 @@
           "ad": "Tarih",
           "slug": "ayt-tarih",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Ardıç Tarih",
@@ -848,7 +834,7 @@
           "ad": "Coğrafya",
           "slug": "ayt-cografya",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Coğrafyanın Kodları",
@@ -899,7 +885,7 @@
           "ad": "Felsefe Grubu",
           "slug": "ayt-felsefe",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Felsefe Atölyesi",
@@ -936,7 +922,7 @@
           "ad": "Din Kültürü",
           "slug": "ayt-din",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "ENİSE HOCAM",
@@ -959,7 +945,7 @@
           "ad": "Yabancı Dil (YDT)",
           "slug": "ayt-ydt",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Dilci Burak Hoca",
@@ -1002,7 +988,7 @@
           "ad": "Türkçe",
           "slug": "lgs-turkce",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Rüştü Hoca ile LGS Türkçe",
@@ -1011,25 +997,11 @@
               "liste": "8.SINIF | Paragrafın Ritmi Kampı | GÜNCEL",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 58,
+              "video": 62,
               "konu": null,
-              "sonVideo": "2026-11-23T15:00:16Z",
-              "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 58 video, dengeli tempoda.",
-              "donemSayisi": 1
-            },
-            {
-              "ad": "Adem Hoca ile Türkçe",
-              "kanalId": "UC5IIHqn0bacBJQFFwHM4FKA",
-              "listeId": "PLEOsrjeHbFEUuYBM3HKsNtmX1B-8p0kn7",
-              "liste": "LGS TÜRKÇE 2025",
-              "tarz": "soru",
-              "tarzAd": "Soru çözümü",
-              "video": 100,
-              "konu": null,
-              "sonVideo": "2026-06-14T17:28:08Z",
+              "sonVideo": "2026-12-23T15:00:10Z",
               "tempo": "Kısa ve öz",
-              "not": "Konuyu bitirdin mi, buraya gel: 100 video boyunca soru çözümü.",
+              "not": "Konuları baştan anlatan bir seri: 62 video, kısa ve öz tempoda.",
               "donemSayisi": 1
             },
             {
@@ -1039,11 +1011,25 @@
               "liste": "8. SINIF DENEME ÇÖZÜMLERİ",
               "tarz": "soru",
               "tarzAd": "Soru çözümü",
-              "video": 145,
+              "video": 146,
               "konu": null,
-              "sonVideo": "2026-11-28T14:05:50Z",
+              "sonVideo": "2026-12-06T07:51:24Z",
               "tempo": "Dengeli",
-              "not": "Konuyu bitirdin mi, buraya gel: 145 video boyunca soru çözümü.",
+              "not": "Konuyu bitirdin mi, buraya gel: 146 video boyunca soru çözümü.",
+              "donemSayisi": 1
+            },
+            {
+              "ad": "Hasan Güler ile Türkçe Dersi",
+              "kanalId": "UCGeIiz76wdisvvBxpw3mvFQ",
+              "listeId": "PLUX4xM5tjpFCSXjvXfTlw2ChyY6FvKddv",
+              "liste": "8. SINIF",
+              "tarz": "soru",
+              "tarzAd": "Soru çözümü",
+              "video": 150,
+              "konu": null,
+              "sonVideo": "2026-03-01T14:41:11Z",
+              "tempo": "Kısa ve öz",
+              "not": "Konuyu bitirdin mi, buraya gel: 150 video boyunca soru çözümü.",
               "donemSayisi": 1
             }
           ]
@@ -1053,7 +1039,7 @@
           "ad": "Matematik",
           "slug": "lgs-matematik",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Partikül Matematik",
@@ -1104,7 +1090,7 @@
           "ad": "Fen Bilimleri",
           "slug": "lgs-fen",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "mervehocaile",
@@ -1141,11 +1127,11 @@
               "liste": "8.Sınıf FEN",
               "tarz": "ozet",
               "tarzAd": "Son tekrar",
-              "video": 35,
+              "video": 34,
               "konu": null,
               "sonVideo": "2026-05-02T14:00:06Z",
               "tempo": "Dengeli",
-              "not": "Sınav öncesi toparlamak için tekrar serisi: 35 video, dengeli tempoda.",
+              "not": "Sınav öncesi toparlamak için tekrar serisi: 34 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -1155,7 +1141,7 @@
           "ad": "İngilizce",
           "slug": "lgs-ingilizce",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "ÜMİT CAN HOCAN",
@@ -1206,7 +1192,7 @@
           "ad": "İnkılap Tarihi",
           "slug": "lgs-inkilap",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Buğra Hoca",
@@ -1215,11 +1201,11 @@
               "liste": "LGS 2027 Güncel Konu Anlatımı",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 92,
+              "video": 93,
               "konu": null,
-              "sonVideo": "2026-11-22T15:30:25Z",
+              "sonVideo": "2026-12-19T15:00:11Z",
               "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 92 video, dengeli tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 93 video, dengeli tempoda.",
               "donemSayisi": 1
             },
             {
@@ -1240,14 +1226,14 @@
               "ad": "Özkan Başak",
               "kanalId": "UClnbUfm7rMTtEPwp_vfNZsQ",
               "listeId": "PLIuRZy9zLfa4",
-              "liste": "2027 LGS İNKILAP KAMPI",
+              "liste": "2027 LGS İNKILAP KAMPI Konu Anlatımı",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 27,
+              "video": 32,
               "konu": null,
-              "sonVideo": "2026-11-22T16:08:53Z",
+              "sonVideo": "2026-12-21T13:21:51Z",
               "tempo": "Dengeli",
-              "not": "Konuları baştan anlatan bir seri: 27 video, dengeli tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 32 video, dengeli tempoda.",
               "donemSayisi": 1
             }
           ]
@@ -1257,7 +1243,7 @@
           "ad": "Din Kültürü",
           "slug": "lgs-din",
           "hazir": true,
-          "tarih": "2026-11-28",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Cebrail Hocam",
@@ -1286,7 +1272,7 @@
           "ad": "Türkçe",
           "slug": "kpss-turkce",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Türkçenin Matematiği",
@@ -1295,11 +1281,11 @@
               "liste": "2026 KPSS TÜRKÇE KONU ANLATIMI / 30 GÜNDE KPSS TÜRKÇE KAMPI",
               "tarz": "konu",
               "tarzAd": "Konu anlatımı",
-              "video": 78,
+              "video": 79,
               "konu": null,
-              "sonVideo": "2026-10-25T15:00:09Z",
+              "sonVideo": "2026-12-19T15:15:07Z",
               "tempo": "Derinlemesine",
-              "not": "Konuları baştan anlatan bir seri: 78 video, derinlemesine tempoda.",
+              "not": "Konuları baştan anlatan bir seri: 79 video, derinlemesine tempoda.",
               "donemSayisi": 1
             },
             {
@@ -1337,7 +1323,7 @@
           "ad": "Matematik",
           "slug": "kpss-matematik",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Bıyıklı Matematik",
@@ -1360,7 +1346,7 @@
           "ad": "Tarih",
           "slug": "kpss-tarih",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Ali Hoca Tarih",
@@ -1397,7 +1383,7 @@
           "ad": "Coğrafya",
           "slug": "kpss-cografya",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Coğrafyanın Kodları",
@@ -1420,7 +1406,7 @@
           "ad": "Vatandaşlık",
           "slug": "kpss-vatandaslik",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Cansever Uçar",
@@ -1457,7 +1443,7 @@
           "ad": "Güncel Bilgiler",
           "slug": "kpss-guncel",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Memur Jargonu",
@@ -1482,7 +1468,7 @@
               "tarzAd": "Konu + soru",
               "video": 28,
               "konu": null,
-              "sonVideo": "2026-11-19T11:48:16Z",
+              "sonVideo": "2026-12-04T11:02:13Z",
               "tempo": "Kısa ve öz",
               "not": "Konu ve soru bir arada: 28 video, kısa ve öz tempoda.",
               "donemSayisi": 1
@@ -1500,7 +1486,7 @@
           "ad": "Anatomi",
           "slug": "tus-anatomi",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Smt Anatomi",
@@ -1545,7 +1531,7 @@
           "ad": "Biyokimya",
           "slug": "tus-biyokimya",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Yavuz Sahin",
@@ -1568,7 +1554,7 @@
           "ad": "Mikrobiyoloji",
           "slug": "tus-mikrobiyoloji",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "DrAnatoMikrobiyoloji",
@@ -1599,7 +1585,7 @@
           "ad": "Farmakoloji",
           "slug": "tus-farmakoloji",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "Yavuz Sahin",
@@ -1622,7 +1608,7 @@
           "ad": "Dahiliye",
           "slug": "tus-dahiliye",
           "hazir": true,
-          "tarih": "2026-11-29",
+          "tarih": "2026-12-25",
           "hocalar": [
             {
               "ad": "MD Kampüs",
