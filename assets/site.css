@@ -325,3 +325,5 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 .kay-alt{color:#c4b5fd;font-weight:600}
 @keyframes kay{to{transform:translateX(-50%)}}
 @media (prefers-reduced-motion:reduce){.kay-iz{animation:none}.kayan{overflow-x:auto}.kay-set[aria-hidden]{display:none}}
+
+.kayan+section.blok{border-top:0}
