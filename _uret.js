@@ -185,6 +185,24 @@ const digerAraclar = (yol) => `<section style="padding:30px 0"><h2 style="font-s
 const webApp = (ad, url) => ({ '@context': 'https://schema.org', '@type': 'WebApplication', name: ad, url, applicationCategory: 'EducationalApplication', operatingSystem: 'Any', inLanguage: 'tr', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } });
 
 const SAYFALAR = [];
+// ───────────── Ana sayfa kayan yazı (26 Ara) ─────────────
+// Yalnız ana sayfada (net hesaplama sayfalarında gelisim ölçümü sürüyor, karışmasın).
+// Yalnız Play'de olan ve telefonda görülmüş yenilikler. Sayı aşağı yuvarlanır, tarihle yazılır.
+const KAYAN_YAZI = [
+  ['📲', '3.000+ indirme', 'Aralık 2026', null],
+  ['📊', 'Gelişim Raporu', 'yenilendi', null],
+  ['🎙️', 'Alarmda dersin adını Krono söylüyor', 'yeni', null],
+  ['⏳', 'Krono Odak', '25 dakika', null],
+  ['🥔', 'Krono kartı', 'paylaş', null],
+  ['📺', 'Krono Seçkisi', '38 ders · 89 hoca', '/hoca-rehberi/'],
+  ['🧮', 'Net hesaplama', 'TYT · LGS · KPSS · TUS · DUS', '/net-hesaplama/'],
+];
+const kayanYazi = () => {
+  const oge = (gizli) => KAYAN_YAZI.map(([e, a, b, h]) =>
+    `<a class="kay-oge" href="${h || play('ana-kayan')}"${gizli ? ' tabindex="-1"' : ''}><span aria-hidden="true">${e}</span><b>${a}</b><span class="kay-ok" aria-hidden="true">▲</span><span class="kay-alt">${b}</span></a>`).join('');
+  return `<div class="kayan" aria-label="Yenilikler"><div class="kay-iz"><div class="kay-set">${oge(false)}</div><div class="kay-set" aria-hidden="true">${oge(true)}</div></div></div>`;
+};
+
 
 // ───────────── Araç sayfaları ─────────────
 // Net girilince görünen küçük çıkartma satırı (sonuç hesaplanmadan gizli)
@@ -443,7 +461,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     ['iPhone\'da var mı?', 'Şimdilik yalnızca Android\'de, Google Play\'de.'],
     ['Veli çocuğunun netlerini nasıl görür?', 'Öğrenci uygulamadaki 6 haneli davet koduyla velisini bağlar; veli kendi telefonundan ilerlemeyi takip eder.'],
     ['Koç öğrencisine nasıl program gönderir?', 'Koç bir grup kurar ve grup kodunu öğrencisiyle paylaşır. Öğrenci "Koça Bağlan" ile katılır; koçun hazırladığı program şablonu öğrencinin uygulamasına alarmlarıyla birlikte gelir.']];
-  const govde = `
+  const govde = `${kayanYazi()}
 <section class="giris"><div class="wrap">
   <div>
     <h1>Denemeyi <em>yarına</em> bırakma.</h1>

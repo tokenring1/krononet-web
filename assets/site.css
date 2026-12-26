@@ -309,3 +309,15 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 @media (max-width:1140px){.menu a{padding:8px 6px;font-size:14px}}
 
 .krono-cik{text-align:center;margin:12px 0 0;font-size:14px}.krono-cik a{color:#16a34a;font-weight:700;text-decoration:none}
+
+/* Ana sayfa kayan yazı (26 Ara) — dokununca/üstüne gelince durur, "hareketi azalt"ta kaymaz */
+.kayan{overflow:hidden;background:#1b1430;border-bottom:1px solid #2d2250;font-size:14px;white-space:nowrap}
+.kay-iz{display:flex;width:max-content;animation:kay 45s linear infinite}
+.kay-set{display:flex}
+.kayan:hover .kay-iz,.kayan:active .kay-iz,.kayan:focus-within .kay-iz{animation-play-state:paused}
+.kay-oge{display:inline-flex;align-items:center;gap:7px;padding:9px 22px;color:#fff;text-decoration:none;border-right:1px solid #3a2d63}
+.kay-oge b{font-weight:700}
+.kay-ok{color:#34d399;font-size:11px}
+.kay-alt{color:#c4b5fd;font-weight:600}
+@keyframes kay{to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.kay-iz{animation:none}.kayan{overflow-x:auto}.kay-set[aria-hidden]{display:none}}
