@@ -311,7 +311,11 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 .krono-cik{text-align:center;margin:12px 0 0;font-size:14px}.krono-cik a{color:#16a34a;font-weight:700;text-decoration:none}
 
 /* Ana sayfa kayan yazı (26 Ara) — dokununca/üstüne gelince durur, "hareketi azalt"ta kaymaz */
-.kayan{overflow:hidden;background:#1b1430;border-top:1px solid #3a2d63;border-bottom:1px solid #3a2d63;font-size:14px;white-space:nowrap}
+.kayan{position:relative;z-index:2;overflow:hidden;background:#1b1430;font-size:14px;white-space:nowrap;max-width:1088px;margin:-22px auto 0;border-radius:999px;box-shadow:0 10px 30px -14px rgba(27,20,48,.45)}
+.kayan::before,.kayan::after{content:"";position:absolute;top:0;bottom:0;width:44px;z-index:1;pointer-events:none}
+.kayan::before{left:0;background:linear-gradient(90deg,#1b1430,transparent)}
+.kayan::after{right:0;background:linear-gradient(270deg,#1b1430,transparent)}
+@media (max-width:760px){.kayan{margin:0;border-radius:0;box-shadow:none}.kayan::before,.kayan::after{display:none}}
 .kay-iz{display:flex;width:max-content;animation:kay 45s linear infinite}
 .kay-set{display:flex}
 .kayan:hover .kay-iz,.kayan:active .kay-iz,.kayan:focus-within .kay-iz{animation-play-state:paused}
