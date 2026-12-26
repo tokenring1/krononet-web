@@ -49,7 +49,7 @@ const TAKVIM = [
   ['TUS 2. Dönem', 'tip', 'ÖSYM', '2027-08-22', null, '2027-07-05', '2027-07-13', '2027-09-16'],
   ['KPSS Lisans GY-GK', 'kpss', 'ÖSYM', '2027-09-12', null, '2027-07-08', '2027-07-19', '2027-10-13', 'A Grubu ve öğretmenlik', '/kpss-kac-gun-kaldi/'],
   ['KPSS Alan Bilgisi', 'kpss', 'ÖSYM', '2027-09-18', '2027-09-19', '2027-07-08', '2027-07-19', '2027-10-13'],
-  ['DUS', 'tip', 'ÖSYM', '2027-10-24', null, '2027-09-07', '2027-09-15', '2027-11-18'],
+  ['DUS', 'tip', 'ÖSYM', '2027-10-24', null, '2027-09-07', '2027-09-15', '2027-11-18', 'Diş Hekimliğinde Uzmanlık', '/dus-kac-gun-kaldi/'],
   ['EUS', 'tip', 'ÖSYM', '2027-11-06', null, null, null, '2027-11-25'],
   ['YDS/2', 'dil', 'ÖSYM', '2027-11-21', null, '2027-10-05', '2027-10-13', '2027-12-10'],
   ['ALES/3', 'dil', 'ÖSYM', '2027-11-28', null, '2027-10-12', '2027-10-20', '2027-12-17'],
@@ -112,6 +112,8 @@ const ARACLAR = [
   ['/kpss-kac-gun-kaldi/', 'KPSS\'ye Kaç Gün Kaldı?', '12 Eylül 2027', '⏳'],
   ['/tus-net-hesaplama/', 'TUS Net Hesaplama', 'Temel · Klinik Tıp Bilimleri', '🧮'],
   ['/tus-kac-gun-kaldi/', 'TUS\'a Kaç Gün Kaldı?', '27 Mart 2027', '⏳'],
+  ['/dus-net-hesaplama/', 'DUS Net Hesaplama', 'Temel · Klinik Bilimler', '🧮'],
+  ['/dus-kac-gun-kaldi/', 'DUS\'a Kaç Gün Kaldı?', '24 Ekim 2027', '⏳'],
 ];
 
 function sablon({ yol, baslik, aciklama, govde, ld = [], kampanya = 'site', tamGenislik = false }) {
@@ -154,7 +156,7 @@ ${ld.filter(Boolean).map((x) => `<script type="application/ld+json">${JSON.strin
 ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
 <footer><div class="wrap">
   <div class="sutun">
-    <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS ve TUS öğrencileri için deneme programı, alarm ve net takibi. Öğrenciye ve veliye ücretsiz.</p><div class="sosyal"><a href="https://www.youtube.com/@Krononet_App" rel="me noopener" target="_blank" aria-label="Krononet YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.7 3.1-5.7 3.1z"/></svg>YouTube</a><a href="https://www.instagram.com/krononet.app/" rel="me noopener" target="_blank" aria-label="Krononet Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.3 1.2 1.2 0 0 0 0-2.3z"/></svg>Instagram</a></div></div>
+    <div><a class="marka" href="/"><i>K</i>Krononet</a><p>YKS, LGS, KPSS, TUS ve DUS öğrencileri için deneme programı, alarm ve net takibi. Öğrenciye ve veliye ücretsiz.</p><div class="sosyal"><a href="https://www.youtube.com/@Krononet_App" rel="me noopener" target="_blank" aria-label="Krononet YouTube"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M23 7.2a3 3 0 0 0-2.1-2.1C19 4.6 12 4.6 12 4.6s-7 0-8.9.5A3 3 0 0 0 1 7.2 31 31 0 0 0 .5 12a31 31 0 0 0 .5 4.8 3 3 0 0 0 2.1 2.1c1.9.5 8.9.5 8.9.5s7 0 8.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .5-4.8 31 31 0 0 0-.5-4.8zM9.8 15.1V8.9l5.7 3.1-5.7 3.1z"/></svg>YouTube</a><a href="https://www.instagram.com/krononet.app/" rel="me noopener" target="_blank" aria-label="Krononet Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zm0 4.9a4.9 4.9 0 1 0 0 9.8 4.9 4.9 0 0 0 0-9.8zm0 8.1a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zm5.1-9.4a1.2 1.2 0 1 0 0 2.3 1.2 1.2 0 0 0 0-2.3z"/></svg>Instagram</a></div></div>
     <div><h4>Araçlar</h4>${ARACLAR.map(([h, ad]) => `<a href="${h}">${ad}</a>`).join('')}</div>
     <div><h4>Programlar</h4><a href="/sinav-takvimi-2027/">2027 Sınav Takvimi</a><a href="/mebi-deneme-takvimi/">MEBİ Deneme Takvimi</a>${PROGRAMLAR.map((p) => `<a href="/calisma-programi/${p.slug}/">${p.kisa} Çalışma Programı</a>`).join('')}</div>
     <div><h4>Krononet</h4><a href="${play(kampanya + '-alt')}">Google Play'den İndir</a><a href="/#kimler">Veliler ve Koçlar</a><a href="/privacy.html">Gizlilik Politikası</a><a href="/hesap-silme.html">Hesap ve Veri Silme</a><a href="/kullanim-sartlari.html">Kullanım Şartları</a><a href="/hoca-rehberi/">Hoca Rehberi · Krono Seçkisi</a><a href="/krono-cikartma/">Krono Çıkartmaları</a><a href="/iletisim/">İletişim, Reklam ve İş Birliği</a></div>
@@ -266,6 +268,27 @@ aracSayfasi({ yol: '/tus-net-hesaplama/', h1: 'TUS Net Hesaplama', krono: 'odakl
     ['Bu araç TUS puanımı hesaplıyor mu?', 'Hayır. TUS puanı, her testin ham puanı standart puana çevrilip ağırlıklandırılarak ÖSYM tarafından hesaplanır. Bu araç yalnızca neti hesaplar.'],
     ['Girdiğim netler kaydediliyor mu?', 'Yalnızca kendi tarayıcında durur, hiçbir yere gönderilmez.']] });
 
+// DUS (26 Ara 2026): ÖSYM 2026-DUS kılavuzu (10.15, 150 dk; Temel Bilimler 40 + Klinik Bilimler 80; yanlışın 1/4'ü düşülür).
+// 2027 takviminde tek DUS: 24 Ekim 2027 (başvuru 7–15 Eylül, sonuç 18 Kasım).
+aracSayfasi({ yol: '/dus-net-hesaplama/', h1: 'DUS Net Hesaplama', krono: 'odakli', kampanya: 'dus-net',
+  baslik: 'DUS Net Hesaplama 2027 – Temel ve Klinik Bilimler | Krononet',
+  aciklama: 'DUS netini hesapla: Temel Bilimler 40, Klinik Bilimler 80 soru. 4 yanlış 1 doğruyu götürür.',
+  alt: 'Temel 40 + Klinik 80 soru · 4 yanlış 1 doğru', arac: '<div data-sinavlar="dus"></div>',
+  sss: [
+    ['DUS net nasıl hesaplanır?', 'Net = Doğru − (Yanlış ÷ 4). Örneğin Klinik Bilimler\'de 60 doğru 12 yanlış yaptıysan netin 60 − 3 = 57 olur. Boş bıraktığın sorular netini etkilemez.'],
+    ['DUS kaç soru, kaç dakika?', 'Tek oturum, 150 dakika: Temel Bilimler Testi 40 soru, Klinik Bilimler Testi 80 soru, toplam 120 soru.'],
+    ['Bu araç DUS puanımı hesaplıyor mu?', 'Hayır. DUS puanı, ham puanlar standart puana çevrilerek ÖSYM tarafından hesaplanır. Bu araç yalnızca neti hesaplar.'],
+    ['Girdiğim netler kaydediliyor mu?', 'Yalnızca kendi tarayıcında durur, hiçbir yere gönderilmez.']] });
+
+aracSayfasi({ yol: '/dus-kac-gun-kaldi/', h1: 'DUS\'a kaç gün kaldı?', krono: 'odakli', kampanya: 'dus-sayac',
+  baslik: 'DUS\'a Kaç Gün Kaldı? 2027 DUS Geri Sayım | Krononet',
+  aciklama: '2027 DUS\'a kaç gün kaldı? ÖSYM takvimine göre 24 Ekim 2027 Pazar. Başvuru 7–15 Eylül, sonuç 18 Kasım.',
+  alt: '24 Ekim 2027 Pazar', arac: sayacHtml('2027-10-24T10:15:00+03:00', 'DUS · 24 Ekim 2027 Pazar · 10.15'),
+  sss: [
+    ['2027 DUS ne zaman?', 'ÖSYM\'nin 2027 takvimine göre 24 Ekim 2027 Pazar. Başvurular 7–15 Eylül 2027, sonuçlar 18 Kasım 2027.'],
+    ['DUS kaç soru, kaç dakika?', 'Temel Bilimler 40 ve Klinik Bilimler 80 soru, tek oturumda 150 dakika. Netini <a href="/dus-net-hesaplama/">DUS net hesaplama</a> ile bul.'],
+    ['Tarihler kesin mi?', 'Tarihler ÖSYM\'nin 28 Ekim 2026\'da yayımladığı 2027 takvimine dayanır. Başvuru öncesi <a href="https://www.osym.gov.tr" rel="nofollow">osym.gov.tr</a> duyurularını kontrol et. Tüm sınavlar için <a href="/sinav-takvimi-2027/">2027 sınav takvimine</a> bak.']] });
+
 aracSayfasi({ yol: '/tus-kac-gun-kaldi/', h1: 'TUS\'a kaç gün kaldı?', krono: 'odakli', kampanya: 'tus-sayac',
   baslik: 'TUS\'a Kaç Gün Kaldı? 2027 TUS Geri Sayım | Krononet',
   aciklama: '2027 TUS 1. dönemine kaç gün kaldı? ÖSYM takvimine göre 27 Mart 2027 Cumartesi; 2. dönem 22 Ağustos 2027 Pazar.',
@@ -295,6 +318,7 @@ aracSayfasi({ yol: '/tus-kac-gun-kaldi/', h1: 'TUS\'a kaç gün kaldı?', krono:
     ['2027 LGS ne zaman?', 'MEB takvimine göre 13 Haziran 2027 Pazar. Başvuru ve sonuç tarihleri LGS kılavuzuyla açıklanacak.'],
     ['2027 KPSS ne zaman?', 'KPSS Lisans Genel Yetenek–Genel Kültür 12 Eylül 2027, Alan Bilgisi 18–19 Eylül 2027. Başvurular 8–19 Temmuz 2027. KPSS Önlisans ve Ortaöğretim iki yılda bir yapıldığı için 2027 takviminde yok.'],
     ['2027 TUS ne zaman?', '1. dönem 27 Mart 2027, 2. dönem 22 Ağustos 2027.'],
+    ['2027 DUS ne zaman?', '24 Ekim 2027 Pazar. Başvurular 7–15 Eylül, sonuçlar 18 Kasım 2027.'],
     ['Tarihler kesin mi?', 'Tarihler ÖSYM\'nin 28 Ekim 2026\'da ve MEB\'in 30 Ekim 2026\'da yayımladığı 2027 takvimlerine dayanır. Kurumlar takvimi güncelleyebilir; başvuru öncesi <a href="https://www.osym.gov.tr" rel="nofollow">osym.gov.tr</a> ve <a href="https://www.meb.gov.tr" rel="nofollow">meb.gov.tr</a> duyurularını kontrol et.']];
   SAYFALAR.push({ yol, kampanya: 'takvim',
     baslik: '2027 Sınav Takvimi – YKS, LGS, KPSS, ALES, TUS Tarihleri | Krononet',
@@ -386,8 +410,8 @@ ${sssBlok(sss)}
   const yol = '/net-hesaplama/';
   const y = yolHaritasi([[null, 'Net Hesaplama']]);
   SAYFALAR.push({ yol, kampanya: 'net-secim',
-    baslik: 'Net ve Puan Hesaplama 2027 – YKS, LGS, KPSS, TUS | Krononet',
-    aciklama: 'Sınavını seç, netini ders ders hesapla: YKS (TYT, AYT, YDT), LGS, KPSS ve TUS. YKS, LGS ve KPSS\'de yaklaşık puanın da çıkar. Ücretsiz.',
+    baslik: 'Net ve Puan Hesaplama 2027 – YKS, LGS, KPSS, TUS, DUS | Krononet',
+    aciklama: 'Sınavını seç, netini ders ders hesapla: YKS (TYT, AYT, YDT), LGS, KPSS, TUS ve DUS. YKS, LGS ve KPSS\'de yaklaşık puanın da çıkar. Ücretsiz.',
     ld: [y.ld],
     govde: `${y.html}${baslikBlok('Net Hesaplama', 'Hangi sınava hazırlanıyorsun?', 'sinav')}
 ${kutular([
@@ -395,7 +419,8 @@ ${kutular([
   ['/lgs-net-hesaplama/', 'LGS', '3 yanlış 1 doğru · puanınla', '📖'],
   ['/kpss-net-hesaplama/', 'KPSS', 'GY · GK · P3 puanınla', '📝'],
   ['/tus-net-hesaplama/', 'TUS', 'Temel · Klinik', '🩺'],
-], 'i4')}` });
+  ['/dus-net-hesaplama/', 'DUS', 'Temel · Klinik', '🦷'],
+], 'i3')}` });
 }
 
 {
@@ -414,7 +439,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
 {
   const sss = [
     ['Krononet ücretsiz mi?', 'Öğrenciler ve veliler için tamamen ücretsiz. Eğitim koçları için ücretsiz plan ve daha fazla öğrenci için Premium plan var.'],
-    ['Hangi sınavlar için kullanılır?', 'YKS (TYT ve AYT), LGS, KPSS Genel Yetenek–Genel Kültür ve TUS. Her sınavın süresi, soru sayısı ve yanlış katsayısı ayrı ayarlıdır.'],
+    ['Hangi sınavlar için kullanılır?', 'YKS (TYT ve AYT), LGS, KPSS Genel Yetenek–Genel Kültür, TUS ve DUS. Her sınavın süresi, soru sayısı ve yanlış katsayısı ayrı ayarlıdır.'],
     ['iPhone\'da var mı?', 'Şimdilik yalnızca Android\'de, Google Play\'de.'],
     ['Veli çocuğunun netlerini nasıl görür?', 'Öğrenci uygulamadaki 6 haneli davet koduyla velisini bağlar; veli kendi telefonundan ilerlemeyi takip eder.'],
     ['Koç öğrencisine nasıl program gönderir?', 'Koç bir grup kurar ve grup kodunu öğrencisiyle paylaşır. Öğrenci "Koça Bağlan" ile katılır; koçun hazırladığı program şablonu öğrencinin uygulamasına alarmlarıyla birlikte gelir.']];
@@ -424,7 +449,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     <h1>Denemeyi <em>yarına</em> bırakma.</h1>
     <p class="alt">Deneme saatini kur, saati gelince alarm çalsın, bitince netini gir. Gelişimini Krononet takip etsin.</p>
     <div class="eylem"><a class="btn buyuk" href="${play('ana-sayfa')}">▶ Google Play'den ücretsiz indir</a><a class="btn buyuk cizgi" href="/calisma-programi/">Hazır programlar</a></div>
-    <div class="cipler"><span>🎯 YKS</span><span>📖 LGS</span><span>🏛️ KPSS</span><span>🩺 TUS</span><span>Öğrenciye ücretsiz</span></div>
+    <div class="cipler"><span>🎯 YKS</span><span>📖 LGS</span><span>🏛️ KPSS</span><span>🩺 TUS</span><span>🦷 DUS</span><span>Öğrenciye ücretsiz</span></div>
   </div>
   <div class="sahne">
     <div class="telefon arka" aria-hidden="true"><div class="alarm"><div class="ust">Krononet · Deneme zamanı</div><img src="/img/odakli.webp" alt="" width="118" height="118"><div class="saat">19:45</div><div class="ders">LGS · Din Kültürü</div><div class="kaynak">Branş Denemesi · 10 soru</div><div class="b1">BAŞLIYORUM</div><div class="b2">10 dk ertele</div></div></div>
@@ -488,7 +513,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
 <div class="wrap"><div class="son"><h2>Bugünün denemesi seni bekliyor</h2><p>Kurulumu bir dakika sürer.</p><a class="btn buyuk beyaz" href="${play('ana-alt')}">▶ Google Play'den indir</a></div></div>`;
   SAYFALAR.push({ yol: '/', kampanya: 'ana', tamGenislik: true, govde,
     baslik: 'Krononet – Deneme Programı, Alarm ve Net Takibi | YKS, LGS, KPSS, TUS',
-    aciklama: 'Deneme saatini kur, alarm çalsın, netini gir. YKS, LGS, KPSS ve TUS için deneme programı, net takibi, sınav takvimi ve hazır çalışma programları. Öğrenciye ve veliye ücretsiz.',
+    aciklama: 'Deneme saatini kur, alarm çalsın, netini gir. YKS, LGS, KPSS, TUS ve DUS için deneme programı, net takibi, sınav takvimi ve hazır çalışma programları. Öğrenciye ve veliye ücretsiz.',
     ld: [
       { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Krononet', operatingSystem: 'Android', applicationCategory: 'EducationalApplication', inLanguage: 'tr', url: SITE + '/', downloadUrl: PLAY, image: SITE + '/img/krononet-ikon-512.png', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
       // sameAs: Google "krononet"i "kronometre"ye düzeltiyor (2026-12-02) → markanın resmî hesapları

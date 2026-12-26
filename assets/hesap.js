@@ -28,6 +28,10 @@
     // ÖSYM 2026-TUS kılavuzu md. 1.3: iki test, 100'er soru, 135'er dakika; yanlışın dörtte biri düşülür.
     tus: { ad: 'TUS', carpan: 0.25, gruplar: [
       { ad: 'TUS', dersler: [['Temel Tıp Bilimleri', 100], ['Klinik Tıp Bilimleri', 100]] }
+    ] },
+    // ÖSYM 2026-DUS kılavuzu: tek oturum 10.15, 150 dk; Temel Bilimler 40 + Klinik Bilimler 80; yanlışın dörtte biri düşülür.
+    dus: { ad: 'DUS', carpan: 0.25, gruplar: [
+      { ad: 'DUS', dersler: [['Temel Bilimler', 40], ['Klinik Bilimler', 80]] }
     ] }
   };
 
