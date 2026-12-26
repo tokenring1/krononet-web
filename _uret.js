@@ -461,7 +461,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
     ['iPhone\'da var mı?', 'Şimdilik yalnızca Android\'de, Google Play\'de.'],
     ['Veli çocuğunun netlerini nasıl görür?', 'Öğrenci uygulamadaki 6 haneli davet koduyla velisini bağlar; veli kendi telefonundan ilerlemeyi takip eder.'],
     ['Koç öğrencisine nasıl program gönderir?', 'Koç bir grup kurar ve grup kodunu öğrencisiyle paylaşır. Öğrenci "Koça Bağlan" ile katılır; koçun hazırladığı program şablonu öğrencinin uygulamasına alarmlarıyla birlikte gelir.']];
-  const govde = `${kayanYazi()}
+  const govde = `
 <section class="giris"><div class="wrap">
   <div>
     <h1>Denemeyi <em>yarına</em> bırakma.</h1>
@@ -477,6 +477,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
       b.addEventListener('click',function(){if(v.muted){v.muted=false;v.currentTime=0;v.play();b.textContent='🔊 Sesi kapat';b.setAttribute('aria-label','Sesi kapat');}else{v.muted=true;b.textContent='🔇 Sesi aç';b.setAttribute('aria-label','Sesi aç');}});})();</script>
   </div>
 </div></section>
+${kayanYazi()}
 
 <section class="blok"><div class="wrap">
   <div class="ortala"><h2>Ücretsiz araçlar</h2><p class="ust-yazi">Uygulamayı indirmeden de kullanabilirsin.</p></div>

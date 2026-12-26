@@ -311,7 +311,7 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 .krono-cik{text-align:center;margin:12px 0 0;font-size:14px}.krono-cik a{color:#16a34a;font-weight:700;text-decoration:none}
 
 /* Ana sayfa kayan yazı (26 Ara) — dokununca/üstüne gelince durur, "hareketi azalt"ta kaymaz */
-.kayan{overflow:hidden;background:#1b1430;border-bottom:1px solid #2d2250;font-size:14px;white-space:nowrap}
+.kayan{overflow:hidden;background:#1b1430;border-top:1px solid #3a2d63;border-bottom:1px solid #3a2d63;font-size:14px;white-space:nowrap}
 .kay-iz{display:flex;width:max-content;animation:kay 45s linear infinite}
 .kay-set{display:flex}
 .kayan:hover .kay-iz,.kayan:active .kay-iz,.kayan:focus-within .kay-iz{animation-play-state:paused}
