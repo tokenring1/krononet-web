@@ -339,8 +339,8 @@ aracSayfasi({ yol: '/tus-kac-gun-kaldi/', h1: 'TUS\'a kaç gün kaldı?', krono:
     ['2027 DUS ne zaman?', '24 Ekim 2027 Pazar. Başvurular 7–15 Eylül, sonuçlar 18 Kasım 2027.'],
     ['Tarihler kesin mi?', 'Tarihler ÖSYM\'nin 28 Ekim 2026\'da ve MEB\'in 30 Ekim 2026\'da yayımladığı 2027 takvimlerine dayanır. Kurumlar takvimi güncelleyebilir; başvuru öncesi <a href="https://www.osym.gov.tr" rel="nofollow">osym.gov.tr</a> ve <a href="https://www.meb.gov.tr" rel="nofollow">meb.gov.tr</a> duyurularını kontrol et.']];
   SAYFALAR.push({ yol, kampanya: 'takvim',
-    baslik: '2027 Sınav Takvimi – YKS, LGS, KPSS, ALES, TUS Tarihleri | Krononet',
-    aciklama: '2027 ÖSYM ve MEB sınav takvimi: YKS 19-20 Haziran, LGS 13 Haziran, KPSS 12 Eylül, TUS, ALES, DGS, YDS. Başvuru ve sonuç tarihleri, kaç gün kaldı.',
+    baslik: '2027 Sınav Takvimi – YKS, LGS, KPSS, ALES, TUS, DUS Tarihleri | Krononet',
+    aciklama: '2027 ÖSYM ve MEB sınav takvimi: YKS 19-20 Haziran, LGS 13 Haziran, KPSS 12 Eylül, TUS, DUS, ALES, DGS, YDS. Başvuru ve sonuç tarihleri, kaç gün kaldı.',
     ld: [sssLd(sss), y.ld, ...olaylar],
     govde: `${y.html}${baslikBlok('2027 Sınav Takvimi', 'ÖSYM ve MEB · sınav, başvuru ve sonuç tarihleri', 'odakli')}
 ${filtre}
@@ -481,7 +481,7 @@ ${kayanYazi()}
 
 <section class="blok"><div class="wrap">
   <div class="ortala"><h2>Ücretsiz araçlar</h2><p class="ust-yazi">Uygulamayı indirmeden de kullanabilirsin.</p></div>
-  ${kutular([...ARACLAR.slice(0, 3), ['/sinav-takvimi-2027/', '2027 Sınav Takvimi', 'YKS, LGS, KPSS, ALES, TUS', '🗓️'], ['/calisma-programi/', 'Hazır Çalışma Programları', 'LGS, TYT, AYT, KPSS', '📅'], ARACLAR[3]], 'i3')}
+  ${kutular([...ARACLAR.slice(0, 3), ['/sinav-takvimi-2027/', '2027 Sınav Takvimi', 'YKS, LGS, KPSS, TUS, DUS', '🗓️'], ['/calisma-programi/', 'Hazır Çalışma Programları', 'LGS, TYT, AYT, KPSS', '📅'], ARACLAR[3]], 'i3')}
 </div></section>
 
 <section class="blok renkli" id="nasil"><div class="wrap">
@@ -531,7 +531,7 @@ ${kayanYazi()}
 
 <div class="wrap"><div class="son"><h2>Bugünün denemesi seni bekliyor</h2><p>Kurulumu bir dakika sürer.</p><a class="btn buyuk beyaz" href="${play('ana-alt')}">▶ Google Play'den indir</a></div></div>`;
   SAYFALAR.push({ yol: '/', kampanya: 'ana', tamGenislik: true, govde,
-    baslik: 'Krononet – Deneme Programı, Alarm ve Net Takibi | YKS, LGS, KPSS, TUS',
+    baslik: 'Krononet – Deneme Programı, Alarm ve Net Takibi | YKS, LGS, KPSS, TUS, DUS',
     aciklama: 'Deneme saatini kur, alarm çalsın, netini gir. YKS, LGS, KPSS, TUS ve DUS için deneme programı, net takibi, sınav takvimi ve hazır çalışma programları. Öğrenciye ve veliye ücretsiz.',
     ld: [
       { '@context': 'https://schema.org', '@type': 'MobileApplication', name: 'Krononet', operatingSystem: 'Android', applicationCategory: 'EducationalApplication', inLanguage: 'tr', url: SITE + '/', downloadUrl: PLAY, image: SITE + '/img/krononet-ikon-512.png', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' } },
