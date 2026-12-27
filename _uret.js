@@ -11,7 +11,11 @@ const ISBIRLIGI_EPOSTA = 'destek@krononet.com';
 const WEB3FORMS_ANAHTAR = '98a3ace3-5357-4361-bdc7-15ab1bafefc6';
 const bugun = new Date().toISOString().slice(0, 10);
 // içerik özeti: aynı gün içinde değişse de tarayıcı yenisini alsın
-const sayacSurum = require('crypto').createHash('md5').update(require('fs').readFileSync(require('path').join(__dirname, 'assets', 'sayac.js'), 'utf8').split(String.fromCharCode(13)).join('')).digest('hex').slice(0, 8);
+// Sürüm damgası = dosya içeriğinin özeti: aynı gün ikinci push'ta da tarayıcı yeni dosyayı alır (27 Ara)
+const ozet = (ad) => require('crypto').createHash('md5').update(require('fs').readFileSync(require('path').join(__dirname, 'assets', ad), 'utf8').split(String.fromCharCode(13)).join('')).digest('hex').slice(0, 8);
+const sayacSurum = ozet('sayac.js');
+const cssSurum = ozet('site.css');
+const hesapSurum = ozet('hesap.js');
 const play = (k) => `${PLAY}&referrer=${encodeURIComponent(`utm_source=krononet.com&utm_medium=web&utm_campaign=${k}`)}`;
 const kacis = (s) => String(s).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
 
@@ -143,7 +147,7 @@ function sablon({ yol, baslik, aciklama, govde, ld = [], kampanya = 'site', tamG
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=${bugun}">
+<link rel="stylesheet" href="/assets/site.css?v=${cssSurum}">
 ${ld.filter(Boolean).map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join('\n')}
 </head>
 <body>
@@ -163,7 +167,7 @@ ${tamGenislik ? govde : `<main class="wrap">${govde}</main>`}
   </div>
   <div class="alt"><span>© 2026 Krononet · Türkiye</span><span>destek@krononet.com</span></div>
 </div></footer>
-<script src="/assets/hesap.js?v=${bugun}" defer></script>
+<script src="/assets/hesap.js?v=${hesapSurum}" defer></script>
 <script src="/assets/sayac.js?v=${sayacSurum}" defer></script>
 </body>
 </html>
@@ -520,10 +524,13 @@ ${kayanYazi()}
   <div class="ortala"><h2>Tanış: Krono 🥔</h2><p class="ust-yazi">Krononet'in maskotu. Sen çalıştıkça o da değişir.</p></div>
   <div class="izgara i4">
     <div class="kutu krono"><img src="/img/normal.webp" alt="Krono" width="100" height="100" loading="lazy"><b>Merhaba!</b><span>İlk testini bekliyor</span></div>
-    <div class="kutu krono"><img src="/img/filiz.webp" alt="Krono filizlendi" width="100" height="100" loading="lazy"><b>Filizlendi</b><span>Güzel çalışıyorsun</span></div>
+    <div class="kutu krono"><img src="/img/odakli.webp" alt="Krono odakta" width="100" height="100" loading="lazy"><b>Odakta</b><span>25 dk Krono Odak</span></div>
     <div class="kutu krono"><img src="/img/kizarmis.webp" alt="Krono kızardı" width="100" height="100" loading="lazy"><b>Kızardı</b><span>Bugün çok çalıştın</span></div>
     <div class="kutu krono"><img src="/img/ozlemis.webp" alt="Krono özledi" width="100" height="100" loading="lazy"><b>Özledi</b><span>Birkaç gündür yoksun</span></div>
   </div>
+  <div class="buyume"><b>Test çözdükçe büyür 🌱</b>
+    <ol>${[['filiz', '1. test', 'Krono filizlendi'], ['yaprak', '2. test', 'Krono yapraklandı'], ['cicek', '4. test', 'Krono çiçek açtı'], ['siluet-15', '15. test', 'Sürpriz']]
+      .map(([g, t, a]) => `<li${g.startsWith('siluet') ? ' class="sur"' : ''}><span><img src="/img/${g}.webp" alt="${a}" width="72" height="72" loading="lazy">${g.startsWith('siluet') ? '<i>?</i>' : ''}</span>${t}</li>`).join('')}</ol></div>
   <div class="ortala" style="margin-top:24px"><a class="btn buyuk" href="/krono-cikartma/" style="background:#25d366;box-shadow:0 14px 28px -14px rgba(37,211,102,.7)">Krono çıkartmalarını WhatsApp'a ekle 🥔</a></div>
 </div></section>
 

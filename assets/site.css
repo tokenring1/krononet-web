@@ -112,6 +112,16 @@ a.kutu .ok{color:var(--accent);font-weight:700;font-size:14px;margin-top:10px;di
 .krono{text-align:center}
 .krono img{width:100px;height:100px;object-fit:contain}
 .krono b{display:block;font-size:16px;margin-top:4px}
+.buyume{margin:18px auto 0;max-width:760px;background:#f5f0ff;border-radius:22px;padding:18px 14px 16px;text-align:center}
+.buyume>b{display:block;font-size:19px;margin-bottom:12px}
+.buyume ol{list-style:none;margin:0;padding:0;display:flex;justify-content:space-between;align-items:flex-start}
+.buyume li{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;font-size:14px;font-weight:800;color:#6b6478;position:relative}
+.buyume li+li::before{content:'›';position:absolute;left:-6px;top:30px;font-size:26px;color:#c4b5fd;line-height:1}
+.buyume li span{position:relative;width:84px;height:84px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center}
+.buyume li img{width:72px;height:72px;object-fit:contain}
+.buyume li.sur{color:#7c3aed}
+.buyume li i{position:absolute;font-style:normal;font-size:34px;font-weight:900;color:#7c3aed}
+@media(max-width:420px){.buyume li span{width:64px;height:64px}.buyume li img{width:54px;height:54px}.buyume li{font-size:12px}.buyume li+li::before{top:20px;left:-4px}}
 
 /* ── Hesap tablosu ── */
 .sekmeler{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
