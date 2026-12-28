@@ -74,6 +74,7 @@ a.kutu .ok{color:var(--accent);font-weight:700;font-size:14px;margin-top:10px;di
 /* ── Ana sayfa girişi ── */
 .giris{background:linear-gradient(180deg,rgba(255,255,255,0) 72%,#fff 100%),radial-gradient(70% 90% at 85% 10%,#f5e8ff 0%,transparent 60%),radial-gradient(60% 80% at 0% 100%,#fde7f3 0%,transparent 60%),#fff;overflow:hidden}
 .giris .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.giris .slogan{display:inline-block;font-size:15px;font-weight:700;letter-spacing:.3px;padding:6px 14px;border-radius:999px;background:#f5e8ff;color:var(--accent);margin-bottom:16px}
 .giris h1{font-size:54px;line-height:1.05;font-weight:800;letter-spacing:-1.6px}
 .giris h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .giris .alt{color:var(--dim);font-size:19px;margin:18px 0 28px;max-width:500px}

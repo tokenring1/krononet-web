@@ -468,6 +468,7 @@ ${kutular(PROGRAMLAR.map((p) => [`/calisma-programi/${p.slug}/`, p.ad, p.not, '�
   const govde = `
 <section class="giris"><div class="wrap">
   <div>
+    <div class="slogan">Kur, çöz, netini gör</div>
     <h1>Denemeyi <em>yarına</em> bırakma.</h1>
     <p class="alt">Deneme saatini kur, saati gelince alarm çalsın, bitince netini gir. Gelişimini Krononet takip etsin.</p>
     <div class="eylem"><a class="btn buyuk" href="${play('ana-sayfa')}">▶ Google Play'den ücretsiz indir</a><a class="btn buyuk cizgi" href="/calisma-programi/">Hazır programlar</a></div>
@@ -521,7 +522,7 @@ ${kayanYazi()}
 </div></section>
 
 <section class="blok"><div class="wrap">
-  <div class="ortala"><h2>Tanış: Krono 🥔</h2><p class="ust-yazi">Krononet'in maskotu. Sen çalıştıkça o da değişir.</p></div>
+  <div class="ortala"><h2>Krono'yla tanış 🥔</h2><p class="ust-yazi">Krononet'in maskotu. Sen çalıştıkça o da değişir.</p></div>
   <div class="izgara i4">
     <div class="kutu krono"><img src="/img/normal.webp" alt="Krono" width="100" height="100" loading="lazy"><b>Merhaba!</b><span>İlk testini bekliyor</span></div>
     <div class="kutu krono"><img src="/img/odakli.webp" alt="Krono odakta" width="100" height="100" loading="lazy"><b>Odakta</b><span>25 dk Krono Odak</span></div>
