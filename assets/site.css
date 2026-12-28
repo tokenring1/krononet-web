@@ -74,7 +74,7 @@ a.kutu .ok{color:var(--accent);font-weight:700;font-size:14px;margin-top:10px;di
 /* ── Ana sayfa girişi ── */
 .giris{background:linear-gradient(180deg,rgba(255,255,255,0) 72%,#fff 100%),radial-gradient(70% 90% at 85% 10%,#f5e8ff 0%,transparent 60%),radial-gradient(60% 80% at 0% 100%,#fde7f3 0%,transparent 60%),#fff;overflow:hidden}
 .giris .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
-.giris .slogan{display:inline-block;font-size:15px;font-weight:700;letter-spacing:.3px;padding:6px 14px;border-radius:999px;background:#f5e8ff;color:var(--accent);margin-bottom:16px}
+.giris .slogan{display:inline-block;font-size:20px;font-weight:700;letter-spacing:.2px;padding:9px 20px;border-radius:999px;background:#f5e8ff;color:var(--accent);margin-bottom:20px}
 .giris h1{font-size:54px;line-height:1.05;font-weight:800;letter-spacing:-1.6px}
 .giris h1 em{font-style:normal;background:var(--grad);-webkit-background-clip:text;background-clip:text;color:transparent}
 .giris .alt{color:var(--dim);font-size:19px;margin:18px 0 28px;max-width:500px}
@@ -125,7 +125,7 @@ a.kutu .ok{color:var(--accent);font-weight:700;font-size:14px;margin-top:10px;di
 @media(max-width:420px){.buyume li span{width:64px;height:64px}.buyume li img{width:54px;height:54px}.buyume li{font-size:12px}.buyume li+li::before{top:20px;left:-4px}}
 
 /* ── Hesap tablosu ── */
-.sekmeler{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px}
+.sekmeler{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}
 .sekmeler button{font:inherit;font-weight:700;font-size:15px;color:var(--dim);cursor:pointer;background:#fff;border:1px solid var(--line2);border-radius:999px;padding:8px 18px}
 .sekmeler button[aria-selected="true"]{color:#fff;border-color:transparent;background:var(--grad)}
 .tablo{width:100%;border-collapse:collapse}
@@ -243,6 +243,7 @@ footer .alt{border-top:1px solid #2a2346;margin-top:36px;padding-top:20px;font-s
 @media (max-width:960px){
   .giris .wrap{grid-template-columns:1fr;text-align:center;padding-top:40px;padding-bottom:30px}
   .giris h1{font-size:40px}
+  .giris .slogan{font-size:17px;padding:8px 16px;margin-bottom:16px}
   .giris .alt{margin-left:auto;margin-right:auto}
   .giris .eylem,.cipler{justify-content:center}
   .sahne{min-height:500px}
