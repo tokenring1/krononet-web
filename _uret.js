@@ -194,6 +194,7 @@ const SAYFALAR = [];
 // Yalnız Play'de olan ve telefonda görülmüş yenilikler. Sayı aşağı yuvarlanır, tarihle yazılır.
 const KAYAN_YAZI = [
   ['📲', '3.000+ indirme', 'Aralık 2026', null],
+  ['🤝', 'Takım Kurduk', 'koçuna bağlan', null],
   ['📊', 'Gelişim Raporu', 'yenilendi', null],
   ['🎙️', 'Alarmda dersin adını Krono söylüyor', 'yeni', null],
   ['⏳', 'Krono Odak', '25 dakika', null],
